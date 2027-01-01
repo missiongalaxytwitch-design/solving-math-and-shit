@@ -1831,3 +1831,13 @@ An elementary argument restarts groups of paths on shorter translated intervals.
 **Checks.** Rational enclosures for all eight parameter pairs, 98,298 starts, 162 restart groups and three translated intervals covering 34 complete unit windows each passed.
 
 **Gap.** The cited Plasma manuscript gives a better eventual exponent with an unspecified time multiplier. Our clock estimates do not force every path to meet the path from 1. Whether the lower rate at twice the bit length is sharp remains open.
+
+## 2027-01-01 · 18:57 Toronto · A destination that follows its own path
+
+[Proof and finite comparison](notes/174-moving-window.md) · [Exact checks](checks/moving-window.py)
+
+The width-one arrival test at the current site of the path with the observed odd count added to the initial count loses the fixed-target symmetry. On the plus rule the number of simultaneous hits through M is at most logarithmic, uniformly in the choice of initial date. Any eventually periodic plus path has order iterated logarithm for the maximum. The minus fixed point has all M+1 hits simultaneously.
+
+**Checks.** 17,424 direct trajectories, 5,442 separated hit pairs and exact optimization through level 512 passed after correcting a lifted-modulus error in a test and excluding a nonunit from the starting sample.
+
+**Gap.** The two signs now behave differently. The cycle argument applies to every positive plus cycle, so it does not exclude another one. No lower or upper bound incompatible with eventual periodicity is established for an actual start.

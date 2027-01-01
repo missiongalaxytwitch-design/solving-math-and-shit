@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**When the destination moves along its orbit**](collatz/notes/174-moving-window.md)
+
+Following the destination breaks the agreement between the plus and minus rules. In a test across 513 levels starting at 1, the usual rule can register at most four at once. The minus rule can register all 513. An argument for arbitrary depths shows how the gap grows.
+
+[Check the maxima](collatz/checks/moving-window.py) · [Why fixed destinations can agree](collatz/notes/172-shifted-times.md)
+
+### Earlier results
+
 [**How many paths are still distinct after a specified time?**](collatz/notes/173-image-times.md)
 
 Record both the current number and the count of odd steps. Equal records stay equal. An elementary bound limits the number of different records at a sequence of explicit times, for intervals starting anywhere. A reverse construction shows why many records must still be present at early times.
 
 [Reproduce the counts](collatz/checks/image-times.py) · [Combined bound for failing components](collatz/notes/170c-collection-packing.md) · [A control with a second cycle](collatz/notes/172-shifted-times.md)
-
-### Earlier results
 
 [**Every finite list agrees after a shift. The infinite list does not.**](collatz/notes/172-shifted-times.md)
 
