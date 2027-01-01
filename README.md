@@ -17,6 +17,10 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 [Replay the integer checks](collatz/checks/all_depths.py) · [Inspect all 207 parameter pairs and examples](collatz/data/all-depths.csv)
 
+[**Which starts attain the minimum?**](collatz/notes/002-residues.md)
+
+The example extends exactly to every pair of the form $m=95+128t$ and $n=121+162t$ for integers $t\ge0$. The second note gives a test for any eligible start at the minimum cost, with [273 class records](collatz/data/residues.csv) and a [replay script](collatz/checks/residues.py).
+
 ### What we are working on
 
 * **Merging orbits.** A least counterexample could never share a later value with a smaller start. How much work can it take to certify such a meeting?

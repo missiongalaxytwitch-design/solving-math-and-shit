@@ -33,3 +33,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Failed extrapolation.** For excess at most 9 the largest possible $b$ is 7. At 10 it jumps to 38. The 66-step segment from 27 to 5 explains the jump. A trend in small cases is unreliable here.
 
 **Next.** Retain the actual residue classes of starting values. Determine how often a minimum-cost visitor exists, and what happens when a visitor has even steps before its final string of odd steps.
+
+## 2026-12-31 · Which starts actually qualify?
+
+[Exact residue classes](notes/002-residues.md) · [Reproduction](checks/residues.py) · [273 class records](data/residues.csv)
+
+**Result.** For a fixed valuation and entry position, all visitors at the minimum excess begin with an uninterrupted run of odd inputs. Their starting classes can be recovered exactly. A shifted-value inequality removes the need to discard any small representatives. For example, the family $n=121+162t$ has the visitor $m=95+128t$ for every integer $t\ge0$.
+
+**Verification.** Checked every class in the 207 cells from the first note by constructing and replaying an example. The proof supplies the extension to whole classes. No peer review or Lean build is claimed.
+
+**Next.** Include prefixes with even inputs at higher costs. Count the union of qualifying ternary residues without double counting. Test whether the resulting exclusions survive the transition from the initial rise to the first return below the peak. In parallel, examine which quantitative bounds on the density of exceptional starts would exclude individual exceptions.
