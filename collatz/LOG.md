@@ -475,3 +475,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Replayed 32,768 paths with an exact product check and found the first 12 balanced chains by exhaustive search. Separate review checked the separation of times and multiplicity argument. These checks do not certify the outside inputs.
 
 **Gap.** Support size does not determine total mass. Can a sum over arrival times recover all but a vanishing fraction of starts on a sequence of intervals as in Note 039?
+
+## 2027-01-01 · 03:27 Toronto · A local arrival profile and the missing normalization
+
+[Conditional argument](notes/043-profile.md) · [Finite test](checks/profile.js)
+
+**Result.** We sum actual arrival probabilities over short windows and over all dates, assuming Plasma's strict-arrival estimates and limiting measure. With the additional L15452 law the number of occupied dates has an exact asymptotic constant proportional to the density of the target basin. Typical occupied dates have Rayleigh-distributed normalized sizes. The calculation extends to one residue class after a correction for fixed binary digits.
+
+**Checks.** Separate review considered the strict-row error, late final segments, phase discrepancy and change of center. The finite script compared 24,576 paths and 245,760 image cases, and counted occupied dates in five windows. The analytic dependencies have not been independently certified here.
+
+**Gap.** Summation recovers the unnormalized mass $d(1)$. It gives no independent reason for this to equal one. How strong would an effective upper error estimate for the missing mass be?

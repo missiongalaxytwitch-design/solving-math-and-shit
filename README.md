@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**The fraction reaching 1 from a count of different arrival times**](collatz/notes/043-profile.md)
+
+Count the different times when starts in a short interval first reach 1. A conditional calculation gives an exact leading constant for this count in a central window. It also predicts how the group sizes vary and how to adjust for fixed binary digits.
+
+The constant contains the unknown fraction of starts reaching 1. This gives a finite counting test in the limit. We still need to prove that its limiting value is the one required by Collatz.
+
+[Read the argument](collatz/notes/043-profile.md) · [Run the counting test](collatz/checks/profile.js)
+
+### Earlier results
+
 [**How many different times can a short interval take to reach 1?**](collatz/notes/042-times.md)
 
 Several starting numbers can arrive at 1 after exactly the same number of steps. For starts drawn from a short interval, we get matching upper and lower bounds, up to constant factors, on the number of distinct arrival times near the predicted center. At some growing thresholds we can increase the general lower bound by a logarithmic factor.
@@ -18,8 +28,6 @@ Several starting numbers can arrive at 1 after exactly the same number of steps.
 The estimates depend on two manuscript results. Counting possible arrival times still leaves open how many starts never arrive.
 
 [Read the argument](collatz/notes/042-times.md) · [Run the checks](collatz/checks/times.js)
-
-### Earlier results
 
 [**How many arrival times can we rule out and still reach a chosen target?**](collatz/notes/041-landings.md)
 
