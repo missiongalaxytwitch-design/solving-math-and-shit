@@ -1351,3 +1351,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Two signed and positive orbit searches generate the finite list. An integer histogram on 2,097,152 odd starts bounds the loss from longer inverse paths together with a reciprocal-square tail.
 
 **Gap.** A witness can still exist, and the argument applies to a special family. What remains in this visitor count if we prescribe more and more ternary digits?
+
+## 2027-01-01 · 12:36 Toronto · A two-sided estimate for smaller visitors
+
+[Proof](notes/130-arrival-mass.md) · [Verifier](checks/arrival-mass.js)
+
+**Result.** For $n=b+2^t3^R k$, a finite test either forces a smaller visitor to $T^t n$ in relative density one, or the visitor probability lies between $2S/(33(B+7))$ and $S$. Here $B$ is the normalized height of $T^t b$, and $S$ is an exactly computable sum over inverse paths. A second moment bound controls overlaps among paths with different clocks.
+
+**Checks.** Verified two rational recurrences through six trits and compared eight finite congruence counts with direct inverse searches. Separate review checked the recovery of the cut from a prefix and the constant in the second moment.
+
+**Gap.** Controlling a single time does not decide the fate of a fixed starting number. Next, compare all observation times on one hypothetical escape.

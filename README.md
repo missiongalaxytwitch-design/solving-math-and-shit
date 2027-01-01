@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting smaller visitors without counting overlaps twice**](collatz/notes/130-arrival-mass.md)
+
+Many different routes can describe the same meeting. We bound how often that happens and give an exact rational calculation for a two-sided estimate, allowing the visitor unlimited time.
+
+[Read the proof](collatz/notes/130-arrival-mass.md) · [Run the checks](collatz/checks/arrival-mass.js)
+
+### Earlier results
+
 [**Two tripling tests and the cost of leaving four crests**](collatz/notes/129-four-crests.md)
 
 If the smallest counterexample belonged to a particular family, one of two explicit numbers would reach 1 while its triple did not. We can also tell when a cheaper comparison stays inside the same set of paths, even allowing unlimited time for a meeting.
 
 [Read the argument](collatz/notes/129-four-crests.md) · [Run the checks](collatz/checks/four-crests.js)
-
-### Earlier results
 
 [**Counting a drop and a late climb together**](collatz/notes/128-two-observations.md)
 
