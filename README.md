@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Predicting a plus outcome from a minus trajectory**](collatz/notes/083-prediction.md)
+
+Start both rules at the same integer. Once we know enough leading digits, does a detailed arrival record from the minus path help predict whether the plus path visits 5? A conditional argument bounds the extra predictive value in the limit, even for tests chosen separately at each scale.
+
+[Read the argument](collatz/notes/083-prediction.md) · [Run the experiment](collatz/checks/prediction.js)
+
+### Earlier results
+
 [**Counting paired parity patterns with blocks of variable length**](collatz/notes/082-paired.md)
 
 Two paths driven by the same input bits can display every short pair of odd/even patterns at the frequencies expected of independent bits. A proof for signed starting formulas improves the error bound by adapting the length of each block to the paths. The same-rule pair $x,3x$ shows why a restriction on the starting formulas matters.
 
 [Read the proof](collatz/notes/082-paired.md) · [Run the checks](collatz/checks/paired.js)
-
-### Earlier results
 
 [**When the two signs climb together**](collatz/notes/081-signs.md)
 

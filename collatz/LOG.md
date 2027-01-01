@@ -875,3 +875,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested 65,528 short prefixes and compared parity sums and overlapping pattern counts over all inputs through 18 bits at four lengths. The same-rule pair $x,3x$ is an excluded control with a positive fraction of early mergers.
 
 **Gap.** The result concerns random binary inputs and initial stretches of integer paths. It does not transfer to a statement about the final cycle of a particular positive integer.
+
+## 2027-01-01 · 07:02 Toronto · What the other sign reveals
+
+[Conditional proof](notes/083-prediction.md) · [Integer checks](checks/prediction.js)
+
+**Result.** Under the listed manuscript inputs, leading bits retain their known limiting explained variance for a fixed plus label even if one adds the minus first-entry site at a corresponding scale, the arrival time, the odd count and a short final segment. The proof uses adjusted times and counts at common dates. For a fixed small threshold the result predicts a product law without requiring a minus density.
+
+**Checks.** Tested the visit-5 label over three full octaves and four observation depths. In the largest sample the timed minus entrance at 17 explained an extra 4.65% of the variance with no digits revealed. At larger thresholds many groups are tiny.
+
+**Gap.** Conditional separation of the two signs would force any positive-density set of plus failures into known minus basins. It gives no exclusion of those failures yet.
