@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**Which record highs can one path reach?**](collatz/notes/014-peaks.md)
+
+Look at the last ten digits in base 3 of a new record high. We found 254 patterns that can occur arbitrarily late if we allow different starting numbers. Each pattern already occurs below 59,049. With one starting number, the best possible score below that height is **10 out of 254**. The smallest start achieving it is 27.
+
+We give a general bound on this gap and count the patterns even when several histories lead to the same ending. An escaping path might need only a small fraction of them. The conjecture remains open.
+
+[Run the comparison](collatz/checks/peaks.py) · [See the counts](collatz/data/peaks.csv) · [Read the proof about duplicate endings](collatz/notes/014-count.md)
+
+### Earlier results
+
 [**When can the same factor keep coming back?**](collatz/notes/013-growth.md)
 
 Add one to each value in the path. Divide out every factor of 2 and 3. Could the number left over keep returning forever on a path that escapes?
@@ -18,8 +28,6 @@ Add one to each value in the path. Divide out every factor of 2 and 3. Could the
 Our working proof rules that out if the logarithmic growth rate settles strictly between zero and the maximum. It also shows how much the rate would have to fluctuate for a fixed leftover factor to recur away from those extremes. An escaping path could still avoid these repeated factors altogether.
 
 [Check the arithmetic](collatz/checks/growth.py) · [See the qualifying rates](collatz/notes/013-growth.md#1-the-restriction) · [Read the latest log](collatz/LOG.md)
-
-### Earlier results
 
 [**A sharp bound at a new record high**](collatz/notes/012-records.md)
 

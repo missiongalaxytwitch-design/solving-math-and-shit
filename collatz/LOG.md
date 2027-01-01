@@ -171,3 +171,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The code excludes every odd candidate minimum through one million for the minus rule except 1, 5 and 17. It checks 371,285 signed replays and seven repeated-block examples. This is separate from the open positive-cycle problem.
 
 **Next.** The recurrence condition is not forced. Examine what restrictions are shared by all possible record highs as their histories grow, and which restrictions can be realized on arbitrarily long finite paths by changing the starting integer. The missing link is keeping the same start.
+
+## 2026-12-31 · 23:48 Toronto · Different starts versus one path
+
+[Record patterns](notes/014-peaks.md) · [Counting distinct endings](notes/014-count.md) · [Python check](checks/peaks.py) · [Table](data/peaks.csv)
+
+**Working argument.** We characterize all last $k$ ternary digits realizable at arbitrarily late strict highs with varying starts. Every such class has an example below $3^k$. Their count has order $3^{hk}k^{-3/2}$ for $h=H_2(\log_3 2)$. The companion proof adapts recent merger estimates to the backwards record constraint. A shorter proof at exponential scale suffices for the comparison.
+
+**Same path.** Up to height $X$ a single path can set at most $O_\epsilon(X^{h/2+\epsilon})$ records, using the recent irrationality exponent input from Note 010. We give a weaker classical variant and compare dimensions of the corresponding sets of ternary limits. No result requires a path to visit every class.
+
+**Finite checks.** Below 59,049 the best single path collects 10 of the 254 eligible ten-digit patterns. The smallest maximizing start is 27. The multiplier-only test understates the longest possible odd history at 395 and 3644. The note bounds all exceptions at fixed depth. The word search reaches depth 18.
+
+**Next question.** What restrictions do consecutive highs impose on one another when we keep the same start? In particular, which small sets of ternary residues could contain every sufficiently late high of an escaping orbit?
