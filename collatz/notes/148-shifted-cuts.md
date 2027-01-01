@@ -219,4 +219,21 @@ $$
 $$
 The count for one visible right run is $R(t)=\sum_{a=2}^{t+1}\lceil t/a\rceil$. For up to two runs use $Q(t)=R(t)+\sum_{1\le s<t}d(s)R(t-s)$. Sum $Q(M)+\sum_{t=1}^{M-1}R(t)$ over the blocks, then add $\sum_{t=1}^{H-f-1}Q(t)$ just once for that row. Agreement checks enumeration sizes. It cannot detect an error in the residues themselves.
 
-**Remaining work.** A separate implementation of the new tests and a replay of the imported calculations would strengthen confidence. Another shift would require clearing the earlier height comparisons again. Even arbitrarily large finite run bounds leave two possibilities open, cycles beyond the bound and trajectories escaping to infinity.
+## 8. A second implementation for the last seven rows
+
+Run **node collatz/checks/shifted-cuts-exact.js** for [a separate exact check](../checks/shifted-cuts-exact.js) of rows 232 through 238. This uses the same split but different arithmetic. For each block every fraction is scaled by $2^{2M}$, enough for the complete denominator. The program stores negatives of left terms and compares the right term to them in bins of width $2^{2M-w-1}$. It rebuilds the right lists separately for each block and internal rise length. Equal exponents within the left pair are omitted. These choices change the query counts.
+
+| Row | Queries | Positive gaps within (4) |
+|---:|---:|---:|
+| 232 | 88,512,203 | 8 |
+| 233 | 1,630,488 | 0 |
+| 234 | 71,125 | 0 |
+| 235 | 43,187,984 | 0 |
+| 236 | 31,154,358 | 0 |
+| 237 | 26,202,521 | 0 |
+| 238 | 12,144,851 | 0 |
+| Total | 202,903,530 | 8 |
+
+All eight failed the stronger requirements in (3). Indeed a scaled gap must be a multiple of $3^v2^{M-\ell}$ with quotient at most $2^{M-w-1}$. The discarded row from §5 produces a flag here too. These checks confirm the last seven exclusions with no bit truncation. Both programs use the same mathematical reduction and neither is an external review.
+
+**Remaining work.** A second implementation of the first eight rows and a replay of the imported calculations would strengthen confidence. Another shift would require clearing the earlier height comparisons again. Even arbitrarily large finite run bounds leave two possibilities open, cycles beyond the bound and trajectories escaping to infinity.

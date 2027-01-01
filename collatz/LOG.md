@@ -1541,3 +1541,9 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The full replay of our 15 rows covered 668 blocks, 205,239,365 left entries and 3,851,402,192 queries. All 410 full-precision candidates were excluded. The positive control recovered the expected hit in a discarded row. A separate calculation using divisor counts matched the enumeration sizes row by row.
 
 **Limits.** The earlier opening searches and length tables have not been independently rebuilt here. The new calculation needs external review. The next questions are whether the modular exclusions reproduce with independently written code and whether the height induction can be extended again. This leaves both larger cycles and divergent trajectories open.
+
+### 2027-01-01 · 15:05 Toronto · Exact replay of the last seven exclusions
+
+[Second implementation](checks/shifted-cuts-exact.js) · [Details in §8](notes/148-shifted-cuts.md)
+
+Without diagonal sharing or bit truncation, 202,903,530 queries in rows 232 through 238 produced eight positive gaps in the outer interval. All eight failed the exact size or divisibility test. The control flagged the discarded row. This is a separate implementation of the same reduction. The first eight rows and imported inputs remain outside this replay.
