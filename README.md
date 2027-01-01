@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How much delay comes from the way we count?**](collatz/notes/115-heads-and-records.md)
+
+Two different clocks measure the wait to reach 1. We can now bound the discrepancy by grouping paths at a low point and tracking how much weight is assigned to earlier steps. The remaining question is how long the wait can be from those low points.
+
+[Read the proof](collatz/notes/115-heads-and-records.md) · [Run the checks](collatz/checks/heads-and-records.js)
+
+### Earlier results
+
 [**What precision would decide a visit?**](collatz/notes/114-precision.md)
 
 A guaranteed error bound for one limiting weight would give a deadline for any first visit to a chosen target from a given range. We prove the reverse implication too. We have finite lower bounds, but the constants are far too large for a practical calculation.
 
 [Read the argument](collatz/notes/114-precision.md) · [Run the checks](collatz/checks/precision.js)
-
-### Earlier results
 
 [**Separating the first hit from later laps around 1 and 2**](collatz/notes/113-records.md)
 

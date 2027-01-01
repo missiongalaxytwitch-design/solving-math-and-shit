@@ -1195,3 +1195,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Compared the two finite inverse sums through depth 30 at eight targets. Tested the first-hit inequalities on all 43,691 units through 65,536. Verified the arithmetic of a uniform strict-path error bound, without trying to enumerate the enormous depth it uses.
 
 **Gap.** We still lack upper estimates of sufficient accuracy. The equivalence proves neither undecidability nor universal success. Next, investigate how the delay at a tilted minimum controls the tail of the computable lower bound.
+
+## 2027-01-01 · 10:50 Toronto · Comparing two measurements of delay
+
+[Proof](notes/115-heads-and-records.md) · [Checks](checks/heads-and-records.js)
+
+**Result.** An exact split of every strict height arrival gives an exponentially small contribution from records far before the selected low point. The deficit in the monotone lower bound has an inverse-power rate exactly when the corresponding successful-head delay tail does.
+
+**Checks.** Compared 217 finite sums at eight heads, including cases which require excluding the last few dates from the record test. Used integer tests for both tilts.
+
+**Gap.** The bounds compare errors relative to the unknown success density. They do not rule out a failing component. A next question is whether one can constrain the combined weight of heads that avoid 1, using the record recurrence without assuming success.
