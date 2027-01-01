@@ -495,3 +495,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Enumerated 86 heads and 47 additional fixed labels divisible by three below $2^{26}$. All reach 1. Direct enumeration through $2^{20}-1$ agreed with the filtered head list. The precision bound for membership was separately reviewed. No numerical value of the analytic constants is asserted.
 
 **Gap.** We can enumerate positive visits. We cannot yet bound the remaining certifiable weight sharply enough. What does the directed graph on consecutive heads look like?
+
+## 2027-01-01 · 03:37 Toronto · The two increasing moves
+
+[Elementary argument](notes/045-rises.md) · [Exact checks](checks/rises.js)
+
+**Result.** On consecutive unit heads, only $O$ and $OOE$ can increase the value. Each head has at most one smaller incoming neighbor. Every path missing 1 must complete rising moves at a lower rate of at least one per 64 shortcuts, including when we stop mid-move.
+
+**Checks.** The two-pattern classification and converse were independently reviewed. They agree with all 86 unit heads below $2^{26}$. The code also checks the growth inequalities, small-start verification through 4096 and six complete periods of the inverse congruence tests.
+
+**Gap.** Consecutive rises form chains. Decreasing moves can join them. Can a short downward step restore all the residue choices lost along a preceding chain?

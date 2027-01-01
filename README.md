@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Only two patterns can lead to a larger tilted minimum**](collatz/notes/045-rises.md)
+
+Following the special sites of Note 044, only two kinds of moves lead to a larger site. An escaping path or another cycle would have to complete such moves at least once per 64 shortcuts in the long-run average. The preceding rise, when one exists, can be recovered from a simple remainder test.
+
+This argument is elementary. It still allows rising moves interspersed with long falls.
+
+[Read the proof](collatz/notes/045-rises.md) · [Run the checks](collatz/checks/rises.js)
+
+### Earlier results
+
 [**What a guaranteed density estimate would decide**](collatz/notes/044-heads.md)
 
 A conditional argument shows how one sufficiently accurate estimate of the fraction reaching 1 could settle membership for every start through a given bound. An elementary version uses a sum of reciprocal weights. A related result encodes which pairs of paths ever meet.
@@ -18,8 +28,6 @@ A conditional argument shows how one sufficiently accurate estimate of the fract
 The finite check reduces the starts below 67,108,864 to 133 fixed labels, all of which reach 1. This is a method check. There is still no upper estimate known here that settles the infinite problem.
 
 [Read the argument](collatz/notes/044-heads.md) · [Run the sieve](collatz/checks/heads.js)
-
-### Earlier results
 
 [**The fraction reaching 1 from a count of different arrival times**](collatz/notes/043-profile.md)
 
