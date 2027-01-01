@@ -125,3 +125,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Method.** Exact multiplicative matches group into chains. Divisibility forces a large value at each chain entrance. Matveev's bound on linear forms in logarithms constrains the gaps between them. Only growth outside the chains is available to pay for their lengths.
 
 **Limits.** This is a restriction on one trajectory, separate from the earlier densities over many starts. The known path from 27 has 51 marked positions out of 70 under one small finite test. Short prefixes need the error terms in the finite inequality. The argument has not had external peer review. It leaves both kinds of counterexample open.
+
+## 2026-12-31 · 23:12 Toronto · Regular visits and a sparse subset
+
+[Working proof](notes/010-targets.md) · [Integer checks](checks/targets.py) · [Sources](SOURCES.md)
+
+**Finding.** For each fixed binary prefix, any escaping path must visit every open part of its interval with positive frequency on the odd steps. The extra condition on the minus-map label from Note 008 selects at most $O_\varepsilon(N^{97/197+\varepsilon})$ visits in any window of $N$ odd sites. The argument uses the recently checked curve-period approximation theorem. A classical alternative gives $O(N^{4/5})$.
+
+**Why it matters.** Unrestricted inverse gains in the middle of the interval would have to recur at bounded gaps in scale on an escape for every sufficiently large prefix value. The restricted tests admit only finitely many such targets per prefix regardless of whether an escape exists. The note also bounds early visits by the minus orbit to a growing interval without any assumption that it reaches 1.
+
+**Verification.** Exact checks passed for 65,535 odd labels, 139,114 projections in 1,000 finite paths, two boundary cases and 417,342 first-entry tests. These counts include repeated values across paths. The proof is a working argument, separate from the external formal verification of one input.
+
+**Next.** Identify exactly which near-boundary visits lift to actual meetings after the signed paths agree. Investigate whether a return to one fixed cofactor is forced, and where that approach loses control. No counterexample or complete proof has been obtained.

@@ -11,13 +11,21 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**A test that would miss almost every visit**](collatz/notes/010-targets.md)
+
+Imagine a path that escapes to infinity. Choose a string of binary digits beginning with 1. Infinitely many odd numbers along that path would have to start with those digits. Can we catch it by checking those numbers for a meeting with a smaller path?
+
+Our earlier test looks at the remaining digits too. The working proof shows that, among the first $N$ odd steps, fewer than $\sqrt{N}$ sites with the chosen prefix would pass a necessary condition once $N$ is sufficiently large. This rules out a shortcut in our reasoning. The harder question is what happens to the visits the test misses.
+
+[Replay the checks](collatz/checks/targets.py) · [See the unrestricted test](collatz/notes/010-targets.md#7-where-the-unrestricted-test-leads)
+
+### Earlier results
+
 [**How often could an escaping orbit come close to products of small primes?**](collatz/notes/009-affine.md)
 
 Suppose a trajectory grew beyond every bound. Could most of its terms be one less than a product of powers of 2 and 3? Our working proof limits that pattern to **about 36.91%** of the steps in the long run. It also covers a wider family of adjustments that can change at each step. The result leaves open whether such a trajectory exists.
 
 [Check the finite identities](collatz/checks/marks.py) · [Check the constants](collatz/checks/mark_constants.py)
-
-### Earlier results
 
 [**An exact test for one starting number**](collatz/notes/008-individual.md)
 
