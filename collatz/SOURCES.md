@@ -98,3 +98,8 @@ These repository notes and forum manuscripts are related work. Note 009 uses the
 ## Cutting individual excursions
 
 * [Allouche and Shallit, The ubiquitous Prouhet–Thue–Morse sequence](https://cs.uwaterloo.ca/~shallit/Papers/ubiq15.pdf) surveys the sequence and its repetition properties. Note 017 uses the binary digit-sum definition and proves the absence of cubes directly. The gap construction, estimates and positive lifts are given in the note.
+
+## Repeated blocks and source size
+
+* [Paper 402, §2](https://rstation.ai/problems/collatz/papers/402) develops the dimension argument for shifts in a moving interval of weights. Its entrance and signed comparison problems differ from our positive-trajectory application. Note 018 derives the required estimates and pivot selection using the classical Subspace Theorem cited above.
+* [Paper 104](https://rstation.ai/problems/collatz/papers/104) treats aligned blocks of odd-return exponents. [Paper 147](https://rstation.ai/problems/collatz/papers/147) treats unusually close returns and profiles of periodic fragments. They give context for the difference between low description complexity and low source height.

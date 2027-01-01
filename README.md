@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How big must the starting record be?**](collatz/notes/018-dictionary.md)
+
+The previous examples could repeat the same long excursion below a record, but they used enormous starting numbers. We can now show that the size is unavoidable for this family. In the long run the starting high needs about one binary digit per prescribed step.
+
+For our two 12,984-step examples the smallest starting records have 12,985 and 12,986 bits. Both trajectories still have 8,354-bit values at their lowest point. The proof uses repeated sections of the climb. We do not know whether a general escaping path would have enough repetition.
+
+[Compute the minima](collatz/checks/dictionary.py) · [See the exact results](collatz/data/dictionary.csv)
+
+### Earlier results
+
 [**Can better cuts reduce the cost of a long gap?**](collatz/notes/017-cuts.md)
 
 The last proof measured how much a stretch below an old record could contribute to the calculation. Splitting a complicated stretch into simple repetitions sometimes erased that cost entirely. We tested whether it always helps enough.
@@ -18,8 +28,6 @@ The last proof measured how much a stretch below an old record could contribute 
 The worst cases resist every split into a small number of pieces. We give matching bounds and construct positive paths that realize these gaps. In the longest check, three consecutive returns to a record with the same 79 ternary digits each take 12,984 steps. The starting integer changes when we extend the example.
 
 [Run the checks](collatz/checks/cuts.py) · [See all 14 constructions](collatz/data/cuts.csv)
-
-### Earlier results
 
 [**How often must runs of record highs break?**](collatz/notes/016-interruptions.md)
 

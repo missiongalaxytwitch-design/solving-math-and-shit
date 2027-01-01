@@ -219,3 +219,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The program compares the optimizer with exhaustive splitting on 1,022 short words. It replays one and three copies of 14 constructed gaps on positive integers, through 12,984 steps per copy. It minimizes the product of the remaining factors exactly for the six shorter examples.
 
 **Remaining question.** The starts in these examples grow with the prescribed length. Can a fixed starting integer sustain expensive gaps when the logarithm of the current record is substantially smaller than the duration of the next gap? Quantify what the lowest point of such an excursion would have to be.
+
+## 2027-01-01 · 00:23 Toronto · The size of the starts is forced
+
+[Proof](notes/018-dictionary.md) · [Code](checks/dictionary.py) · [Computed minima](data/dictionary.csv)
+
+**Answer for the constructed family.** A gap of $d$ steps from Note 017 requires a high of at least $2^{d-o(d)}$. The matching upper bound holds even with the prescribed ternary digits. For $s$ consecutive copies the minimum has $sd+o(sd)$ binary digits. The lowest point in one copy from a minimum-size record has $(\log_3 2)d+o(d)$ digits.
+
+**Method and checks.** Adapting the monomial argument of paper 402 lets us count a repeated block once when the intermediate states are sufficiently large. A suffix argument then lets us work from an exponential lower bound on the endpoint alone. We give a counterexample to one version of the estimate with unrestricted initial size. The program calculates 56 exact minima on positive paths, and checks 3,072 decompositions of short words.
+
+**Remaining question.** Long intervals with almost no even steps can have irregularly placed interruptions. Does near-maximal arithmetic cost alone force a substantial source size when those interruptions defeat every small dictionary? The proof so far depends on the structure of the run lengths.
