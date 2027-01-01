@@ -555,3 +555,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Enclosed the limiting exponent by integer arithmetic. Inverse replay from 1 gives a strict score record for 44 of the 54 actual heads. The other ten show that the record condition is only sufficient. Script run in V8.
 
 **Gap.** The constants can depend on the prescribed digits. The result supplies no exclusion of a single exceptional component or estimate uniform in growing precision.
+
+## 2027-01-01 · 04:11 Toronto · Long odd runs and growing precision
+
+[Working proof](notes/051-delay.md) · [Experiments](checks/delay.js)
+
+**Result.** The finite-place Subspace Theorem gives a parity discrepancy estimate after an initial run of $h$ odd steps for an exponentially growing interval of odd cofactors. The typical first drops occur near $3.81884h$ shortcuts, $6.22826h$ ordinary steps and $5.46468h$ shortcuts for the tilted comparison. A corollary gives simultaneous finite witnesses for every passing class of Note 047 with the move count up to a small positive multiple of the bit length. This argument uses neither of the conditional inverse-path deductions in Notes 049–050.
+
+**Checks.** The V8 experiment followed 2,560 starts with a fixed set of 512 odd cofactors. At $h=512$ the upper median tilted drop was 2,792 steps. The fixed samples illustrate individual times and differ from the growing family in the theorem. The note links the closely related stride estimate.
+
+**Gap.** The proof gives no explicit onset and no way to rule out a particular exceptional orbit. The coefficient for growing precision is still below the sufficient full-future test.

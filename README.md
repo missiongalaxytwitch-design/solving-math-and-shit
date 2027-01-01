@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**First descent after a prescribed run of odd steps**](collatz/notes/051-delay.md)
+
+For a family with a long initial rise, a counting argument gives first-drop times on both Collatz clocks and for the tilted test. It extends finite observations to any fixed coefficient below 5.46468 times the endpoint bit length while allowing the number of prescribed ternary digits to grow.
+
+[Read the argument](collatz/notes/051-delay.md) · [Run the checks](collatz/checks/delay.js)
+
+### Earlier results
+
 [**How many tilted minima can reach a specified one?**](collatz/notes/050-abundance.md)
 
 Under the stated inverse-path estimates, each fixed ternary unit class contains many examples reaching any given head. An additional entropy estimate gives a power lower bound with every exponent below 0.6113265982. The constants can depend on the number of prescribed digits.
 
 [Read the conditional proof](collatz/notes/050-abundance.md) · [Run the checks](collatz/checks/abundance.js)
-
-### Earlier results
 
 [**Can a terminal remainder distinguish a path that misses 1?**](collatz/notes/049-reach.md)
 
