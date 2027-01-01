@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**One inverse layer captures the accumulated record weight**](collatz/notes/106-layer.md)
+
+Stopping every path after the same number of odd steps captures the accumulated weight across many lengths, up to a fixed factor. We prove the comparison and show exactly where a simple averaging argument fails. The linear bound is still open.
+
+[Read the proof](collatz/notes/106-layer.md) · [Run the exact checks](collatz/checks/layer.js)
+
+### Earlier results
+
 [**What would a linear record bound take?**](collatz/notes/105-residues.md)
 
 A few target residues can carry much more weight than the average. We isolate the cases that could defeat a linear bound and compare the required estimate with what we can prove. The link to actual first visits uses two manuscript results.
 
 [Argument and remaining gap](collatz/notes/105-residues.md) · [Check the counts](collatz/checks/residues.js)
-
-### Earlier results
 
 [**Four paths at one ceiling, twelve at another**](collatz/notes/104-corridor.md)
 

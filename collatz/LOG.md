@@ -1105,3 +1105,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Summed all 14,348,907 classes at horizon 24 and checked the maximizing residues separately by inverse iteration.
 
 **Gap.** The tail exponent falls short of 1. Need to control concentration along nested residue classes across different lengths. This estimate alone would still leave peak decay and the cycle question open.
+
+## 2027-01-01 · 09:55 Toronto · One inverse layer
+
+[Proof](notes/106-layer.md) · [Checks](checks/layer.js)
+
+**Result.** For targets prime to three, the total ordinary inverse weight stopped at the $p$th odd move is comparable to the accumulated tilted minimum weight through depth $p$. The linear bound at one layer is equivalent to the uniform linear first-visit bound. A digit estimate and a count of exits from an interval supply the transfers that were conditional in Note 105.
+
+**Checks.** Summed the infinite gap tails exactly. Compared two decompositions for all 3,280 classes through depth seven including zero. Checked conditional mean loss through the transition from depth six to seven.
+
+**Gap.** Exponentiating the ordinary weight already fails the supermartingale test at depth two. Need control of accumulated fluctuations. The peak-decay and cycle questions remain open.
