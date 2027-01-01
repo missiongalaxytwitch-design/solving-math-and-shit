@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Can visits to 5 tell us which starts reach 1?**](collatz/notes/159-visit-five.md)
+
+One change at 5 creates two known outcomes even if the conjecture holds. Comparing nearby, very large starts under that change gives a conditional way to recover the original success sequence in a limit. A small-scale test gives a false alarm even on 2.
+
+[Checks](collatz/checks/visit-five.js) · [An unconditional one-sided test](collatz/notes/158-shifted-blocks.md)
+
+### Earlier results
+
 [**One common endpoint far above the original starts**](collatz/notes/158-shifted-blocks.md)
 
 Shift a whole block by the same carefully chosen number and stop all the new paths at a fixed date. A common endpoint certifies that every original start visits 1. The scale at which half the shifts pass is comparable to the square of the longest original stopping time. The proof covers arbitrary widths. We still lack passing shifts for unbounded widths.
 
 [Translated block of 262,144 starts](collatz/checks/shifted-certificate.js) · [Exact counts](collatz/checks/shifted-blocks.js)
-
-### Earlier results
 
 [**Can two infinite mixtures of starting rules hide a difference?**](collatz/notes/157-mixtures.md)
 

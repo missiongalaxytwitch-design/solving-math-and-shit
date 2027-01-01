@@ -1673,3 +1673,9 @@ An auxiliary path between two odd counts bounds the loss from each competing pat
 [Argument](notes/158-shifted-blocks.md) · [Counts](checks/shifted-blocks.js) · [Passing certificate](checks/shifted-certificate.js)
 
 The one-sided test converts agreement after a fixed number of steps high above the original interval into a guarantee that its starts reach 1. The proof of the sharp miss scale uses the local times of the odd-count difference from Note 157 and a chain of neighboring exponents. In a separate exact replay 262,144 shifted starts merged by step 21,168. This recovers a known range. The missing result is existence for arbitrarily wide blocks with the required low bits.
+
+## 2027-01-01 · 16:45 Toronto · Reconstructing successes from a change at 5
+
+[Conditional argument](notes/159-visit-five.md) · [Finite controls](checks/visit-five.js)
+
+With 5 made absorbing, compare visits before a common deadline at three nearby points of a translated block. Subject to the varying-parameter pair law and the delayed residue estimates, a ratio of disagreements recovers the original reach-one label of every fixed offset as the scale tends to infinity. An exhaustive scale-four test incorrectly flags 2 if the threshold is applied early. No effective onset or proof of convergence for all starts follows.
