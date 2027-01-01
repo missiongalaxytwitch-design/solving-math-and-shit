@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How far away is the next usable triple?**](collatz/notes/062-anchor.md)
+
+For some numbers we can prove convergence in one step to a power of two. For their triples, any fixed number of ordinary moves can fail to reach a smaller start. The first different tripling test available in that search can require an argument exactly nine times the original plus two.
+
+[Read the proof](collatz/notes/062-anchor.md) · [Run the checks](collatz/checks/anchor.js)
+
+### Earlier results
+
 [**A zero-density test for tripling**](collatz/notes/061-sieve.md)
 
 A counterexample would force a specific tripling test to fail. We can discard tests when inspected trajectories drop too low or intersect. The remaining arguments form a decidable set of density zero, even when counted in intervals far from 1. The challenge is to exclude every remaining violation.
 
 [Read the elementary proof](collatz/notes/061-sieve.md) · [Reproduce the experiment](collatz/checks/sieve.js)
-
-### Earlier results
 
 [**A one-way tripling test**](collatz/notes/060-tripling.md)
 

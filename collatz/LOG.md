@@ -665,3 +665,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Among potential least failing units below $2^{20}$ the two tests reduce 155,079 occurrences to 646, with 581 distinct arguments. Extending the horizon to 174 clears the finite sample. The original certificate was also independently checked with integer lifts and an independent count of its periodic set.
 
 **Gap.** A density-zero set may contain a counterexample. This proof does not establish the required implication throughout that set.
+
+## 2027-01-01 · 05:13 Toronto · A sharp obstruction at the first tripling step
+
+[Working proof](notes/062-anchor.md) · [Checks](checks/anchor.js)
+
+**Result.** For $n=3u$ close to 15 modulo powers of three and to $-1$ modulo powers of two, a bounded ordinary walk cannot reach any smaller positive start. The next distinct eligible $3v$ can require $v=9u+2$, with equality attained. Infinitely many such $u$ belong to the periodic test set and reach a power of two immediately.
+
+**Checks.** Verified two finite orbit exclusions, the nine progression rows and all possible sources for the example at exponent 166. Added related tripling work to Note 060.
+
+**Gap.** The example at 166 fails the stricter Note 061 filter. Larger arguments, longer walks and methods specific to the filtered set remain possible.
