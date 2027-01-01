@@ -955,3 +955,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the affine cell formulas through 12 bits and the no-repetition inequality on 184,320 starts. At the short control deadline every block of 256 consecutive starts in the largest octave had a success, but 27 of those blocks had fewer than a quarter.
 
 **Gap.** The bound on poor blocks still allows a positive remainder for every fixed threshold. Next investigate the distribution of the logarithm of the successful fraction.
+
+## 2027-01-01 · 08:01 Toronto · Time windows and the successful fraction
+
+[Conditional theorem](notes/091-clock-windows.md) · [Checks](checks/clock-windows.js)
+
+**Result.** Plasma L15498(b) already gives the logarithmic fraction law for sliding intervals and a fixed mark. We derive a joint version for aligned arithmetic blocks with $\log_2 q=o(h)$ and filters on both first-hit clocks. A direct estimate on the progression controls rare discarded sites. A weighted average over strict arrival times gives the lower estimate at larger strides. At one early deadline the sharp passing proportion under Collatz is one half, and any failure would make it strictly smaller.
+
+**Checks.** Tested 33,000 grid records and 524,288 progression records. The exact equality of the two clocks is a counterexample to dropping the boundary hypothesis. Only one starting integer per ordinary octave has exact equality for visits to 1.
+
+**Gap.** No independent lower bound of one half. Next bound the effect of several distinct endpoints at earlier deadlines.

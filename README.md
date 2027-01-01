@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many first visits fit a time window?**](collatz/notes/091-clock-windows.md)
+
+Require a fraction of each block to reach 1 unusually early. Under the stated research inputs, showing that at least half the blocks pass one particular test in the limit would prove Collatz. We derive the joint prediction for several deadlines, including for widely spaced starting numbers. The half-block lower bound remains open.
+
+[Read the argument](collatz/notes/091-clock-windows.md) · [Run the checks](collatz/checks/clock-windows.js)
+
+### Earlier results
+
 [**How many successes does a larger block need?**](collatz/notes/090-block-fractions.md)
 
 When the blocks get large enough, finding a single success in almost every block stops distinguishing the two possible answers to Collatz. We derive a conditional threshold for the fraction of starts that must reach 1 and show why the constant in that threshold matters.
 
 [Read the argument](collatz/notes/090-block-fractions.md) · [Run the checks](collatz/checks/block-fractions.js)
-
-### Earlier results
 
 [**Whole blocks arriving at a specified site on the same two clocks**](collatz/notes/089-strict-blocks.md)
 
