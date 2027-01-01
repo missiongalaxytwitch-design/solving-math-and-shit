@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Four paths at one ceiling, twelve at another**](collatz/notes/104-corridor.md)
+
+How many starts can set a score record at the same time and site? If the final score is at most eight times every earlier score, the answer is at most four. At a ceiling of 32/3 the answer is twelve. Examples attain both bounds. The proof covers every date under the stated restriction.
+
+[Proof and sharp examples](collatz/notes/104-corridor.md) · [Run the certificate](collatz/checks/corridor.js)
+
+### Earlier results
+
 [**How often can one word occur after a record?**](collatz/notes/103-window.md)
 
 A finite counting bound limits how often paths can set a record at a given site. Under additional manuscript estimates we can compare the frequency of the most common parity pattern with the smallest starting value still above a coefficient threshold. The frequency could fall to zero very slowly. We have no proof that it does.
 
 [Bounds and assumptions](collatz/notes/103-window.md) · [Run the counts](collatz/checks/window.js)
-
-### Earlier results
 
 [**Many first visits can share a long record**](collatz/notes/102-fan.md)
 

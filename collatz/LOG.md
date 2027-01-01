@@ -1085,3 +1085,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Exhaustive counts at eight word lengths through 18, with independent group-by-group comparisons through length 10. At 18 the largest group had 49,172 occurrences.
 
 **Gap.** The peak has no demonstrated decay. Even ruling out escape would leave the cycle problem. A factor linear in the record horizon is sometimes necessary, and it remains unclear how close the upper estimate can get.
+
+## 2027-01-01 · 09:40 Toronto · Sharp record counts in a bounded range
+
+[Proof and examples](notes/104-corridor.md) · [Certificate](checks/corridor.js)
+
+**Result.** When the final score of a strict record is at most $B$ times each earlier score, at most 4 starts arrive at a specified site and time for $B=8$, and at most 12 for $B=32/3$. Both are attained. Summation through date $S$ costs only $O(S+1)$ in this range. At fixed odd count, uniqueness among odd starts holds at eight and fails for every larger ceiling.
+
+**Checks.** Closed 155 and 1,882 states, checked every transition and the two cumulative inequalities. Replayed the sharp examples by separate inverse enumeration and forward iteration. Replayed two odd pairs just above eight.
+
+**Gap.** The restriction on all earlier scores excludes large excursions. Need control of returns after leaving the bounded range.
