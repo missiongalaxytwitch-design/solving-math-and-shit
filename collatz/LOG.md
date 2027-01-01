@@ -1637,3 +1637,13 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Checks.** The program compared 47,992 legality tests, checked 1,022 shift injections and 4,088 carry identities, and tested a finite change of law on 24 menus. A long-block example disproves uniform subexponential loss measured in block count alone.
 
 **Limits.** This is an alternative mathematical argument for a cited estimate, subject to review. Finite identities do not verify the limiting entropy argument or rule out a counterexample to Collatz.
+
+## 2027-01-01 · 16:10 Toronto · Shape and parity frequencies on a large first drop
+
+[Argument](notes/156-drop-shape.md) · [Checks](checks/drop-shape.js)
+
+**Working deduction.** The weighted experiment from Note 153 predicts a linear profile in log size relative to the endpoint. Fixed parity patterns have a common limiting frequency on every macroscopic interval of the shortcut word, with exponential suppression of fixed deviations.
+
+**Checks.** We enumerated all strict strings of length 17, including 199,575 tests of the error at pattern boundaries. The finite trajectory checks covered 14,166 first crossings.
+
+**Limits.** This relies on the earlier inverse estimates. The conditioned statistics could hold inside an escaping component as well. They do not describe every path.

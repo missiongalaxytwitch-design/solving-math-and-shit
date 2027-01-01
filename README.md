@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**The shape of a path conditioned on a large drop**](collatz/notes/156-drop-shape.md)
+
+For a weighted sample of paths making a large drop, we derive a straight-line profile for the logarithm of the size. Every fixed pattern of odd and even steps also has a predicted frequency on long sections. The result relies on the counting estimates below and cannot be applied to a single specified starting integer.
+
+[Argument](collatz/notes/156-drop-shape.md) · [Finite checks](collatz/checks/drop-shape.js)
+
+### Earlier results
+
 [**How much inverse-word information is visible in the ternary root?**](collatz/notes/155-entropy-split.md)
 
 Following Collatz backwards forces digits of the starting value in base three. We give a proof of the weighted counting bound used in several earlier notes by calculating how much information those digits retain. A family with very long blocks shows why the error term has to account for their lengths.
 
 [Working proof and attribution](collatz/notes/155-entropy-split.md) · [Finite tests](collatz/checks/entropy-split.js)
-
-### Earlier results
 
 [**Keeping 263 runs with the original opening cuts**](collatz/notes/154-terminal.md)
 
