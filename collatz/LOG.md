@@ -695,3 +695,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The 87 affine paths partition 7,776 residue classes. All 1,927 moves passed the coefficient checks and separate integer replays.
 
 **Gap.** The witnesses can keep increasing. Neither the smaller periodic set nor the Note 061 filter is known to be preserved.
+
+## 2027-01-01 · 05:21 Toronto · Exact minimum for a three-test detour
+
+[Proof](notes/065-detour.md) · [Affine route verifier](checks/detour.js)
+
+**Result.** For every ordinary run limit $L\ge64$, an infinite family forces the largest replacement test input to be at least $159+2^{24}(x-15)/3^{13}$. A three-test route attains this minimum. The smallest possible first test $9x+6$ forces a later test above the optimum.
+
+**Checks.** Verified eight affine orbit equalities across two routes and excluded all but one formal meeting over two anchors and nine candidate starts. The optimal path includes a test below $x$.
+
+**Gap.** The family depends on $L$. The result does not exclude arbitrarily long ordinary routes at a fixed input. Next, look for a way to combine the small and large tests that prevents infinite chains of failures.

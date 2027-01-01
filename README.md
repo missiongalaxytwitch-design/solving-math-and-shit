@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When the smallest first test leads to a costlier route**](collatz/notes/065-detour.md)
+
+On an infinite family, we can now prove the best possible bound on the largest test needed to replace a tripling comparison when ordinary runs have bounded length. A route with three tests attains it. Starting with the smallest available test always costs more.
+
+[Read the proof](collatz/notes/065-detour.md) · [Check both routes](collatz/checks/detour.js)
+
+### Earlier results
+
 [**A failed tripling test forces another one nearby**](collatz/notes/064-propagation.md)
 
 If a number $u$ equal to 5 modulo 6 reaches 1 while its triple fails, another such number must lie between $7u/6$ and $203u$. An explicit list of at most 14 candidates per input gives a way to keep following a hypothetical failure. We have no evidence that a first failure exists.
 
 [Read the proof](collatz/notes/064-propagation.md) · [Verify all 87 paths](collatz/checks/propagate.js)
-
-### Earlier results
 
 [**How often does the delay occur?**](collatz/notes/063-mersenne.md)
 
