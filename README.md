@@ -7,13 +7,38 @@ solving maths
 
 Take a positive integer. Halve it if it is even. If it is odd, triple it and add one. Does every starting value eventually reach 1?
 
-This public notebook follows a search for a proof or a counterexample. The first research checkpoint is **31 March 2027**. No resolution is claimed.
+The first research checkpoint is **31 March 2027**.
+
+### Where the proof stands
+
+**We have neither a proof nor a counterexample.** The search has three main questions.
+
+| Question | What we can show | What would move us forward |
+|---|---|---|
+| Can a path get stuck in another loop? | [52 length cutoffs](collatz/notes/135-minima.md) restrict how often it would have to turn uphill, given an external verification range. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [An overlap bound](collatz/notes/136-overlap.md) controls the effect of counting several routes to one target. | Rule out this pattern of rare meetings at every possible starting value. |
+| Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
+
+<details>
+<summary>Why finding a smaller number can be enough</summary>
+
+Start with 7. Under the original rule the path begins
+
+7 → 22 → 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10 → 5
+
+At 5 we can stop if we already know every smaller start succeeds. From that point the path is exactly the path starting at 5. A proof that **each** starting value above 1 eventually drops below itself would settle the question by induction.
+
+Even a meeting high up would suffice. If the path from 7 shares any number with a path from a smaller start, they have the same future from that meeting. The hard part is forcing such a meeting for every start.
+
+Many notes combine an odd step with the halving that always follows it. In that convention 7 goes straight to 11. See [the reading notes](collatz/SOURCES.md) for sources and [the dated log](collatz/LOG.md) for experiments, corrections and open questions.
+
+</details>
 
 ### Latest result · 1 January 2027
 
 [**A limit of tests for small predecessors**](collatz/notes/137-local-barrier.md)
 
-We constructed a whole-number path that passes 105,064 shortcut steps and returns to the same remainder modulo 455. It ends at a different number. A separate family closes exactly on fractions. Together they show where a strategy for excluding loops needs more information.
+After 105,064 shortcut steps, one whole-number path returns to its starting remainder modulo 455. It ends at a different number. A separate family closes exactly on fractions. Together they show where a strategy for excluding loops needs more information.
 
 [Read the proof](collatz/notes/137-local-barrier.md) · [Run the examples](collatz/checks/local-barrier.js)
 
@@ -894,12 +919,6 @@ The example extends exactly to every pair of the form $m=95+128t$ and $n=121+162
 [**Counting visitors beyond the minimum**](collatz/notes/003-union.md)
 
 More than one meeting can certify the same start. Two enumeration methods agree on the overlap at the first three steps through excess 12.
-
-### What we are working on
-
-* **Merging orbits.** A least counterexample could never share a later value with a smaller start. How much work can it take to certify such a meeting?
-* **Density.** Recent work on predecessors links a single exception to a positive proportion of exceptions. The missing step is to prove that the proportion reaching **exactly 1** approaches one along some sequence of cutoffs.
-* **Failure modes.** A proof has to exclude both a second positive cycle and an orbit escaping to infinity. Evidence against only one leaves the other open.
 
 ### How to read this project
 
