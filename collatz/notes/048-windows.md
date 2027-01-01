@@ -1,6 +1,6 @@
 # How long can a finite minimum imitate a permanent one?
 
-1 January 2027 · Working proof · [Exact checks](../checks/windows.js) · [Distinct endpoint count](047-strips.md) · [Log](../LOG.md)
+1 January 2027 · Working proof · [Exact checks](../checks/observation.js) · [Distinct endpoint count](047-strips.md) · [Log](../LOG.md)
 
 [Note 047](047-strips.md) allowed arbitrarily large starts at each fixed observation length. This note handles two changes. The upper bound now includes **every** start above the small verification threshold, including exceptional moves caused by the affine addition. The lower construction can demand that the observation time grow with the endpoint.
 
@@ -85,7 +85,7 @@ Hence for any fixed $\delta<1$ this covers $H(y)$ for all sufficiently large $L$
 
 ## 5. Checks and limits
 
-Run **node collatz/checks/windows.js**. The script brackets the powers for both tests using integers, checks the duration bound, tests 120 modular constructions and replays three examples directly. In the examples $u=63$ and only the class $8\bmod9$ needed for one preceding $O$ is prescribed. The predecessor $(2y-1)/3$ is integral and coprime to three. The final column compares every $2^d(T^d y)^{16}$ to $y^{16}$.
+Run **node collatz/checks/observation.js**. The script brackets the powers for both tests using integers, checks the duration bound, tests 120 modular constructions and replays three examples directly. In the examples $u=63$ and only the class $8\bmod9$ needed for one preceding $O$ is prescribed. The predecessor $(2y-1)/3$ is integral and coprime to three. The final column compares every $2^d(T^d y)^{16}$ to $y^{16}$.
 
 | Second odd run $L$ | First odd run $h$ | Bits of $y$ | Future comparisons passed |
 |---:|---:|---:|---:|

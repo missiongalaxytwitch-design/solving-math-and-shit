@@ -15,7 +15,7 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 We can make the observation time grow with the size of the endpoint and still realize every class from Note 047. The proof also bounds how many extra classes the addition in the odd step can introduce. Through 2,183 moves, above the stated starting threshold, there are no extra classes.
 
-[Read the argument](collatz/notes/048-windows.md) · [Run the checks](collatz/checks/windows.js)
+[Read the argument](collatz/notes/048-windows.md) · [Run the checks](collatz/checks/observation.js)
 
 ### Earlier results
 

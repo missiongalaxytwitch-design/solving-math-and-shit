@@ -528,7 +528,7 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 
 ## 2027-01-01 · 03:55 Toronto · Observation time growing with the endpoint
 
-[Working proof](notes/048-windows.md) · [Integer checks](checks/windows.js)
+[Working proof](notes/048-windows.md) · [Integer checks](checks/observation.js)
 
 **Result.** With every boundary at least the start and the start at least $2^{26}$, allowing all starts adds at most $O(k^{15.3})$ endpoint classes to the test from Note 047, out of $2\cdot3^{11k}$ eligible classes. The argument uses a cited bound on linear forms in logarithms. The lower construction keeps every earlier class available for windows up to $(\log_2 y+\delta\log_2\log_2 y)/q$ at fixed $\delta<1$, with $1/q=16\log_2(3)/15$.
 
