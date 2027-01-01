@@ -183,3 +183,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Finite checks.** Below 59,049 the best single path collects 10 of the 254 eligible ten-digit patterns. The smallest maximizing start is 27. The multiplier-only test understates the longest possible odd history at 395 and 3644. The note bounds all exceptions at fixed depth. The word search reaches depth 18.
 
 **Next question.** What restrictions do consecutive highs impose on one another when we keep the same start? In particular, which small sets of ternary residues could contain every sufficiently late high of an escaping orbit?
+
+## 2026-12-31 · 23:56 Toronto · What one path has to visit
+
+[Working proof](notes/015-forks.md) · [Exact checks](checks/forks.py)
+
+**Finite bound.** On a segment of distinct shortcut states starting at $x$ coprime to 3, at least $k+1$ residues modulo $3^k$ occur within $\max(k,\lceil\log_2(x+1)\rceil)$ steps if the segment lasts that long. A graph with too few vertices permits at most one directed cycle. A path following that cycle for too long would have two distinct states whose difference is divisible by an impossibly large product of powers of 2 and 3.
+
+**Infinite consequences.** On an escape at least $k+1$ endings recur infinitely often. There is a linear lower bound for record highs if their gaps are bounded. With arbitrary gaps, each class has at most one sufficiently short first-return word among late records. When the recurrent set grows sublinearly along a subsequence of depths, gaps longer than any fixed bound must occur at least logarithmically often in the number of records. These restrictions do not imply coverage of the full list from Note 014.
+
+**Verification and limit.** Checked 532,682 finite windows, 638,664 triples of words in the two-cycle calculation, and 65,534 offset ranges at the individual word level. A formal sequence with increasingly long odd runs attains the infinite lower bound at every depth. It need not come from an integer.
+
+**Next.** How often must a record deviate from its unique short return? Test whether a sparse collection of record endings forces long excursions often enough to limit growth on a positive orbit.

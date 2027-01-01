@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**How many endings must one path visit?**](collatz/notes/015-forks.md)
+
+If a Collatz path escapes, at least $k+1$ different endings of length $k$ in base 3 must keep coming back. We prove a version for finite stretches too. It passed 532,682 checks on ordinary paths.
+
+Counting only record highs leaves a catch. The bound for them depends on the time between highs. We also give a restriction on how soon a record can return to the same ending when those gaps are unbounded.
+
+[Run the checks](collatz/checks/forks.py) · [Read the argument for records](collatz/notes/015-forks.md#5-what-if-we-only-mark-strict-record-highs)
+
+### Earlier results
+
 [**Which record highs can one path reach?**](collatz/notes/014-peaks.md)
 
 Look at the last ten digits in base 3 of a new record high. We found 254 patterns that can occur arbitrarily late if we allow different starting numbers. Each pattern already occurs below 59,049. With one starting number, the best possible score below that height is **10 out of 254**. The smallest start achieving it is 27.
@@ -18,8 +28,6 @@ Look at the last ten digits in base 3 of a new record high. We found 254 pattern
 We give a general bound on this gap and count the patterns even when several histories lead to the same ending. An escaping path might need only a small fraction of them. The conjecture remains open.
 
 [Run the comparison](collatz/checks/peaks.py) · [See the counts](collatz/data/peaks.csv) · [Read the proof about duplicate endings](collatz/notes/014-count.md)
-
-### Earlier results
 
 [**When can the same factor keep coming back?**](collatz/notes/013-growth.md)
 
