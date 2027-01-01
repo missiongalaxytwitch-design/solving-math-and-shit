@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often can one word occur after a record?**](collatz/notes/103-window.md)
+
+A finite counting bound limits how often paths can set a record at a given site. Under additional manuscript estimates we can compare the frequency of the most common parity pattern with the smallest starting value still above a coefficient threshold. The frequency could fall to zero very slowly. We have no proof that it does.
+
+[Bounds and assumptions](collatz/notes/103-window.md) · [Run the counts](collatz/checks/window.js)
+
+### Earlier results
+
 [**Many first visits can share a long record**](collatz/notes/102-fan.md)
 
 A single target can gather more first visits than a proposed bound allows, even when we prescribe a long stretch of odd and even steps after arrival. In one example, 513 starts share 512 odd steps and all reach 1.
 
 [Construction and limitations](collatz/notes/102-fan.md) · [Run the checks](collatz/checks/fan.js)
-
-### Earlier results
 
 [**Which parity patterns could persist?**](collatz/notes/101-ranked.md)
 

@@ -1075,3 +1075,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Built and replayed fourteen families. The two largest have 513 starts each, a 1,029-bit target and a prescribed 512-step word. All of these examples reached 1.
 
 **Gap.** A growing factor is necessary. The construction does not enforce selection by the neighboring clock in Note 101. Seek an upper bound depending on the horizon and preserving cancellation from word length.
+
+## 2027-01-01 · 09:28 Toronto · Counting windows at a record
+
+[Bounds and assumptions](notes/103-window.md) · [Checks](checks/window.js)
+
+**Result.** Through date $S$ at most $3(S+1)^2X/z$ pairs set a record at site $z$ from starts through $X$. Under L16028 the exponent 2 can be reduced to 1.905947 with an ineffective constant. A one-path experiment recovers the limiting record-site masses and controls peak decay by the least surviving unit. The new conditional comparison is $M\le e\ll M^{0.094053}$.
+
+**Checks.** Exhaustive counts at eight word lengths through 18, with independent group-by-group comparisons through length 10. At 18 the largest group had 49,172 occurrences.
+
+**Gap.** The peak has no demonstrated decay. Even ruling out escape would leave the cycle problem. A factor linear in the record horizon is sometimes necessary, and it remains unclear how close the upper estimate can get.
