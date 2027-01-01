@@ -17,7 +17,7 @@ $$
 $$
 In bases 2 and 3 the necessary inequalities sharpen to **$4d+2>L$ in binary** and **$3d+1>L$ in ternary**. If even one counterexample exists, the required dimension grows at least linearly in the number of digits for all large cutoffs. The entries, field and dimension can all depend on $L$.
 
-The bound is for exact scalar output with the same digit matrices at each position. It says nothing directly about matrix inequalities, a final threshold applied to a real score, position-dependent matrices, or using a finite calculation inside an induction. A finite argument can address an infinite domain. Below, a dimension bound is precisely what lets finitely many identities propagate to every input.
+The bound is for exact scalar output with the same digit matrices at each position. It says nothing directly about matrix inequalities, unrestricted sign tests, position-dependent matrices, or using a finite calculation inside an induction. Section 5 handles bounded scores with a fixed separation. A finite argument can address an infinite domain. Below, a dimension bound is precisely what lets finitely many identities propagate to every input.
 
 **Background.** [Paper 64](https://rstation.ai/problems/collatz/papers/64) treats automatic saturated sets, including the binary equivalence with Collatz. [Paper 66, Theorem A](https://rstation.ai/problems/collatz/papers/66) treats every base and gives a stronger intersection result for automatic sets. We supply a short argument for the particular automatic obstruction we need. We combine it with the standard span test for weighted automata and reduction to finite fields. No novelty claim is made.
 
@@ -80,7 +80,23 @@ Map $A$ to a finite field so $D$ stays nonzero. In characteristic zero first cho
 
 This proves constancy over any field. Together with §1 it proves (1). Conversely, universal convergence gives the one-dimensional representation with all entries equal to 1. The equivalence leaves open whether such a small representation exists for the actual labels.
 
-## 5. Reproduction
+## 5. What if the matrices only give a score?
+
+Over the reals, even changing the matrices with the cutoff cannot keep dimension bounded if both labels exist and the score must remain bounded with a fixed gap at the decision threshold. Here we get divergence of the required dimension, without the linear rate of (1).
+
+More precisely, suppose that for arbitrarily large $L$ there are representations of dimension at most $d$ whose outputs on $1\le n<q^L$ are in $[-B,-\gamma]$ on failures and $[\gamma,B]$ on successes, with $0<\gamma\le B$ fixed. Then all starts succeed. For example, absolute approximation to the Boolean labels with uniform error strictly below $1/2$ would suffice. Subtracting $1/2$ costs at most one extra dimension.
+
+To see this, read from high to low. The residual label of a positive prefix is the function on all continuation words giving the true label after appending that word, including the empty continuation. If two labels occur, there must be infinitely many distinct residuals. Otherwise those residuals are states of a finite automaton. Appending a digit gives a well-defined transition, the first digit selects the initial residual and the empty continuation gives the output. This contradicts §2.
+
+Pick $m$ distinct residuals and, for each pair, one finite word on which they differ. A sufficiently large available cutoff covers the entire finite table of those prefixes and suffixes. Its real score matrix has rank at most $d$ by factoring at the boundary between prefix and suffix. The rows have maximum norm at most $B$ and pairwise distances at least $2\gamma$ in that norm. In their span, the open balls of radius $\gamma$ around them are disjoint and lie inside the ball of radius $B+\gamma$ centered at zero. Comparing volumes in this span gives
+$$
+                    m\le (1+B/\gamma)^d .
+$$
+This contradicts the arbitrary choice of $m$.
+
+This argument needs the ratio $B/\gamma$ bounded independently of the cutoff. It does not treat unrestricted sign tests with an arbitrarily small relative margin.
+
+## 6. Reproduction
 
 Run **node collatz/checks/digit-matrices.js**. It uses exact arithmetic modulo 7. It checks the four affine input rules on $1\le n\le64$, retains a basis of actual digit words to test the identities, replays any reported mismatch directly and separately explores the reachable finite automaton to check constancy. The two decisions must agree.
 

@@ -1703,3 +1703,7 @@ For adjacent starts, a nonzero integer difference after scaling by the two odd c
 [Working proof](notes/162-digit-matrices.md) · [Finite-field checks](checks/digit-matrices.js)
 
 An invariant scalar digit-matrix product over any field is constant. Carry calculations and a finite span test give a linear dimension lower bound for any cutoff with both reach-1 labels. The binary bound is $4d+2>L$. The checker tested 3,278 representations across five bases, including five delayed changes. Other uses of finite matrices remain possible.
+
+### 2027-01-01 · 17:22 Toronto · Scores with a fixed separation
+
+[Note 162 §5](notes/162-digit-matrices.md) now treats bounded real scores separated from the threshold by a fixed positive gap. A finite table of prefixes and continuations, with a volume bound in its row space, forces unbounded dimension if both labels occur. The matrices may vary by cutoff. No growth rate for this version is claimed.

@@ -38,7 +38,7 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 [**How far can a fixed set of digit matrices go?**](collatz/notes/162-digit-matrices.md)
 
-Suppose a pair of $d\times d$ matrices reads binary digits and outputs the exact reach-1 label for every input up to $L$ bits. If both outcomes occur there, the working proof forces $4d+2>L$. The argument also covers other bases. It leaves open the possibility of using finite calculations within an induction.
+Suppose a pair of $d\times d$ matrices reads binary digits and outputs the exact reach-1 label for every input up to $L$ bits. If both outcomes occur there, the working proof forces $4d+2>L$. The note also treats other bases and gives a weaker bound for approximate scores. Finite calculations can still play a role in an induction.
 
 [Finite-field checker](collatz/checks/digit-matrices.js)
 
