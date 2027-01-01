@@ -925,3 +925,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two exact weighted counts agreed at 61 draw counts. For $R=24$ in the octave starting at 131,072 the nine scheduled tests used just seven different dates. No start covered all eight sites. Permitting every date through $2N$ let 393 starts do so.
 
 **Gap.** A complete collection followed to 1 certifies every integer up to half the cutoff. Collecting entries does not control their future. The limit in octave size comes first.
+
+## 2027-01-01 · 07:32 Toronto · Popularity and outcomes at first entry
+
+[Argument and sources](notes/088-popularity.md) · [Checks](checks/popularity.js)
+
+**Result.** Used Plasma L15800 and L16105 to separate the popularity rank of a site from its eventual outcome in averages over rank intervals. Derived the limiting entropy deficit and a gap of $-\log p$ after filtering for success. The rank and entropy deductions use only plus trajectories. A separate application describes the distinct entries in Note 087 after a number of switches proportional to the cutoff.
+
+**Checks.** At $R=512$, all 262,144 starts passed both standard deadlines. Shortening the second one left 159,998 passes. Exhaustive scans of popularity intervals agreed with prefix sums for the visit-5 control. We set aside our weaker small-set approach after locating the December 27 estimates.
+
+**Gap.** These conclusions are conditional. We have not shown that the entropy gap tends to zero or that even one substantial rank interval has vanishing rejection fraction along arbitrarily large cutoffs.

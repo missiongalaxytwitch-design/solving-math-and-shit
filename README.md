@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Are popular entry sites more likely to reach 1?**](collatz/notes/088-popularity.md)
+
+Rank entry sites by how many paths arrive there. Under the cited estimates, every range containing a fixed share of the eligible sites has the same limiting success rate, even if chosen after testing. The proof also gives a formula for how much the distribution changes when we keep only successes.
+
+[Read the argument](collatz/notes/088-popularity.md) · [Run the checks](collatz/checks/popularity.js)
+
+### Earlier results
+
 [**How many different entries do the switch tests see?**](collatz/notes/087-coverage.md)
 
 Some switched paths merge and some small numbers appear much more often than others. Under the stated assumptions, we locate the transition to seeing every eligible first entry below a cutoff. A finite example shows how repeated observation times can leave some entries out of reach.
 
 [Read the argument](collatz/notes/087-coverage.md) · [Run the checks](collatz/checks/coverage.js)
-
-### Earlier results
 
 [**How quickly can the acceptance fraction fall?**](collatz/notes/086-persistence.md)
 
