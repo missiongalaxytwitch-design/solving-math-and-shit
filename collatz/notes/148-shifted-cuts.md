@@ -15,12 +15,12 @@ Use [Bařina's verification below $2^{71}$](https://doi.org/10.1007/s11227-025-0
 * At most 207 runs between two starts of height at most 81 allow fewer than $k_{93}-4\cdot10^{18}$ odd departures. This follows from the recorded slack $4\,533\,143\,174\,791\,487\,508$ in the comparison that also includes 24 short arcs.
 * Use the six height entries below with the original index convention.
 
-$
+$$
 \begin{array}{c|rrrrrr}
 j&208&212&218&221&222&223\\ \hline
 h_j&1330&840&495&311&304&294
 \end{array}
-$
+$$
 
 Their meaning is given in §3. They rely on the earlier length bounds, anchor comparisons and residue tests in the manuscript.
 * Use the two zero-survivor results from [the ordered tests](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/ordered_cuts.prefix), including coverage of every opening input and the stopping bounds in [the algorithm](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/prefix.cpp). Section 6 checks that the same cuts suffice.
