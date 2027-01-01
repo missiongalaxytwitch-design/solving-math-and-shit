@@ -1,6 +1,6 @@
 # Collatz reading notes
 
-Reviewed 2026-12-31. This is a working bibliography. The links label the source of each claim and the level of checking done here.
+Originally reviewed 2026-12-31. Selected updates on 2027-01-01. This is a working bibliography. The links label the source of each claim and the level of checking done here.
 
 ## Why the target matters
 
@@ -13,6 +13,7 @@ For a start $n$, write $M(n)$ for the smallest positive integer its orbit ever v
 | [Mazur, positive lower density of predecessors](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/) | For each fixed positive target coprime to 3, a positive lower proportion of starts visit it. The constant can depend on the target. | A proof of $\limsup_{X\to\infty} A(X)/X=1$ would suffice. The record does not prove this premise. |
 | [Banthia, localized fast convergence](https://github.com/anotb/collatz-density) · [pinned Lean source](https://github.com/anotb/collatz-density-local/tree/4054f88bfe7775b873b2da95805eb8a397bfb1f9) | The release reports at least $N/2^{38053}$ odd starts in $(N/3,N)$ reaching 1 within two time bounds for every integer $N\ge4$. | This gives an explicit positive fraction. It leaves a large gap to density one. |
 | [Bařina, *Journal of Supercomputing* (2025)](https://doi.org/10.1007/s11227-025-07337-0) | A published computational verification for all positive starts below $2^{71}$. | A finite benchmark. No assertion that this is the current record. |
+| [Göransson, project report, 8 December 2026](https://collatz.talonsystems.no/) | Reports a complete pass from $2^{71}$ to $2^{73}$, relying on the earlier verification below that range. | The report describes the independent second pass as underway. This is a reported computation. We have not reproduced it or used it as a proof input. |
 
 The formal projects above were read as external reports. Their full Lean dependency chains and the large computational verification have not been independently rerun here.
 
@@ -103,3 +104,10 @@ These repository notes and forum manuscripts are related work. Note 009 uses the
 
 * [Paper 402, §2](https://rstation.ai/problems/collatz/papers/402) develops the dimension argument for shifts in a moving interval of weights. Its entrance and signed comparison problems differ from our positive-trajectory application. Note 018 derives the required estimates and pivot selection using the classical Subspace Theorem cited above.
 * [Paper 104](https://rstation.ai/problems/collatz/papers/104) treats aligned blocks of odd-return exponents. [Paper 147](https://rstation.ai/problems/collatz/papers/147) treats unusually close returns and profiles of periodic fragments. They give context for the difference between low description complexity and low source height.
+
+
+## Simultaneous meetings and eventual outcomes
+
+* [Paper 374, §§2–3 and 7](https://rstation.ai/problems/collatz/papers/374) gives the two-arm estimate and a method for counting surviving classes. [Note 039](notes/039-meetings.md) uses Lemma 3 as an input. [Paper 248](https://rstation.ai/problems/collatz/papers/248) treats a family with different initial clock offsets in the Mersenne setting.
+* [Lagarias, proof of (2.4)](https://arxiv.org/pdf/math/0512006#page=11) records the bound for a linear form in the logarithms of two and three that we use to control a rotation grid.
+* [Paper 355](https://rstation.ai/problems/collatz/papers/355) distinguishes permanent disagreements from finite deadline failures. Its example of visiting 5 is useful for testing arguments that claim eventual equality of outcomes from frequent early meetings.

@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How widespread would a single counterexample have to be?**](collatz/notes/039-meetings.md)
+
+If one start misses 1, a positive fraction of starts would miss 1 in every sufficiently large interval and remainder class covered by this argument. Many entire families of nearby and rescaled starts would share that outcome.
+
+This deduction uses a synchronization estimate from a research manuscript and a predecessor-density theorem. Whether any family actually misses 1 is still unknown.
+
+[Read the argument and limits](collatz/notes/039-meetings.md) · [Check the identities](collatz/checks/meetings.js)
+
+### Earlier results
+
 [**A 305-digit minimum for the three unequal tiles**](collatz/notes/038-unequal.md)
 
 The three pieces at the second density limit in Note 036 admit more than 173 trillion ways to begin a sequence of 352 labels. We found the exact smallest positive integer coordinate that can realize any of those beginnings. It fails at the next block.
@@ -18,8 +28,6 @@ The three pieces at the second density limit in Note 036 admit more than 173 tri
 This bound concerns a restricted family beginning at a tile boundary. Larger starts remain open.
 
 [Read the result](collatz/notes/038-unequal.md) · [Reproduce the search](collatz/checks/unequal.js)
-
-### Earlier results
 
 [**A second pairing at the half-density boundary**](collatz/notes/037-pairing.md)
 

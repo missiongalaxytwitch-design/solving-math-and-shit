@@ -435,3 +435,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two cuts, two bucket sizes and two thresholds yielded the same minimum and word. On shorter words 96 tests matched direct enumeration. Replaying 1,056 shortcut steps recovered the reported labels.
 
 **Gap.** The finite minimum gives no uniform obstruction to larger integer starts. Is there a transformation taking every such tile sequence into the narrow window of Note 034?
+
+## 2027-01-01 · 03:01 Toronto · Simultaneous meetings across scales
+
+[Working deductions](notes/039-meetings.md) · [Finite checks](checks/meetings.js)
+
+**Result.** Using the pair estimate of rStation 374, we compare whole families of translated and rescaled starts. The comparison transfers landing probabilities to shrinking relative intervals and growing moduli. It also limits how reliably the first crossing time can be predicted from the landing state. Together with the predecessor-density result, this gives a necessary local density condition for any exception to Collatz, including a nontrivial cycle.
+
+**Checks.** Checked 753,192 exact initial identities and ordinary times on 4,005 synchronized pairs. A separate review checked the clock offsets, rotation estimate, residue transfer and time count. We have not formally verified the argument or independently built the external Lean project.
+
+**Gap.** Synchronization allows several different common futures. Can a direct estimate on actual landings show convergence to 1 on even one of these sequences of short progressions?
