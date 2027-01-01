@@ -229,3 +229,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Method and checks.** Adapting the monomial argument of paper 402 lets us count a repeated block once when the intermediate states are sufficiently large. A suffix argument then lets us work from an exponential lower bound on the endpoint alone. We give a counterexample to one version of the estimate with unrestricted initial size. The program calculates 56 exact minima on positive paths, and checks 3,072 decompositions of short words.
 
 **Remaining question.** Long intervals with almost no even steps can have irregularly placed interruptions. Does near-maximal arithmetic cost alone force a substantial source size when those interruptions defeat every small dictionary? The proof so far depends on the structure of the run lengths.
+
+## 2027-01-01 · 00:28 Toronto · Rare breaks force deep individual drops
+
+[Working proof](notes/019-drops.md) · [Exact checks and rate table](checks/drops.py)
+
+**Finding.** Suppose an escape's running maximum has a positive lower exponential rate and we count gaps longer than one step among the first $J$ record gaps. If this count divided by $\ln J$ has finite liminf $C$, we force individual excursions whose drop after discounting the end runs is at least a limiting fraction $(\exp(1/C)-1)/\log_2(3/2)$ of the log height. This also limits the lower growth rates of the actual states and the running maximum separately.
+
+**Checks.** Of 14,927 distinct multi-step record gaps obtained from seeds through 50,000 in windows of at most 256 steps, 30 pass the positive adjusted-drop test. The path from 49,209 gives a concrete witness. No limiting frequency is inferred from the sample.
+
+**Open.** There is no argument forcing the sparseness or growth hypotheses. The repeated-block estimate in Note 018 and the excursion estimate here suggest checking whether the interior of a forced drop can have low complexity when its end runs are short.

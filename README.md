@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When rare breaks force deep drops**](collatz/notes/019-drops.md)
+
+The shortcut path from 49,209 climbs to a record of 83,042, falls to 703 and then sets its next high at 83,501. How deep would those drops have to be if a path escaped?
+
+Our new bound applies when the running maximum grows at least exponentially and runs of consecutive highs rarely break. It forces deep drops on individual excursions, even after discounting the first and last runs. We have no proof that every escape would meet those conditions.
+
+[Check the sample](collatz/checks/drops.py) · [See the rate bounds](collatz/notes/019-drops.md#5-passing-to-growth-rates)
+
+### Earlier results
+
 [**How big must the starting record be?**](collatz/notes/018-dictionary.md)
 
 The previous examples could repeat the same long excursion below a record, but they used enormous starting numbers. We can now show that the size is unavoidable for this family. In the long run the starting high needs about one binary digit per prescribed step.
@@ -18,8 +28,6 @@ The previous examples could repeat the same long excursion below a record, but t
 For our two 12,984-step examples the smallest starting records have 12,985 and 12,986 bits. Both trajectories still have 8,354-bit values at their lowest point. The proof uses repeated sections of the climb. We do not know whether a general escaping path would have enough repetition.
 
 [Compute the minima](collatz/checks/dictionary.py) · [See the exact results](collatz/data/dictionary.csv)
-
-### Earlier results
 
 [**Can better cuts reduce the cost of a long gap?**](collatz/notes/017-cuts.md)
 
