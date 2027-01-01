@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A seventh-root lower bound on tripling failures**](collatz/notes/068-weights.md)
+
+One hypothetical failure would force many more at every larger scale. The proof uses 415 paths and checks that distinct paths never claim the same child. It also strengthens the finite experiment for visiting 5. No counterexample or contradiction is known here.
+
+[Read the proof](collatz/notes/068-weights.md) · [Run the exact checks](collatz/checks/weights.js)
+
+### Earlier results
+
 [**What the branching proof can detect in a finite graph**](collatz/notes/067-routing.md)
 
 Remove the edge from 5 to 8. The branching construction still works, giving routes between 1 and 5 with no shared test edges. At the largest cutoff, we found 1,768 pairs that differ on visiting 5. Every checked orbit reached 1. The proof also gives a lower bound on failures of a finite-height test.
 
 [Read the argument](collatz/notes/067-routing.md) · [Reproduce the experiment](collatz/checks/routing.js)
-
-### Earlier results
 
 [**A binary tree of distinct tripling failures**](collatz/notes/066-branching.md)
 

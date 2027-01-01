@@ -725,3 +725,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the height inequalities and the two root pairs. At $Y=10^8$, all 25,555 terminal pairs reached 1 on both arms. Of these, 891 visited 5 only on the smaller arm and 877 only on the larger arm. Separate forward calculations reproduced the counts.
 
 **Gap.** The finite-height test can fail by overshooting the cap. Branching is also possible for labels with genuine disagreements along orbits that converge.
+
+## 2027-01-01 · 05:39 Toronto · Extra paths and a seventh-root bound
+
+[Working proof](notes/068-weights.md) · [Certificate](checks/weights.js)
+
+**Result.** Any witness $u$ of Note 064 forces at least $0.36508(Y/u)^{1/7}$ distinct witnesses in $(Y,25000Y]$ for every integer $Y\ge u$. The route counts of Note 067 improve as well. Extra paths need only apply on part of the input set.
+
+**Checks.** Verified all 415 words, 1,593 disjoint output progressions and the stationary integer inequalities on 3,888 input classes. The minimum weight after stabilization is 36,508 out of 100,000.
+
+**Gap.** The control label for visiting 5 also has growing disagreement counts. An argument distinguishing global invariance at every edge from invariance with one missing edge would address a limitation of this method.
