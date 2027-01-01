@@ -845,3 +845,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Labeled the four graphs with caps from 3,072 through 1,572,864 and separately replayed both arms of every pair. At $Y=262144$ the screen retained 120,553 pairs and 25,454 apparent disagreements. Every tested orbit reached 1.
 
 **Gap.** The finite criterion would suffice if the normalized count had lower limit zero. No such bound is known here. The remaining apparent disagreements are a warning about slow convergence.
+
+## 2027-01-01 · 06:46 Toronto · A threshold for screening temporary disagreements
+
+[Proof and conditional extension](notes/080-late.md) · [Integer checks](checks/late.js)
+
+**Result.** A reversible replacement of initial parity strings counts pairs that stay below the cap through $t$ and then split in height. The finite-time order is $2^{-\kappa t}t^{-3/2}$, with $\kappa=1-H_2(1/\log_2 3)$. Under the manuscript inputs a positive proportion in the transition range both reach 1 but only one passes the cap. The shorter screen keeps Note 079's normalized limit exactly when $2\kappa t+3\log_2 t-\log_2\log_2 Y\to+\infty$, for growing $t$ up to the original deadline.
+
+**Checks.** Verified 11,766 prefix replacements at length 18 and constructed adjusted count gaps in both directions. At $Y=262144$, all 25,454 disagreements left after six steps had both tilted minima equal to 1. Watching for 90 steps left five disagreements.
+
+**Gap.** The estimate measures the extra disagreements admitted by shortening the screen. We still need to control the original normalized count.

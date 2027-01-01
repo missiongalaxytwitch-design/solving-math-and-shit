@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How long should the early exit test run?**](collatz/notes/080-late.md)
+
+A short watch can mistake a late climb for a permanent failure. We count how often one path climbs past the cap while its partner stays below it. With the cited research assumptions this gives a sharp timing threshold for the test in Note 079.
+
+[Read the argument](collatz/notes/080-late.md) · [Run the checks](collatz/checks/late.js)
+
+### Earlier results
+
 [**A finite test that discards early exits**](collatz/notes/079-screen.md)
 
 Build a graph up to six times the sample size and skip pairs that leave it early. Under the cited assumptions, the remaining count still detects a hypothetical failure in the limit. At the largest size tested, every remaining difference was temporary.
 
 [Read the criterion](collatz/notes/079-screen.md) · [Run the finite test](collatz/checks/screen.js)
-
-### Earlier results
 
 [**Which representative comes from which arm?**](collatz/notes/078-ordered.md)
 
