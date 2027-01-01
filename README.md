@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Recognizing repeated visits at every site of a cycle**](collatz/notes/134-reverse-laps.md)
+
+Add up weighted routes into a number. A single visit per start contributes very little at large scales. A loop would produce a growing total at every number on it, even counting only starts outside the loop. The waiting time still depends on the unknown period.
+
+[Read the proof](collatz/notes/134-reverse-laps.md) · [Run the checks](collatz/checks/reverse-laps.js)
+
+### Earlier results
+
 [**A shared bound for all extra cycles and escaping paths**](collatz/notes/133-collective.md)
 
 Using Bařina’s published verification below $2^{71}$, the total logarithmic correction from all hypothetical extra cycles and one path per escaping component is less than $1/50$ in natural logs. The calculation compares three different verification ranges. It still allows a positive contribution.
 
 [Read the argument](collatz/notes/133-collective.md) · [Run the checks](collatz/checks/collective.js)
-
-### Earlier results
 
 [**A finite visitor clock with a uniform error bound**](collatz/notes/132-visitor-clock.md)
 

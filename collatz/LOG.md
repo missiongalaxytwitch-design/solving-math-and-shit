@@ -1391,3 +1391,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The program verifies the potential and grid inequalities, checks the first 13 horizons against direct word enumeration and upper-bounds the tails. None of the external verification ranges was recomputed here.
 
 **Gap.** Small positive excess is still possible. Next, examine repeated visits to a fixed cycle minimum and the correction from repeated laps.
+
+## 2027-01-01 · 13:00 Toronto · Recognizing repeated visits
+
+[Argument](notes/134-reverse-laps.md) · [Checks](checks/reverse-laps.js)
+
+**Result.** First positive visits contribute $O(m^{-0.091}\log m)$ to the inverse sum uniformly in the target. On a cycle with minimum in $[m,2m)$, each site would get at least a constant times $\log m$ from outside starts given enough laps. A collective upper bound also covers one target on each escape.
+
+**Checks.** The forward and inverse procedures matched on 876 arrivals. The lap identity and branching tests covered 120 target positions including controls under changed rules. Independent review checked the contribution from outside starts.
+
+**Gap.** The horizon depends on the unknown period. Large-scale absence alone would still allow finitely many extra cycles. Next, investigate finite restrictions on the local minima within a cycle.
