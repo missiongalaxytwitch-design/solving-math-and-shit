@@ -405,3 +405,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested the scaled recurrence on 1,024 paths, the root-removal step on 5,536 zero runs and cancellation with divisibility on eight examples. The proof handles coefficients of either sign.
 
 **Gap.** The sequence could be complicated enough to satisfy both lower bounds. Next, combine these arithmetic constraints with the order restrictions at $H=3,10$.
+
+## 2027-01-01 · 02:44 Toronto · Two density limits and the first failing block
+
+[Working proof and finite search](notes/036-tiles.md) · [Checks](checks/tiles.js)
+
+**Result.** At $H=3$ a bounded deficit from half ones forces eventual concatenations of two tiles. At $H=10$ the deficit uses both the number of ones and the number of adjacent pairs of ones. A bounded deficit there forces a three-tile list. Arbitrary mixtures meet the respective real inequalities, but integer paths would have to vary the tiles frequently by Note 035.
+
+**Checks.** A finite search covering the full order constraints for 50 and 80 choices gives minimum positive integer coordinates above $2^{158}$ and $2^{198}$. The two minimizers require digits 2 and 4 at the next block, both forbidden. Direct enumeration agreed on all 16 shorter instances. At $H=10$ omitting suffix tests across the split would have given an incorrect minimum.
+
+**Gap.** Can the integer condition ever hold through an infinite mixture? In the two-tile case a further alignment gives the two choices $01,10$ with consecutive $10$ forbidden. This suggests applying the determinant estimate of Note 034 to a new recurrence.

@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which patterns can survive at the density limit?**](collatz/notes/036-tiles.md)
+
+At the two remaining cutoffs in Note 033, a path that stays close to its limiting count must eventually use a list of just two or three pieces. Every mixture on each list passes the real inequalities. The integer requirement remains open.
+
+We also found the smallest positive candidates for 50 and 80 block choices under the respective order constraints. Both fail at the next block. The search leaves larger starts open.
+
+[Read the proof and computation](collatz/notes/036-tiles.md) · [Reproduce the search](collatz/checks/tiles.js)
+
+### Earlier results
+
 [**How often must a linear prediction fail?**](collatz/notes/035-filters.md)
 
 For the two-pattern paths in Note 033, even a linear rule chosen after inspecting the data would need to fail in many separate stretches. We give a lower bound on the number of stretches and on the length of a recurrence that fits a whole prefix exactly.
@@ -18,8 +28,6 @@ For the two-pattern paths in Note 033, even a linear rule chosen after inspectin
 This is a necessary condition on a hypothetical path. The proof also applies to suitably weighted data from paths with more varied step patterns.
 
 [Read the proof](collatz/notes/035-filters.md) · [Run the checks](collatz/checks/filters.js)
-
-### Earlier results
 
 [**How large must a starting number be to sustain two possible patterns?**](collatz/notes/034-heights.md)
 
