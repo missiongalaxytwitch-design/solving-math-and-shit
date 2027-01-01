@@ -1761,3 +1761,9 @@ Without any matrix hypothesis, the working pair-merger estimate gives uniform co
 [Working proof](notes/169-head-network.md) · [Checks](checks/head-network.js)
 
 The large window of Note 168 can be represented on at most $k^{43}$ vertices by stopping at the first tilted minimum and discarding pairs with a large endpoint. The capacities still require a much larger enumeration. The proof combines the progression estimate in Note 161 and the meeting estimate of Note 167 to remove those endpoints uniformly for every cut. A 2,621,440-pair experiment gave 47 retained nonloop edges even though all sample paths reached 1. The next target is an upper bound on capacity leaving the class of 1 after adding ordinary connections between heads.
+
+### 2027-01-01 · 18:16 Toronto · A disjoint budget for odd departures
+
+[Branch-density argument](notes/168a-branch-budget.md) · [Exact checks](checks/branch-budget.py)
+
+Unused inverse branches of an escaping ray have disjoint basins. The uniform unit lower-density estimate bounds the cumulative odd reciprocal loss by the density of its component, sharpened by subtracting the starting basin's lower density. Combined with the weighted law of Note 116 this gives a quadratic bound on the discrepancy between the total escape density and its reciprocal-product remainder, improving the prior exponent of about 1.05. A finite one-sided success certificate and a cycle-defect bound use the same allocation. The exact checks passed through 262,144 starts on five paths, including the single periodic-entry exception. The density inputs are explicitly retained as dependencies; no Lean build, zero-density proof or counterexample is claimed.
