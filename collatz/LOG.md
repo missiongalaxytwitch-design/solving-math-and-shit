@@ -785,3 +785,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Replayed all 133,328 pairs in a fixed band with cached peaks and direct iteration. All reached 1. Among them 603 pairs crossed the starting cap at different values but ultimately reached the same high peak. Another 4,113 only showed a difference for some higher cap.
 
 **Gap.** The count of disagreements dropped in the sample as caps increased, yet individual pairs entered as well as left the set. We need an upper bound that accounts for newly appearing disagreements.
+
+## 2027-01-01 · 06:16 Toronto · Counting shared first exits
+
+[Proof](notes/074-shared.md) · [Checks](checks/shared.js)
+
+**Result.** For $X=2^m$ and $16X\le H\le X^{(3/4)\log_2 3}$, pairs that meet after five shortcuts give order $X^2/H$ distinct first exits by step $m-3$. A second moment estimate handles collisions with different arrival times. Separate arguments give an unrestricted upper bound and a conditional refinement using paper 448.
+
+**Checks.** Verified merger identities, crossing times and collision bounds in six samples. The largest progression sample had 23,846 distinct exits, with odd-count gaps up to eight among paths sharing an exit.
+
+**Gap.** These are all loops in the comparison graph. Even the correct order of magnitude for the number of exits can be attained without a single disagreement. We still need to isolate the contribution of late returns from small numbers.

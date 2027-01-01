@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many different exits can the two arms share?**](collatz/notes/074-shared.md)
+
+Two paths that meet after just five steps can account for a surprising number of distinct exits. We bound how often different pairs reuse the same exit. In one finite check, 24,431 selected pairs produced 23,846 different exits, all shared within each pair.
+
+[Read the proof](collatz/notes/074-shared.md) · [Reproduce the counts](collatz/checks/shared.js)
+
+### Earlier results
+
 [**Which high excursions are really distinct?**](collatz/notes/073-ceilings.md)
 
 49,151 and its triple both reach 1. Raise the height cap and the pair goes from two apparent failures to one, then to none. We tracked 133,328 pairs and proved a constraint on the exact first value at which an orbit crosses a cap.
 
 [Read the proof and experiment](collatz/notes/073-ceilings.md) · [Reproduce the counts](collatz/checks/ceilings.js)
-
-### Earlier results
 
 [**Comparing a coloring at two different scales**](collatz/notes/072-scales.md)
 
