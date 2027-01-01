@@ -269,3 +269,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Check.** We solved 41,680,884 linear equations or constant tests covering every possible positive start at spans 2 through 16. There were 254 three-date progressions and 1,926 four-date equalities. We also checked consecutive translations directly on the trajectory from 27.
 
 **Limit.** The growth corollary requires a positive lower exponential rate for actual values. The proof gives no effective onset. Sparse simultaneous equalities at distant dates and escapes with eventually unique sums are still possible under these bounds.
+
+## 2027-01-01 · 01:09 Toronto · A sharp count across two windows
+
+[Working proof](notes/023-multiplicity.md) · [Integer certificate](checks/multiplicity.py)
+
+**Finding.** In two simple shortcut windows of lengths $m,n$ with $p,q$ odd inputs, a prescribed sum above $4\cdot2^{m+n}(3/2)^{p+q}$ occurs in at most three pairs, or at most two for a fixed date gap. The windows can be arbitrarily far apart. One path from 373,075 attains both bounds for the sum 479,670.
+
+**Checks.** A determinant bound puts the multipliers on a line. Valuations restrict the order of the matches. An explicit application of Matveev's theorem and a calculation over 17,412 triples of integers leave one candidate for three matches at a fixed gap. The actual parity words of that candidate give incompatible offsets.
+
+**Open.** The bound limits very large sums on long trajectories. Can the number of representations of a smaller sum be controlled across many windows without paying separately for every pair of windows? No resolution of the conjecture follows.

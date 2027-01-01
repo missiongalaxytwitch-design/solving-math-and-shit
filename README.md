@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**One sum, two windows, at most three matches**](collatz/notes/023-multiplicity.md)
+
+Starting from 373,075, three pairs of values add up to 479,670. Each pair takes one number from the first seven values and another from steps 108 through 115.
+
+We give a proof that three is the most possible once the sum exceeds a threshold set by the two stretches. Their distance apart is unrestricted. Only two matches are possible if the distance between the paired dates stays fixed. The same example reaches both limits.
+
+[See the arithmetic certificate](collatz/checks/multiplicity.py) · [Read the conditions](collatz/notes/023-multiplicity.md#1-statement-and-consequences)
+
+### Earlier results
+
 [**Equal sums force a low point**](collatz/notes/022-sidon.md)
 
 Starting at 589,760, the values at steps 0 and 10 have the same sum as those at steps 12 and 16. The search checks pair sums for every positive starting integer through a span of 16 shortcut steps by solving one linear equation per candidate in each parity class.
@@ -18,8 +28,6 @@ Starting at 589,760, the values at steps 0 and 10 have the same sum as those at 
 The working proof shows that on much longer stretches an exact equality forces the path to visit a comparatively small number. An escape whose values eventually grow at least exponentially could have only finitely many equalities of this kind. Whether an escape exists remains open.
 
 [See the full counts](collatz/data/sidon.csv) · [Reproduce the search](collatz/checks/sidon.py)
-
-### Earlier results
 
 [**Four windows can cancel without matching in pairs**](collatz/notes/021-four.md)
 
