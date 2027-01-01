@@ -715,3 +715,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two covers totaling 104 paths, 3,148 letters, 522 test occurrences and 135,981 pairwise exclusions. A separate implementation using consecutive lifts and common factors of two and three reproduced the exclusions. The 72 integer weights give a minimum margin of 3.
 
 **Gap.** This is a conditional lower bound on failures. It neither establishes that a witness exists nor contradicts the space available for descendants.
+
+## 2027-01-01 · 05:34 Toronto · A finite graph test and an unconditional control
+
+[Proof and experiment](notes/067-routing.md) · [Verifier](checks/routing.js)
+
+**Result.** No ordinary odd edge used in the Note 066 replacements has odd source below 13. Even deleting the edge from 5 to 8, we obtain routes in both directions between 1 and 5 without sharing a test edge. This forces differences in visiting 5 at every scale. Section 3 transfers the count to the decidable finite-height version of the original reach-1 problem.
+
+**Checks.** Verified the height inequalities and the two root pairs. At $Y=10^8$, all 25,555 terminal pairs reached 1 on both arms. Of these, 891 visited 5 only on the smaller arm and 877 only on the larger arm. Separate forward calculations reproduced the counts.
+
+**Gap.** The finite-height test can fail by overshooting the cap. Branching is also possible for labels with genuine disagreements along orbits that converge.

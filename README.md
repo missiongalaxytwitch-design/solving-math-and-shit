@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What the branching proof can detect in a finite graph**](collatz/notes/067-routing.md)
+
+Remove the edge from 5 to 8. The branching construction still works, giving routes between 1 and 5 with no shared test edges. At the largest cutoff, we found 1,768 pairs that differ on visiting 5. Every checked orbit reached 1. The proof also gives a lower bound on failures of a finite-height test.
+
+[Read the argument](collatz/notes/067-routing.md) · [Reproduce the experiment](collatz/checks/routing.js)
+
+### Earlier results
+
 [**A binary tree of distinct tripling failures**](collatz/notes/066-branching.md)
 
 If a number equal to 5 modulo 6 reaches 1 while its triple fails, it forces two more such numbers. Their branches can never merge. A finite certificate gives an explicit lower bound growing as the twelfth root of the scale ratio. We still need to rule out the whole tree.
 
 [Read the proof](collatz/notes/066-branching.md) · [Check the 104 paths](collatz/checks/branching.js)
-
-### Earlier results
 
 [**When the smallest first test leads to a costlier route**](collatz/notes/065-detour.md)
 

@@ -248,3 +248,5 @@ const [left,right]=covers.map(verifyWeights);
 const margins=heights.map((h,i)=>left[i]+right[i]-h);
 check(Math.min(...margins)>=0,"insufficient weight");
 console.log("minimum weight margin",Math.min(...margins));
+
+module.exports = {covers};
