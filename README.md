@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**When does a narrow window contain a start for every arrival time?**](collatz/notes/171-arrival-window.md)
+
+With eight odd steps on the way to 1, a moving window about 160 integers wide misses six dates in a repeating cycle of 13,122. Doubling its width covers every late date. A general argument locates the threshold on the exponential scale, even if the destination itself were to escape.
+
+[Reproduce the counts](collatz/checks/arrival-window.py) · [Distinct-visit test](collatz/notes/170a-distinct-score.md) · [Sharper gap for that test](collatz/notes/170b-odd-unit-packing.md)
+
+### Earlier results
+
 [**How much can remain after the first parity count?**](collatz/notes/170-tilt-count.md)
 
 Counting how many paths share one endpoint improves the bound on the number of low points used in the tripling graph. It also limits the combined weight of smaller visitors across all odd-step levels of a hypothetical escape. Neither estimate rules escape out.
 
 [Exact checks](collatz/checks/tilt-count.py) · [Related result on unused inverse branches](collatz/notes/168a-branch-budget.md)
-
-### Earlier results
 
 [**What the tripling test can see before paths reach 1**](collatz/notes/169-head-network.md)
 

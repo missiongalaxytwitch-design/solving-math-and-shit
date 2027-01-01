@@ -1795,3 +1795,13 @@ Counting only odd sites, minimizing the distinct-path packing recurrence over th
 [Accelerated-map proof](notes/170b-odd-unit-packing.md) · [Exact certificate](checks/odd-unit-packing.py)
 
 A fixed odd-index shift injects the low images of distinct odd-unit sites, while a residue count bounds the high ones using both the valuation budget and the modulus-three restriction. The empty verified range initializes a finer height grid. Three exact bootstrap passes tighten the uniform logarithmic-loss bound from 0.214 to below 1/12 and raise the distinct-visit failure-product threshold from 4/5 to 23/25; any hypothetical additional cycle has shortcut defect below 0.121, independent of period. The certificate passes 1,584 direct residue/interval checks and 1,811 packing comparisons on 35 ordinary high segments, plus exact rational tail and logarithm checks. The published verification threshold is an input, not a local replay. No density assumption is needed for the packing result; the moment test still lacks its decisive upper bound and no formal verification or solution is claimed.
+
+## 2027-01-01 · 18:40 Toronto · Six missing dates and the width for full coverage
+
+[Exact arrival windows](notes/171-arrival-window.md) · [Integer checks](checks/arrival-window.py)
+
+For first arrivals from units with exactly j odd moves, an affine correction and a rotation modulo a power of three give an exact repeating count for every unit target. A cyclic shift argument proves the order of its mean. With the inverse entropy and signature estimates, the width needed to cover every late date has exponential rate κ − log₂ 3 per odd move. At the critical exponential scale the occupied fraction tends to zero and multiplicities on occupied dates grow on average. Above it there are many increasing right inverses defined simultaneously on all positive units.
+
+**Checks.** 78 coefficient tables, 131,070 forward inputs, 6,960 date comparisons and direct replay of the six missing dates for the eight-odd-step example all passed.
+
+**Gap.** The profile is the same up to rotation for every unit target. These tests cannot distinguish a hypothetical failing destination from 1. The optimal polynomial correction to the width remains open. The asymptotic entropy inputs were not formally verified.
