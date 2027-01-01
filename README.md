@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A sharp limit on a proposed shortcut**](collatz/notes/040-centered.md)
+
+The three patterns from Note 038 cannot all be brought into the narrow window of Note 034 by taking a fixed integer combination of shifts. The best possible uniform distance is about 0.08379. The earlier argument requires at most 0.0625.
+
+A short argument explains why the shortcut fails. A separate exact calculation finds the best possible formula. The result leaves open what happens if the integer requirement rules out some of the patterns.
+
+[Read the argument](collatz/notes/040-centered.md) · [Run the classification](collatz/checks/centered.js)
+
+### Earlier results
+
 [**How widespread would a single counterexample have to be?**](collatz/notes/039-meetings.md)
 
 If one start misses 1, a positive fraction of starts would miss 1 in every sufficiently large interval and remainder class covered by this argument. Many entire families of nearby and rescaled starts would share that outcome.
@@ -18,8 +28,6 @@ If one start misses 1, a positive fraction of starts would miss 1 in every suffi
 This deduction uses a synchronization estimate from a research manuscript and a predecessor-density theorem. Whether any family actually misses 1 is still unknown.
 
 [Read the argument and limits](collatz/notes/039-meetings.md) · [Check the identities](collatz/checks/meetings.js)
-
-### Earlier results
 
 [**A 305-digit minimum for the three unequal tiles**](collatz/notes/038-unequal.md)
 

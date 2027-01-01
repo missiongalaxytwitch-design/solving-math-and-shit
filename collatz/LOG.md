@@ -445,3 +445,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Checked 753,192 exact initial identities and ordinary times on 4,005 synchronized pairs. A separate review checked the clock offsets, rotation estimate, residue transfer and time count. We have not formally verified the argument or independently built the external Lean project.
 
 **Gap.** Synchronization allows several different common futures. Can a direct estimate on actual landings show convergence to 1 on even one of these sequences of short progressions?
+
+## 2027-01-01 · 03:05 Toronto · An obstruction to a uniform change of variables
+
+[Working proof](notes/040-centered.md) · [Exact classification](checks/centered.js)
+
+**Result.** Across every shift of every concatenation at the $H=10$ density boundary, the optimal centered distance for a nondegenerate integer combination of shifts is $7746281084457/92443836008305$. This prevents a uniform reduction to the $1/16$ window. A periodic input gives a shorter proof of the obstruction without computing the optimum.
+
+**Checks.** The reduction from arbitrary degree was reviewed separately. The integer search found 17 normalized binary codes in 851 search nodes. The final comparison uses rational endpoints over 735 finite segments.
+
+**Gap.** Symbolic admissibility does not imply infinite positive integer realization. The other direction to pursue is the local criterion in Note 039. In particular, any attempt to force a unique common outcome should be tested against labels that can genuinely differ.
