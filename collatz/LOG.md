@@ -1065,3 +1065,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Exhaustive samples at four heights through $m=20$. Two selected neighbors with 15 and 24 extra odd steps and long stretches after the record still reached 1.
 
 **Gap.** No vanishing bound on the most common word has been proved. Excluding escape alone would still leave other cycles.
+
+## 2027-01-01 · 09:23 Toronto · First visits sharing a record
+
+[Construction](notes/102-fan.md) · [Checks](checks/fan.js)
+
+**Result.** Any length-$k$ word staying strictly above the coefficient barrier can follow a record at a common site $z$ for $k+1$ nested first visits from below $4z$. This disproves a uniform constant times $X/z$ estimate on record arrivals. The extension to every larger octave and the guarantee of successful examples at all sufficiently large lengths use separate manuscript inputs.
+
+**Checks.** Built and replayed fourteen families. The two largest have 513 starts each, a 1,029-bit target and a prescribed 512-step word. All of these examples reached 1.
+
+**Gap.** A growing factor is necessary. The construction does not enforce selection by the neighboring clock in Note 101. Seek an upper bound depending on the horizon and preserving cancellation from word length.

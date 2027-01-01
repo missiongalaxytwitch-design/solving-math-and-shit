@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Many first visits can share a long record**](collatz/notes/102-fan.md)
+
+A single target can gather more first visits than a proposed bound allows, even when we prescribe a long stretch of odd and even steps after arrival. In one example, 513 starts share 512 odd steps and all reach 1.
+
+[Construction and limitations](collatz/notes/102-fan.md) · [Run the checks](collatz/checks/fan.js)
+
+### Earlier results
+
 [**Which parity patterns could persist?**](collatz/notes/101-ranked.md)
 
 One neighbor was 15 odd steps ahead when the other reached 1. It finished 100 shortcuts later. Under the cited manuscript results, an actual escape would make a single growing parity pattern recur on a positive share of a carefully defined sample. The missing step is bounding how often the most common pattern occurs.
 
 [Argument and limits](collatz/notes/101-ranked.md) · [Reproduce the examples](collatz/checks/ranked.js)
-
-### Earlier results
 
 [**How much longer can the neighbor take?**](collatz/notes/100-neighbor.md)
 
