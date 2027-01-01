@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many different times can a short interval take to reach 1?**](collatz/notes/042-times.md)
+
+Several starting numbers can arrive at 1 after exactly the same number of steps. For starts drawn from a short interval, we get matching upper and lower bounds, up to constant factors, on the number of distinct arrival times near the predicted center. At some growing thresholds we can increase the general lower bound by a logarithmic factor.
+
+The estimates depend on two manuscript results. Counting possible arrival times still leaves open how many starts never arrive.
+
+[Read the argument](collatz/notes/042-times.md) · [Run the checks](collatz/checks/times.js)
+
+### Earlier results
+
 [**How many arrival times can we rule out and still reach a chosen target?**](collatz/notes/041-landings.md)
 
 Pick a small odd target coprime to six. Even after excluding a list of arrival times, many starting numbers first cross the chosen odd threshold at that target. Under additional size conditions, whole blocks of consecutive numbers arrive together.
@@ -18,8 +28,6 @@ Pick a small odd target coprime to six. Even after excluding a list of arrival t
 This is a conditional deduction from two research manuscripts. The examples include six cases where blocks survive deletion of the three most frequent times.
 
 [Read the argument](collatz/notes/041-landings.md) · [Check the examples](collatz/checks/landings.js)
-
-### Earlier results
 
 [**A sharp limit on a proposed shortcut**](collatz/notes/040-centered.md)
 

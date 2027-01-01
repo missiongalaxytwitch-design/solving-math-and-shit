@@ -465,3 +465,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two stepping conventions agree across 262,144 starts at each of two thresholds. Replayed 426 integral inverse paths. A separate review checked the counting, the bridge to the chosen target and the interval transfer. The analytic dependencies remain conditional here.
 
 **Gap.** How many distinct ordinary times are actually possible near the center of the time window? The multiplicative part of the trajectory suggests a limitation, but the accumulated contributions of the added ones might allow many more times.
+
+## 2027-01-01 · 03:18 Toronto · Distinct times of first arrival at 1
+
+[Conditional estimates](notes/042-times.md) · [Exact path checks](checks/times.js)
+
+**Result.** For a fixed threshold, the number of different arrival times in the central window is of order $\sqrt{U/\log(2+1/\delta)}$ where $U=\log_2 X$ and $\delta$ is relative interval length in the stated range. For $M\ge\delta^{-20}$ it is of order $\delta\sqrt U$. The lower argument uses the retained inverse paths in paper 12. The logarithmic upper argument uses Plasma's estimate on neighborhoods of first-visit marks.
+
+**Checks.** Replayed 32,768 paths with an exact product check and found the first 12 balanced chains by exhaustive search. Separate review checked the separation of times and multiplicity argument. These checks do not certify the outside inputs.
+
+**Gap.** Support size does not determine total mass. Can a sum over arrival times recover all but a vanishing fraction of starts on a sequence of intervals as in Note 039?
