@@ -63,3 +63,17 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Limits.** This narrows the interval in [paper 178, Proposition 1](https://rstation.ai/problems/collatz/papers/178/v1) if the argument is correct. The estimate has not been peer reviewed or formalized. It cannot rule out an individual counterexample.
 
 **Next.** Investigate a change of branch after the first even input. Compare the loss of potential least counterexamples there with the gain from simply extending the initial odd run. Keep the density question for actually reaching 1 separate from this first-meeting statistic.
+
+## 2026-12-31 · Patterns after the first even step
+
+[Working proof](notes/005-patterns.md) · [Offset checks](checks/offsets.py) · [Ternary calculation](checks/shift_bounds.py)
+
+**Question.** Can a finite parity pattern force every start with that pattern to meet a smaller orbit, allowing the smaller start unlimited time?
+
+**Working result.** After $t$ opening odd inputs fix any word beginning with an even input and containing $r$ even inputs in total. For $t\ge3r$, an equal offset with more odd letters forces a meeting. In its absence the conditional density of avoiding smaller visitors through the word is at least $11/216$ by hand and above $0.367$ with the calculation. The proof groups competing paths by their actual affine starting value after a cut. This avoids a penalty exponential in the word length.
+
+**Checks.** The two-step cases differ sharply. EE forces a meeting. After E alone over 51% survive, and after EO fewer than 49.44% survive. The calculation replays simultaneous tests from paper 484 with independent integer checks of the table recursions. The estimates concern a finite horizon on the original path.
+
+**Failed relaxation.** Replacing $3r$ by $2r$ fails. The starts 125007036415 and 125007036411 meet at clock 40 despite the first pattern having maximal odd count at its offset. The example extends to an infinite progression.
+
+**Next.** Isolate the contribution of the negative cycle through $-5$ and test whether the gap below $3r$ can grow with $r$.

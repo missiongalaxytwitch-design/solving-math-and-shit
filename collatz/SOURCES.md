@@ -39,3 +39,12 @@ The links below are public research manuscripts. Their status differs from a pee
 * [Paper 337, §§2–3](https://rstation.ai/problems/collatz/papers/337) gives the simple-path reciprocal sum and weighted summability technique for another pattern. We apply it to an uninterrupted odd ascent.
 
 These are research manuscripts. Note 004 spells out the parts of their arguments used in our calculation.
+
+## After the opening odd run
+
+* [Paper 180, §2](https://rstation.ai/problems/collatz/papers/180) studies the eight-letter pattern 01000001 and its replacement, with extra residue restrictions in its delayed-first-meeting theorem.
+* [Paper 230, §§2–4](https://rstation.ai/problems/collatz/papers/230) gives the equal-offset classification with a bound on odd departures and the exact two-crest example.
+* [Paper 339](https://rstation.ai/problems/collatz/papers/339) handles unrestricted incoming times after prescribed repetitions of the negative cycle through $-17$, including a growing free continuation.
+* [Avitia, *Cheaper Collatz visitors after an odd rise at the four-thirds horizon*, §§3–4](https://rstation.ai/problems/collatz/papers/484) · [v1 text](https://rstation.ai/api/v1/papers/collatz_484/versions/1/download) defines the maximal-offset condition and simultaneous inverse tests. [Our check](checks/shift_bounds.py) verifies the gain and squared-weight inequalities for a finite replay. It does not verify the manuscript's asymptotic theorems.
+
+All four are public research manuscripts. Note 005 combines these methods with a bound on other offsets that is uniform over the prescribed word.

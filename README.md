@@ -11,11 +11,17 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**Which patterns force a meeting after the first even step?**](collatz/notes/005-patterns.md)
+
+After an opening run of odd inputs, we can test which patterns guarantee a meeting with a smaller orbit. Our working argument applies when the run is at least three times the number of subsequent even inputs in the pattern. If the pattern passes without forcing a meeting, **more than 36.7%** of its starts avoid smaller visitors through the end of that pattern. The smaller starts get unlimited time.
+
+[Replay the pattern test](collatz/checks/offsets.py) · [Check the density calculation](collatz/checks/shift_bounds.py) · [See where the test breaks](collatz/notes/005-patterns.md#7-a-failure-outside-the-range)
+
+### Earlier results
+
 [**How often is the first meeting at step three?**](collatz/notes/004-third.md)
 
 We get a working bound of **1.051 to 6.837 per million starts** for the first meeting with any smaller orbit to occur at the third shortcut step. The smaller orbit may take arbitrarily many steps. The note gives the argument and [a reproducible arithmetic check](collatz/checks/third.py). It also bounds contributions from later positions on an uninterrupted odd run. The bounds await external review.
-
-### Earlier results
 
 [**How soon can a smaller orbit join an initial odd run?**](collatz/notes/001-ascent.md)
 
