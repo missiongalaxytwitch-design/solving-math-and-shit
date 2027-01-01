@@ -1055,3 +1055,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified 2,096,894 ordered pairs in the local range. All 15,801 outside the decision range still reached 1.
 
 **Gap.** An escape forces a large excess, but large excesses also occur on ordinary late arrivals. Try ranking the pair earlier in the descent.
+
+## 2027-01-01 · 09:15 Toronto · Sorting before arrival and reading a parity word
+
+[Argument](notes/101-ranked.md) · [Checks](checks/ranked.js)
+
+**Result.** Conditional on the cited pair law, three ranges of the odd-count difference on an early-ranked sample recover the masses of escape, extra cycles and visits to 1. Decoding a growing word after a score record gives a distribution converging in total variation. Its positive atoms are characterized by an infinite set of strict prefix inequalities with a unit condition. With the additional landing bounds, the limiting peak word frequency $M$ controls the escape density by $M\le e\ll M^{1/42}$.
+
+**Checks.** Exhaustive samples at four heights through $m=20$. Two selected neighbors with 15 and 24 extra odd steps and long stretches after the record still reached 1.
+
+**Gap.** No vanishing bound on the most common word has been proved. Excluding escape alone would still leave other cycles.

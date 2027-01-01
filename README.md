@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which parity patterns could persist?**](collatz/notes/101-ranked.md)
+
+One neighbor was 15 odd steps ahead when the other reached 1. It finished 100 shortcuts later. Under the cited manuscript results, an actual escape would make a single growing parity pattern recur on a positive share of a carefully defined sample. The missing step is bounding how often the most common pattern occurs.
+
+[Argument and limits](collatz/notes/101-ranked.md) · [Reproduce the examples](collatz/checks/ranked.js)
+
+### Earlier results
+
 [**How much longer can the neighbor take?**](collatz/notes/100-neighbor.md)
 
 Stop when one of two neighbors at or above 128 first reaches 1. If the other has taken at most twelve more odd steps, it either reaches 1 within 329 further shortcuts or has already repeated on a different cycle. Its current value distinguishes the cases. The test leaves larger gaps open.
 
 [Proof and examples](collatz/notes/100-neighbor.md) · [Run the census](collatz/checks/neighbor.js)
-
-### Earlier results
 
 [**A sharp gap between two routes to 1**](collatz/notes/099-branches.md)
 
