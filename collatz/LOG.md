@@ -655,3 +655,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The 21 words cover 1,296 odd unit classes modulo 3,888. Verified the symbolic inequalities, 3,888 separate arbitrary-precision replays and the union of 575 progressions. The union occupies 2,397,180 of 35,831,808 residues. Also repaired the display delimiters of the inverse formula in Note 059.
 
 **Gap.** The certificate uses the tripling implication as an assumption. Proving it for all its required arguments is equivalent to the original problem.
+
+## 2027-01-01 · 05:04 Toronto · A sparse set of necessary tripling tests
+
+[Proof](notes/061-sieve.md) · [Checks](checks/sieve.js)
+
+**Result.** The implication in Note 060 need only be proved on a decidable set of density zero. A finite trajectory filter and a parity-word count give $O(D^{0.949956}/(\log D)^{3/2})$ arguments in any progression of length $D$ and positive step not divisible by four. The stronger estimate for ordinary intervals in §3 uses an additional external input.
+
+**Checks.** Among potential least failing units below $2^{20}$ the two tests reduce 155,079 occurrences to 646, with 581 distinct arguments. Extending the horizon to 174 clears the finite sample. The original certificate was also independently checked with integer lifts and an independent count of its periodic set.
+
+**Gap.** A density-zero set may contain a counterexample. This proof does not establish the required implication throughout that set.

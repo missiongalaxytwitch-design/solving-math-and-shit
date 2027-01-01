@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A zero-density test for tripling**](collatz/notes/061-sieve.md)
+
+A counterexample would force a specific tripling test to fail. We can discard tests when inspected trajectories drop too low or intersect. The remaining arguments form a decidable set of density zero, even when counted in intervals far from 1. The challenge is to exclude every remaining violation.
+
+[Read the elementary proof](collatz/notes/061-sieve.md) · [Reproduce the experiment](collatz/checks/sieve.js)
+
+### Earlier results
+
 [**A one-way tripling test**](collatz/notes/060-tripling.md)
 
 If every number of the form $6k+5$ that reaches 1 also does so after tripling, then Collatz is true. A finite certificate shows that it even suffices to prove this implication on a smaller periodic set. The implication itself remains open.
 
 [Read the elementary reduction](collatz/notes/060-tripling.md) · [Verify all 1,296 classes](collatz/checks/tripling.js)
-
-### Earlier results
 
 [**How many different rows survive?**](collatz/notes/059-signatures.md)
 
