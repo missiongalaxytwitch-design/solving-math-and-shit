@@ -1555,3 +1555,13 @@ Without diagonal sharing or bit truncation, 202,903,530 queries in rows 232 thro
 [Program](checks/shifted-cuts-full.cpp) · [Argument and counts](notes/148-shifted-cuts.md)
 
 A C++17 implementation using complete integer residues matched every query count in §7. Of 366 full reconstructions, nine positive gaps passed the outer test. None met the stronger requirements of (3). This includes the six rows outside the earlier direct replay. The imported tables and opening searches remain external. Separate reviews of the height induction and JavaScript implementation identified no new defect.
+
+## 2027-01-01 · 15:22 Toronto · A conditional comparison at 261 runs
+
+[Argument](notes/149-longer-cuts.md) · [C++17 search](checks/longer-cuts.cpp) · [Direct checks](checks/longer-cuts.js) · [Earlier inputs](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/lift.txt)
+
+**Working deduction.** Any nontrivial positive cycle must have at least 261 maximal cyclic runs of equal halving counts, conditional on the range and earlier calculations in §1. We prune falling lists that would already force the next start below a proved threshold. This makes it feasible to handle five intervening runs.
+
+**Checks.** The corrected 20-row replay passed with 175,265,159 left entries and 10,178,279,427 queries. The control flagged a discarded row. Six ranges were also checked directly on all 2,195,466 shifted inputs. The first interval requires 28 marks for this version of the argument. We corrected the allowance that previously used 27 and checked it against the gap bound.
+
+**Limits.** We still use Levchenko’s earlier length and opening calculations as external inputs. The new proof needs independent review. A larger finite lower bound is compatible with both longer cycles and escape to infinity.
