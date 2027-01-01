@@ -1743,3 +1743,9 @@ Telescoping the signed difference gives a new deterministic upper bound for firs
 [Working proof](notes/167-scale-ladder.md) · [Checks](checks/scale-ladder.js)
 
 For nonconstant invariant labels, a compression of all sufficiently large digit tables would force column agreement precise enough to compare labels across scales. Summable errors give a binary limiting profile. Rotation by the logarithm of three forces that profile to be constant, contradicting the lower supply of both labels in Note 106. The proof uses Notes 106, 157 and 158. Compared with Note 166 it loses a logarithmic factor, a guarantee at each individual length and the fixed error allowance. The same obstruction applies to visits to 5 regardless of universal convergence.
+
+## 2027-01-01 · 18:04 Toronto · A weighted tripling test for one exceptional orbit
+
+[Working proof](notes/168-tripling-series.md) · [Checks](checks/tripling-series.js)
+
+For every nonconstant invariant binary label, sum over positive $v\equiv5\pmod6$ where $v$ and $3v$ differ in a specified direction. Weight $1/(v(\log_2 v)^p)$ gives divergence for $p\le1/2$ and convergence above it. The argument combines one-path averaging on small intervals with the directed paths of Notes 069–071. It avoids a two-path asymptotic assumption. A quantitative version gives a uniform lower bound on cuts of a finite graph over very large windows. The visit-5 control through 6,291,456 shows why this alone cannot detect escape. The reach-1 series at the threshold remains undecided.

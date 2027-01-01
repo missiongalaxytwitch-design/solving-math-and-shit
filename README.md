@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**What one exceptional orbit would force**](collatz/notes/168-tripling-series.md)
+
+If even one start misses 1, how often must a number and its triple have different outcomes? We get a threshold for a weighted count in both directions. The argument works without a finite matrix model. A finite version gives a lower bound on every cut separating two fixed starts in a growing graph. The missing step is a conflicting upper bound.
+
+[Integer checks](collatz/checks/tripling-series.js) · [Earlier pair estimates](collatz/notes/076-representatives.md)
+
+### Earlier results
+
 [**Exact sign tests without the separated-scales assumption**](collatz/notes/167-scale-ladder.md)
 
 If even one start fails, no fixed finite set of real digit matrices can classify all starts correctly by the sign of the output. The working proof covers every integer base. It also gives a size bound when the matrices change with input length. We still lack a small classifier or a counterexample.
 
 [Checks](collatz/checks/scale-ladder.js) · [Earlier conditional result allowing errors](collatz/notes/166-separated-columns.md)
-
-### Earlier results
 
 [**A sign test that can make mistakes**](collatz/notes/166-separated-columns.md)
 
