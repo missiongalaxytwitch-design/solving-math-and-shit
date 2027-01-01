@@ -1481,3 +1481,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Through ten bits the checker tested 58,025 markings and 112,154 nonempty gaps. Independent review checked the subsums and the use of the Evertse–Ferretti interval theorem. Section 6 identifies a sign discrepancy in the proof of the stronger external estimate. The main deficit result also has a route independent of that estimate.
 
 **Gap.** Many giant rises could still cluster in one excursion, and the total deficit could be a vanishing fraction of the number of minima. The constants do not give new finite cutoffs.
+
+## 2027-01-01 · 14:18 Toronto · The scores at one arithmetic level
+
+[Argument](notes/143-score-levels.md) · [Checks](checks/score-levels.js)
+
+**Result.** Recover a relative odd count from a ratio of two realized unit scores. At fixed level $a\ge0$ the arrival tree through 4 needs asymptotically $m^a/(3^a a!)$ intervals of length $2^{-m}$. Every fixed level on a hypothetical escape has lower box dimension at least $\log_2(3/2)$. Section 5 gives an exact criterion for reaching dimension one. Section 1 records prior overlap with the Plasma manuscript, including its stronger local version of the finite-target estimate in Note 141.
+
+**Checks.** At depth through five and total cost through 46, the script verifies 7,836 inverse edges. A separate forward count on 87,386 pairs of starts and times agrees on all 90 exact counts tested. Independent reviews identified the single-value counting argument and checked the level and covering distinctions.
+
+**Gap.** No escape is known. The distinction uses a marked set of scores. Can we sharpen the upper estimate in the case of exponentially growing minimum heights?
