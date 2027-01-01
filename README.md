@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How almost every odd step would have to fit into long climbs**](collatz/notes/147-marked-budget.md)
+
+A cycle very close to the local bound would have remarkably few minima for its size. With the older logarithm estimate, almost all of its $k$ odd steps would belong to climbs of at least $k^{0.998}$ steps once $k$ is sufficiently large. The note separates the stronger conclusion using an October preprint. The result depends on how close the cycle comes to the bound.
+
+[Read the argument](collatz/notes/147-marked-budget.md) · [Run the checks](collatz/checks/marked-budget.js)
+
+### Earlier results
+
 [**How quickly can the chance of a smaller visitor change?**](collatz/notes/146-visitor-rates.md)
 
 If an orbit escapes, there must be a particular start for which nearby paths rarely meet a path from a smaller number. We tightened the bound on how quickly that chance could fall as we specify more digits. The calculation also separates the largest possible value from what happens for a typical sequence of digits.
 
 [Read the argument](collatz/notes/146-visitor-rates.md) · [Run the checks](collatz/checks/visitor-rates.js)
-
-### Earlier results
 
 [**What the score set would reveal about the speed of escape**](collatz/notes/145-width.md)
 

@@ -1521,3 +1521,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The exact recurrences cover 6,560 unit classes and 295 direct comparisons. Enumeration at the negative representative checks 5,612 endpoints. Separate review supplied the single-layer cut for the ratio and checked the extremal rates. The distributional argument uses the carry lemma of Note 053.
 
 **Gap.** The lower bound still permits a summable sequence. Almost-sure rates on ternary digits cannot be assumed for an individual positive integer.
+
+## 2027-01-01 · 14:48 Toronto · Counting marks actually used
+
+[Argument](notes/147-marked-budget.md) · [Checks](checks/marked-budget.js) · [Recent logarithm input](https://arxiv.org/html/2610.28079v1#S11.Thmtheorem1)
+
+**Working result.** At a fixed deficit bound $0<e\le1/40000$ from Note 140's local coefficient, the number of minima is at most $F^{4e}$ for sufficiently large floors. We prove a separate finite estimate. A cyclic maximal inequality allows us to charge only the marked pairs that begin inside each window. At the largest allowed deficit the long-rise threshold in Note 142 increases to $k^{0.998}$ with the older logarithm estimate and to $k^{0.9997}$ with the newer preprint.
+
+**Checks.** Rational inequalities and 5,854,610 prefix checks passed. The stronger logarithm input is used as stated. Its reported Lean proof has not been rebuilt here.
+
+**Gap.** The rises may still cluster in one excursion. The new finite estimate has a large prefactor. Note 140 remains sharper at the current verification floor.
