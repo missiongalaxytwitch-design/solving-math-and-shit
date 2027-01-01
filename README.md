@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Every finite list agrees after a shift. The infinite list does not.**](collatz/notes/172-shifted-times.md)
+
+The rule that subtracts one has a loop through 5. Yet a single shift of the clock makes any finite list of our arrival tests agree with the usual rule. With the clock fixed, their width-one arrivals occur on disjoint dates. This identifies exactly what is lost by averaging over time.
+
+[Check both rules](collatz/checks/shifted-times.py) · [How the arrival windows work](collatz/notes/171-arrival-window.md)
+
+### Earlier results
+
 [**When does a narrow window contain a start for every arrival time?**](collatz/notes/171-arrival-window.md)
 
 With eight odd steps on the way to 1, a moving window about 160 integers wide misses six dates in a repeating cycle of 13,122. Doubling its width covers every late date. A general argument locates the threshold on the exponential scale, even if the destination itself were to escape.
 
 [Reproduce the counts](collatz/checks/arrival-window.py) · [Distinct-visit test](collatz/notes/170a-distinct-score.md) · [Sharper gap for that test](collatz/notes/170b-odd-unit-packing.md)
-
-### Earlier results
 
 [**How much can remain after the first parity count?**](collatz/notes/170-tilt-count.md)
 

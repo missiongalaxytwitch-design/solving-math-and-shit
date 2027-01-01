@@ -1805,3 +1805,13 @@ For first arrivals from units with exactly j odd moves, an affine correction and
 **Checks.** 78 coefficient tables, 131,070 forward inputs, 6,960 date comparisons and direct replay of the six missing dates for the eight-odd-step example all passed.
 
 **Gap.** The profile is the same up to rotation for every unit target. These tests cannot distinguish a hypothetical failing destination from 1. The optimal polynomial correction to the width remains open. The asymptotic entropy inputs were not formally verified.
+
+## 2027-01-01 · 18:45 Toronto · The plus and minus rules under one time shift
+
+[Proof and control](notes/172-shifted-times.md) · [Checks](checks/shifted-times.py)
+
+For any finite family of the arrival counts, changing the sign of the added one translates the late-time sequence by a single shift, even with multiple targets and time lags. The minus rule has a known extra cycle. At width one and odd count j ≥ 2, the signs have disjoint supports of four dates per period. The smallest absolute matching shift through depth J is exactly 3^J, so no single integer shift works at every depth. Two odd targets admitting simultaneous width-one arrivals at arbitrarily large depths must coincide.
+
+**Checks.** 177,120 comparisons of shifted counts, 7,200 direct candidate checks and 8,978 ordered target comparisons passed.
+
+**Gap.** The obstruction applies to translation-invariant statistics of this family. The absolute phases distinguish the signs but do not force any target to reach 1.
