@@ -120,3 +120,17 @@ function trace(h){
 const a=trace(42),b=trace(43);
 ok(a.findIndex((x,i)=>x===b[i])===44 && a[153]===b[153]);
 console.log("original terminal cut and both paths pass");
+
+// Continue independently under the original rule, stopping at first 1.
+function finish(n) {
+  let odds=0, steps=0;
+  while(n>1n){
+    ok(steps<10000);
+    if(n%2n){ n=3n*n+1n; ++odds; }
+    else n/=2n;
+    ++steps;
+  }
+  ok(odds===602);
+  console.log("arrival at 1",odds,"odd departures,",steps,"steps");
+}
+finish(a[0]); finish(b[0]);

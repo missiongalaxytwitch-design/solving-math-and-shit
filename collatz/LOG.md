@@ -1591,3 +1591,9 @@ The new height-154 calculation keeps the 262-run comparison without using the re
 **Checks.** The two cuts differ on 1,492 of 10,923 finite paths. The duration and endpoint tests covered 1,706,512 strict words. Separate numerical tests checked the optimizer.
 
 **Limits.** The fractional-power argument uses the L14301 manuscript bound. This approach has yet to determine the concentration at the second power needed by the visitor test. No escaping component has been produced or ruled out.
+
+### 2027-01-01 · 15:41 Toronto · Both exceptional starts reach 1
+
+[Full trajectories in Note 150](notes/150-six-runs.md) · [Replay](checks/six-runs.js)
+
+We continued the two paths beyond the boundary needed for the proof. Both reach 1 after 602 odd departures. Using the original step count gives 1,707 and 1,708 steps. This supplies a separate check on the last two inputs of that search. The 262-run bound retains its earlier assumptions.

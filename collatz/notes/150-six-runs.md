@@ -159,3 +159,8 @@ $$
 It has 187 binary digits and lies strictly below $2^{280}$. Thus both exceptional inputs also give a valid cut. The C++ checker reconstructs them from the residues and follows the shifted recurrence in binary. The JavaScript checker counts the lists separately and follows the original unshifted odd labels by direct tripling, adding one and halving. Both programs include this additional check in the commands above.
 
 The resulting **262-run comparison requires only the external inputs of Note 149**. The imports still include the original opening exclusions, the length and height calculations, the convergence verification and the separation estimate. Neither route addresses divergence or excludes cycles with more runs.
+
+
+### Additional full trajectories
+
+Continuing both original odd labels until their first visit to 1 gives 602 odd departures each. Counting every tripling plus one as one step and every halving separately gives 1,707 steps for $r=42$ and 1,708 for $r=43$. The [JavaScript replay](../checks/six-runs.js) recomputes these paths without shortcutting even steps. Thus these individual inputs can also be excluded from nontrivial cycles by direct convergence.
