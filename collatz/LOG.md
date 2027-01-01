@@ -415,3 +415,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** A finite search covering the full order constraints for 50 and 80 choices gives minimum positive integer coordinates above $2^{158}$ and $2^{198}$. The two minimizers require digits 2 and 4 at the next block, both forbidden. Direct enumeration agreed on all 16 shorter instances. At $H=10$ omitting suffix tests across the split would have given an incorrect minimum.
 
 **Gap.** Can the integer condition ever hold through an infinite mixture? In the two-tile case a further alignment gives the two choices $01,10$ with consecutive $10$ forbidden. This suggests applying the determinant estimate of Note 034 to a new recurrence.
+
+## 2027-01-01 · 02:47 Toronto · A finite exclusion at the half-density boundary
+
+[Working proof](notes/037-pairing.md) · [Integer checks](checks/pairing.js)
+
+**Result.** A prefix of 121,601 labels made from the two pieces at the $H=3$ boundary must begin at a shortcut state above $2^{9486}$. After shifting one position, a second pairing forbids adjacent ones in a new binary sequence. The resulting determinant estimate uses both the forbidden pair and the divisibility of the minors.
+
+**Checks.** All 8,190 tile lists through twelve pieces passed the alignment check. Integer comparisons and a separate calculation verified the growth and determinant constants.
+
+**Gap.** The argument bounds the state at which the structure begins. It gives no upper bound on the delay before alignment. Can the real interval test or arithmetic recurrence force further structure on the paired sequence? The three pieces at $H=10$ have different lengths, so a direct fixed-length pairing there is also unresolved.

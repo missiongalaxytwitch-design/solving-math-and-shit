@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A second pairing at the half-density boundary**](collatz/notes/037-pairing.md)
+
+One of the cases in Note 036 allows two repeating pieces in any order. If a positive integer path follows that description for 121,601 block choices, the number at the beginning of the run must exceed $2^{9486}$.
+
+The proof exploits a forbidden pair after grouping the choices a second time. It leaves larger numbers and paths outside this restricted family open.
+
+[Read the argument](collatz/notes/037-pairing.md) · [Check the bounds](collatz/checks/pairing.js)
+
+### Earlier results
+
 [**Which patterns can survive at the density limit?**](collatz/notes/036-tiles.md)
 
 At the two remaining cutoffs in Note 033, a path that stays close to its limiting count must eventually use a list of just two or three pieces. Every mixture on each list passes the real inequalities. The integer requirement remains open.
@@ -18,8 +28,6 @@ At the two remaining cutoffs in Note 033, a path that stays close to its limitin
 We also found the smallest positive candidates for 50 and 80 block choices under the respective order constraints. Both fail at the next block. The search leaves larger starts open.
 
 [Read the proof and computation](collatz/notes/036-tiles.md) · [Reproduce the search](collatz/checks/tiles.js)
-
-### Earlier results
 
 [**How often must a linear prediction fail?**](collatz/notes/035-filters.md)
 
