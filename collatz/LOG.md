@@ -1115,3 +1115,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Summed the infinite gap tails exactly. Compared two decompositions for all 3,280 classes through depth seven including zero. Checked conditional mean loss through the transition from depth six to seven.
 
 **Gap.** Exponentiating the ordinary weight already fails the supermartingale test at depth two. Need control of accumulated fluctuations. The peak-decay and cycle questions remain open.
+
+## 2027-01-01 · 10:01 Toronto · The limiting peak and the density of escape
+
+[Proof](notes/107-density.md) · [Checks](checks/record_density.js)
+
+**Result.** A direct renewal argument and a uniform tail bound give the single-orbit limit of Note 103 without its extra manuscript assumptions, with a weaker tail exponent. The peak tends to zero exactly when there is no escape. The inverse layer limit is finite at every positive integer and estimates the density carried by a permanent record site with vanishing relative error.
+
+**Checks.** Verified the small starting range through 128. Compared forward and backward counts through date 22 on four targets, with starts through 65,536. Checked the signed recurrence at eight cutoffs per transition.
+
+**Gap.** We have no proof of decay of the peak. Even decay would leave additional cycles to exclude. The stronger exponent and the neighboring-path law in earlier work retain their separate hypotheses.
