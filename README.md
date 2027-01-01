@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Two best inverse paths can stay tied for arbitrarily many steps**](collatz/notes/031-ties.md)
+
+Fix an odd target and compare all paths reaching it, allowing any starting value and any number of steps. Two distinct starts can tie for the greatest multiplier. The earliest possible tie is at 22 odd returns.
+
+A second family stays tied through arbitrarily many consecutive first hits of the same ranks. Each length can use different starts. A claim that one fixed pair can keep doing this forever would require a separate proof.
+
+[Read the construction](collatz/notes/031-ties.md) · [Check arbitrary lengths](collatz/checks/extensions.py) · [Check the first tie](collatz/checks/ties.py)
+
+### Earlier results
+
 [**Threshold increases sometimes beat the elementary estimate by arbitrarily large factors**](collatz/notes/030-increments.md)
 
 The proof works with finite winning paths. If the increases were all too small, the paths would contain too few blocks with even steps. A polynomial argument forces more of these blocks over successively larger ranges.
@@ -18,8 +28,6 @@ The proof works with finite winning paths. If the increases were all too small, 
 The result narrows how a finite ceiling could be approached. It still allows the increases to have a finite sum. The note separates the elementary bounds from a stronger deduction using a December 2026 result.
 
 [Read the proof](collatz/notes/030-increments.md) · [Run the checks](collatz/checks/increments.py)
-
-### Earlier results
 
 [**What would a finite ceiling tell us?**](collatz/notes/029-ceiling.md)
 

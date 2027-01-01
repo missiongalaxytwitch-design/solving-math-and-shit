@@ -355,3 +355,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Recomputed all 25 thresholds at or below 100,000 and tested 325 choices of rank interval. Exact rational checks cover 2,925 blocks and 5,250 positions with multiplicity.
 
 **Gap.** Even an unbounded polynomial factor in front of $(2/3)^i$ is compatible with convergence. The next question is which patterns of nearly maximal blocks a positive start can realize.
+
+## 2027-01-01 · 02:10 Toronto · Ties against competitors of every length
+
+[Working proof](notes/031-ties.md) · [Uniform certificate](checks/extensions.py) · [Fixed-depth certificates](checks/ties.py)
+
+**Result.** The least possible odd depth of two equal maximum-gain paths to an odd target is 22. A separate construction produces ties at consecutive first hits from rank 13 through rank $L+1$ for arbitrary $L\ge12$. For the indicated progression, more than 67% of parameters through $N$ work for each $L\le(\log_2 N)/50$ once $N$ is sufficiently large.
+
+**Checks.** The uniform certificate visits 324,900 negative reference nodes and 7,024,517 positive nodes. An independent rerun agreed on the two starts and the two contributions bounding later competitors. The proof uses a weighted tail bound to include unsearched branches. The separate fixed-depth checks verify all 12 boundary candidates at depth 21 and two explicit progressions of targets.
+
+**Limit.** These are ties at a fixed target. The starts can grow with the desired length. They do not furnish bounded-cost ties across all ranks or establish escape. We next examine which odd frequencies are forced by a finite endpoint in Note 029.
