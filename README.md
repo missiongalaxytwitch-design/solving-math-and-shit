@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A shared bound for all extra cycles and escaping paths**](collatz/notes/133-collective.md)
+
+Using Bařina’s published verification below $2^{71}$, the total logarithmic correction from all hypothetical extra cycles and one path per escaping component is less than $1/50$ in natural logs. The calculation compares three different verification ranges. It still allows a positive contribution.
+
+[Read the argument](collatz/notes/133-collective.md) · [Run the checks](collatz/checks/collective.js)
+
+### Earlier results
+
 [**A finite visitor clock with a uniform error bound**](collatz/notes/132-visitor-clock.md)
 
 For a chosen observation time we can now say how long to let a smaller start try to catch up, with a guaranteed error bound. A possible escape would also pass a test at one of a bounded list of ternary depths. We still need control over every observation time on the original path.
 
 [Read the argument](collatz/notes/132-visitor-clock.md) · [Run the checks](collatz/checks/visitor-clock.js)
-
-### Earlier results
 
 [**What an escape would force at every observation time**](collatz/notes/131-offsets.md)
 

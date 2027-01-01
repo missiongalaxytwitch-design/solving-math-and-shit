@@ -1381,3 +1381,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Reproduced eight finite fractions, checked five deadline formulas and resolved three full deadlines by preliminary tests. A search without this preliminary test was interrupted. The large nontrivial deadlines were not exhausted.
 
 **Gap.** The observation time remains unbounded. A proof needs to exclude escape and rule out nontrivial cycles.
+
+## 2027-01-01 · 12:52 Toronto · A collective bound conditional on the starting range
+
+[Argument](notes/133-collective.md) · [Integer calculation](checks/collective.js)
+
+**Result.** We adapt Plasma's L15502 with new potentials, shell width and probability rounding. Using Bařina's published computation below $2^{71}$, the total binary excess of all hypothetical extra cycles plus the largest log correction per escaping component is below 0.028822. At the earlier $2^{40}$ floor the calculation gives 0.132629. A separate conditional row uses the December 2026 report through 73 bits.
+
+**Checks.** The program verifies the potential and grid inequalities, checks the first 13 horizons against direct word enumeration and upper-bounds the tails. None of the external verification ranges was recomputed here.
+
+**Gap.** Small positive excess is still possible. Next, examine repeated visits to a fixed cycle minimum and the correction from repeated laps.
