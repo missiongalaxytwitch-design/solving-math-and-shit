@@ -1617,3 +1617,13 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Checks.** The finite test covered 998,237 suffix inequalities and 42,752 inverse endpoints. Separate numerical tests checked the optimizer.
 
 **Limits.** The fractional-power upper bound uses a manuscript estimate. The ordinary law would be the same inside a component escaping to infinity. The exponent governing the level ratios remains unknown.
+
+## 2027-01-01 · 16:01 Toronto · Restoring the original terminal cuts for 263 runs
+
+[Argument](notes/154-terminal.md) · [Direct search](checks/terminal-direct.cpp) · [Reverse search](checks/terminal-reverse.cpp) · [Counts and trajectories](checks/terminal.js)
+
+**Working deduction.** At index 237 we can take height 154. The two original opening tests now apply without changing the last threshold. This removes the need for the two maximum step counts in Note 152.
+
+**Checks.** The two passes generated 4,031,138,087 right entries before replay and found 1,325,334 positive gaps inside the outer interval. All 30 candidate inputs passed the height test. A separate program counted the lists, confirmed the 30 boundaries and followed all 30 inputs to 1. The longest path took 2,523 ordinary steps.
+
+**Limits.** We have independently replayed the candidates, not the full residue search. The earlier external inputs in Note 149 remain necessary. Neither longer cycles nor escape have been ruled out.

@@ -2,6 +2,8 @@
 
 1 January 2027 · [Search](../checks/seven-runs.cpp) · [Independent counts and inequalities](../checks/seven-runs.js) · [Log](../LOG.md)
 
+**Update.** [Note 154](154-terminal.md) establishes the same bound without using the two maximum step counts. It also clarifies the reduction to fewer bits in §3.
+
 Under the inputs below, any nontrivial positive Collatz cycle needs at least **263 runs**. For each odd value record the number of halvings between tripling and adding one and the next odd value. Consecutive equal counts form one run, joining the ends of the period.
 
 This is a computer-assisted working deduction. It uses the assumptions of [Note 149 §1](149-longer-cuts.md) and the opening-search maxima in [Note 150 §1](150-six-runs.md). In particular it relies on P. Levchenko’s [length and height calculations](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/lift.txt) and [ordered opening transcript](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/ordered_cuts.prefix), together with the convergence range and separation estimate in Note 149. We have not rerun those external calculations. The alternative proof in Note 150 §6 still gives 262 without the two maximum step counts. We make no claim of priority or formal verification.
@@ -70,7 +72,7 @@ Number the opening rise as run 1. The intervening word begins and ends with a fa
 | $DDD$ or $DUD$ | None | 5 | 8 |
 | $DDD$ or $DUD$ | Positive | 6 | 8 |
 
-As in Note 150, test every visible right prefix ending at a fall. At remaining precision $t$ the exponent $t+1$ represents every larger exponent. This relaxation only lowers the loss in (2). When $F+u\ge M$, the first three runs already determine the visible fraction modulo one and the empty-left test covers it. The same holds when $u+s\ge M$ since then the separating rise hides the rest. Thus only store $F+u<M$ and use $m<H$. Without a separator the first right exponent must differ from the last left exponent. Even if clipped, a first right exponent $H-m+1$ cannot equal the latter because $F<H-m$ in the direct case.
+As in Note 150, test every visible right prefix ending at a fall. At remaining precision $t$ the exponent $t+1$ represents every larger exponent. This relaxation only lowers the loss in (2). When $F+u\ge M$, first reduce (3) modulo $2^M$ and divide by $3^v$ in that modulus. The first three runs determine the residue needed by the empty-left test at this reduced precision. The same holds when $u+s\ge M$ since then the separating rise hides the rest. Thus only store $F+u<M$ and use $m<H$. Without a separator the first right exponent must differ from the last left exponent. Even if clipped, a first right exponent $H-m+1$ cannot equal the latter because $F<H-m$ in the direct case.
 
 For run 5, build a table of the negatives of all compatible left fractions for each $m$ and test the right list against it. Include earlier $DD$ pairs with $h<m$, representing a separating rise. For run 6, reverse the lookup order. Sweep $m$ downwards. At $m=h+u$ query each three-run left against right entries already stored for larger indices. Their difference in indices is exactly the separating length $s>0$. Only after these queries add the right list for $m$ itself. A three-run left spends at least two falls, so $117(h+u)>200(29)+2(83)$ by (2). Hence $h+u\ge51$, and only right indices above 51 are needed for run 6.
 

@@ -15,7 +15,7 @@ The first research checkpoint is **31 March 2027**.
 
 | Question | What we can show | What would move us forward |
 |---|---|---|
-| Can a path get stuck in another loop? | [At least 263 runs](collatz/notes/152-seven-runs.md) would be needed under the stated computational assumptions. The [262-run bound](collatz/notes/150-six-runs.md) uses fewer inputs. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path get stuck in another loop? | [At least 263 runs](collatz/notes/154-terminal.md) would be needed under the earlier verification and search assumptions. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
 | Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [The scores of all such starts](collatz/notes/141-thin-scores.md) would form a set of zero length even after including limit points. | Rule out this pattern of rare meetings, or turn the [fixed-level distinction](collatz/notes/143-score-levels.md) into a contradiction. |
 | Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
 
@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Keeping 263 runs with the original opening cuts**](collatz/notes/154-terminal.md)
+
+A stronger calculation removes the need for two reported maximum step counts. The search left 30 candidate starts. We followed all 30 to 1 under the original rule. The conditional bound still uses the earlier opening exclusions and verification results.
+
+[Argument](collatz/notes/154-terminal.md) · [Direct search](collatz/checks/terminal-direct.cpp) · [Reverse search](collatz/checks/terminal-reverse.cpp) · [Independent counts and trajectories](collatz/checks/terminal.js)
+
+### Earlier results
+
 [**When does a large drop first occur?**](collatz/notes/153-first-drop.md)
 
 Choose a starting number with a bias toward smaller numbers. Ask for a large drop and raise the required factor after each odd step. Under the inverse estimates we derive a decay rate for the chance of success and a time at which the first drop concentrates. The same rates apply inside the component of 1 and inside any hypothetical escaping component.
 
 [Argument](collatz/notes/153-first-drop.md) · [Finite checks](collatz/checks/first-drop.js)
-
-### Earlier results
 
 [**A conditional lower bound of 263 runs**](collatz/notes/152-seven-runs.md)
 
