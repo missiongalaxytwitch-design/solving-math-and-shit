@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How quickly can the acceptance fraction fall?**](collatz/notes/086-persistence.md)
+
+The switch test has a conditional exponential decay bound if a counterexample exists. A proof that the acceptance fraction falls more slowly than any exponential along a subsequence would suffice. We separate the probability estimate from the unverified links to integer trajectories.
+
+[Read the proof](collatz/notes/086-persistence.md) · [Run the checks](collatz/checks/persistence.js)
+
+### Earlier results
+
 [**Changing the rule once along a descent**](collatz/notes/085-switch.md)
 
 Take a few steps under the minus rule, then follow the plus rule from the value you reached. Changing the switch time gives a family of tests on the same starting integer. Under the research assumptions, their combined acceptance rate has a zero-or-one limit when the two limits are taken in order.
 
 [Read the argument](collatz/notes/085-switch.md) · [Run the finite test](collatz/checks/switch.js)
-
-### Earlier results
 
 [**Adjacent outcomes inside a specified minus basin**](collatz/notes/084-adjacent.md)
 

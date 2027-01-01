@@ -905,3 +905,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** At the largest sampled octave all 65,536 starts passed five trials, with longest plus path 223 steps against a budget of 512. Using every switch time through step 70, 14,389 starts could visit both 5 and 85 on separate paths. The checker includes time-zero hits at the target.
 
 **Gap.** We still need a lower bound on the accepted fraction independent of the number of trials, along unbounded octaves. Neither visits obtained by changing rules nor finite passes give a proof for the original problem.
+
+## 2027-01-01 · 07:19 Toronto · An exponential bound for the switch test
+
+[Argument](notes/086-persistence.md) · [Checks](checks/persistence.js)
+
+**Result.** Extended the switch comparison to each fixed finite list, conditional on the cited manuscript inputs. In the coalescing Brownian system, the probability that all trials pass is at most $((1+p)/2)^{\lceil b/6\rceil}$. The limiting $b$th root exists. This reduces the needed acceptance bound to a subexponential one along a subsequence.
+
+**Checks.** Enumerated four finite random-walk systems and tested every split of their birth lists for stochastic domination. All 262,144 starts in the largest integer octave passed nine deadlines, but only seven observation dates were distinct.
+
+**Gap.** The lower estimate from coalescence still permits exponential decay at every density below one. We have no proof ruling that out for positive Collatz trajectories.
