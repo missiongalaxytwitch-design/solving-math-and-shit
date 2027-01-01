@@ -1655,3 +1655,9 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Audit.** A second implementation of row 237 uses rounded individual terms for lookup and an exact forward expansion of the concatenated word for verification. Both passes together reproduced 4,031,138,087 right entries including empty-left queries, 1,325,334 positive outer gaps and exactly the 30 previously listed inputs. All reached 1 within 2,523 ordinary steps. A separate test recovered 65,528 small quotients across four ways of exhausting precision.
 
 **Scope.** This checks the residues beyond the earlier trajectory replay. It shares the split and pruning argument. Earlier rows and the two imported opening searches remain dependencies. The conditional 263-run bound is unchanged.
+
+### 2027-01-01 · 16:13 Toronto · Counting actual rises after the replay
+
+[Note 154](notes/154-terminal.md) · [Updated replay](checks/terminal.js) · [Forward audit](notes/154-forward-audit.md)
+
+The 30 candidates have 120 to 165 exponent-one steps through the first eligible boundary. A violation would need at least 187. The modular screen can therefore be closed directly by counting those steps. This conclusion concerns only the surviving inputs under the stated pruning assumptions.

@@ -50,7 +50,9 @@ The distinct left-list sizes before reuse were 1,600,226 for $DD$, 47,399,319 fo
 | Reverse | 69,647,295 | 506,951 | 20 | 228 |
 | Total | 4,031,138,087 | 1,325,334 | 30 | 228 |
 
-All 30 inputs were distinct. At the first stage boundary with at least nine runs, all shifted values were below $2^{228}$, hence below $2^{280}$. The largest number of odd departures to that boundary was 176. The [second implementation](../checks/terminal.js) recovers each **original** odd input as $2^{h+1}D_*-1$, checks the boundary against the recorded run count, odd step count and bit length, then continues under the original rule. All 30 reach 1. The largest first arrival took 916 odd departures and 2,523 ordinary steps, from
+All 30 inputs were distinct. The original-label replay also counted the exponent-one steps through the cut. The totals range from **120 to 165**. A true violation of the rise allowance would require at least 187. Thus none of the surviving modular candidates is a true violation. This uses the actual run boundaries on each trajectory. A congruence alone permits prefixes which do not continue as prescribed.
+
+At the first stage boundary with at least nine runs, all shifted values were below $2^{228}$, hence below $2^{280}$. The largest number of odd departures to that boundary was 176. The [second implementation](../checks/terminal.js) recovers each **original** odd input as $2^{h+1}D_*-1$, checks the boundary against the recorded run count, odd step count and bit length, then continues under the original rule. All 30 reach 1. The largest first arrival took 916 odd departures and 2,523 ordinary steps, from
 $$
                      2^{37}\cdot311639240922705397972298039589616723-1 .
 $$
@@ -80,4 +82,6 @@ node collatz/checks/terminal.js
 
 Each C++ program must flag its initial control. Each candidate line gives $h$ and the quotient $D_*$ in binary with leading zeros. The corresponding cut line gives $h$, odd departures, runs and bit length. The JavaScript program lists the quotients in decimal and reproduces the list sizes and all trajectories without the modular arithmetic. For the rest of the induction use Notes 149, 150 §6 and 152 as indicated.
 
-The programs share their residue arithmetic. The trajectory check independently verifies the listed inputs but cannot find a missing residue. Earlier imported height and length results, the opening exclusions, the numerical verification range and the separation estimate remain external. The deduction still needs independent examination. One useful next check would compute the residues by a different representation, especially when the first invisible exponent is inside a run.
+The direct and reverse programs share their residue arithmetic. The trajectory check independently verifies the listed inputs but cannot find a missing residue. A [subsequent forward audit](154-forward-audit.md) repeated the full search using [a separate implementation](../checks/terminal-forward.cpp). It matched both counts of positive gaps and exactly the same 30 inputs. That audit shares the split and the pruning argument.
+
+Earlier imported height and length results, the opening exclusions, the numerical verification range and the separation estimate remain external. The deduction still needs independent examination. A remaining task is to check the coverage argument independently of this particular split.

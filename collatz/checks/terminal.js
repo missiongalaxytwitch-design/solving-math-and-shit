@@ -119,20 +119,23 @@ const cases=[
   [46,"196808385912170096486793038013099",172,11,228],
   [46,"65602795304056698828931012671033",173,11,228]
 ];
+const riseTotals=[];
 function trace([h,z,when,runs,bits]){
   const D=BigInt(z),X=D<<BigInt(h);
   ok((D&1n)===1n && X<=2n**154n);
-  let x=2n*X-1n,odds=0,steps=0,cut=false,last=0,p=0;
+  let x=2n*X-1n,odds=0,steps=0,cut=false,last=0,p=0,rises=0;
   while(x!==1n){
     ok(steps<50000);
     x=3n*x+1n; ++odds; ++steps;
     let a=0;
     while(x%2n===0n){x/=2n;++a;++steps;}
     if(a!==last)++p;
+    if(a===1)++rises;
     last=a;
     if(!cut && p>=9 && last>1 && (3n*x+1n)%4n===2n){
       const y=(x+1n)/2n;
       ok(odds===when && p===runs && y.toString(2).length===bits && y<2n**280n);
+      riseTotals.push(rises);
       cut=true;
     }
   }
@@ -144,3 +147,5 @@ const times=cases.map(trace);
 ok(Math.max(...times.map(a=>a[0]))===916 && Math.max(...times.map(a=>a[1]))===2523);
 console.log("All 30 reached 1. Odd departures and original step counts:");
 console.log(JSON.stringify(times));
+ok(Math.min(...riseTotals)===120 && Math.max(...riseTotals)===165);
+console.log('Rising steps at the boundary:',JSON.stringify(riseTotals));
