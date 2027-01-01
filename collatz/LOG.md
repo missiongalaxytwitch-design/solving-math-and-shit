@@ -1185,3 +1185,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Compared 253,728 integer cells for each of two tilts. Checked all first-hit totals through date 36 and four longer paths with delayed records.
 
 **Gap.** The increasing sum uses limiting coefficients. A useful next test is to replace them by certified finite lower approximations and identify the information needed for upper bounds.
+
+## 2027-01-01 · 10:46 Toronto · Precision and the decision to stop searching
+
+[Proof](notes/114-precision.md) · [Checks](checks/precision.js)
+
+**Result.** The success density and unrestricted inverse weights have increasing rational lower approximations. Computing the unrestricted limit at a target with two-sided accuracy is equivalent to deciding which starts ever hit it. The same equivalence holds for the success density at target 1.
+
+**Checks.** Compared the two finite inverse sums through depth 30 at eight targets. Tested the first-hit inequalities on all 43,691 units through 65,536. Verified the arithmetic of a uniform strict-path error bound, without trying to enumerate the enormous depth it uses.
+
+**Gap.** We still lack upper estimates of sufficient accuracy. The equivalence proves neither undecidability nor universal success. Next, investigate how the delay at a tilted minimum controls the tail of the computable lower bound.

@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What precision would decide a visit?**](collatz/notes/114-precision.md)
+
+A guaranteed error bound for one limiting weight would give a deadline for any first visit to a chosen target from a given range. We prove the reverse implication too. We have finite lower bounds, but the constants are far too large for a practical calculation.
+
+[Read the argument](collatz/notes/114-precision.md) · [Run the checks](collatz/checks/precision.js)
+
+### Earlier results
+
 [**Separating the first hit from later laps around 1 and 2**](collatz/notes/113-records.md)
 
 Starting at 27, one of our scores takes 406 extra steps to register a hit. We can account for that delay exactly. The difference between two ways of counting arrivals has a finite total even when every difference is taken in absolute value.
 
 [Read the proof](collatz/notes/113-records.md) · [Run the checks](collatz/checks/records.js)
-
-### Earlier results
 
 [**Counting the contribution of each odd step**](collatz/notes/112-charges.md)
 
