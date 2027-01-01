@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How much can remain after the first parity count?**](collatz/notes/170-tilt-count.md)
+
+Counting how many paths share one endpoint improves the bound on the number of low points used in the tripling graph. It also limits the combined weight of smaller visitors across all odd-step levels of a hypothetical escape. Neither estimate rules escape out.
+
+[Exact checks](collatz/checks/tilt-count.py) · [Related result on unused inverse branches](collatz/notes/168a-branch-budget.md)
+
+### Earlier results
+
 [**What the tripling test can see before paths reach 1**](collatz/notes/169-head-network.md)
 
 We stopped paths at selected low points and let those points carry arbitrary labels. The lower bound from Note 168 still holds between any two fixed eligible points. This shows why counting disagreements alone misses the decisive part of the orbit. The follow-up gives a concrete test using the steps after those points.
 
 [Exact experiment](collatz/checks/head-network.js) · [Independent work on rotation and compactness](collatz/notes/167a-octave-spectrum.md)
-
-### Earlier results
 
 [**What one exceptional orbit would force**](collatz/notes/168-tripling-series.md)
 

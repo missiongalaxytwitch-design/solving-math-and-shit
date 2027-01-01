@@ -1767,3 +1767,9 @@ The large window of Note 168 can be represented on at most $k^{43}$ vertices by 
 [Branch-density argument](notes/168a-branch-budget.md) · [Exact checks](checks/branch-budget.py)
 
 Unused inverse branches of an escaping ray have disjoint basins. The uniform unit lower-density estimate bounds the cumulative odd reciprocal loss by the density of its component, sharpened by subtracting the starting basin's lower density. Combined with the weighted law of Note 116 this gives a quadratic bound on the discrepancy between the total escape density and its reciprocal-product remainder, improving the prior exponent of about 1.05. A finite one-sided success certificate and a cycle-defect bound use the same allocation. The exact checks passed through 262,144 starts on five paths, including the single periodic-entry exception. The density inputs are explicitly retained as dependencies; no Lean build, zero-density proof or counterexample is claimed.
+
+## 2027-01-01 · 18:22 Toronto · Repeating a parity count at its endpoints
+
+[Argument](notes/170-tilt-count.md) · [Exact checks](checks/tilt-count.py)
+
+Using Note 155's weighted inverse-word estimate in six successive inequalities bounds the original head count through $X$ by $O(X^{0.97181})$. The vertex cutoff in Note 169 drops from $k^{43}$ to $k^{36}$. A different tilt permits $k^{23}$ for its own heads. The bound on tilted minima, combined with inverse cost, gives a finite sum of visitor probabilities weighted by the minimum size at each level raised to 1.0375. This uses no exponential growth assumption. The integer checks reproduce 32,766 path counts and the numerical margins. The analytical inputs remain working proofs. We have no contradictory lower bound.
