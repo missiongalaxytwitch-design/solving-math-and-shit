@@ -375,3 +375,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Exact comparisons for endpoints 2 through 40 agree with direct periodic sums. A first mediant search could miss a jump when it used an unreduced fraction. Correcting the starting pair fixes this. The translated trajectory identity passed 1,944 tests.
 
 **Gap.** Other endpoints allow independently chosen changes of phase with bounded discrepancy in the abstract parity sequence. Positive integer realization imposes further restrictions. Can those restrictions force rising surplus even in the flexible cases?
+
+## 2027-01-01 · 02:24 Toronto · A two-block restriction at eight cutoffs
+
+[Working proof](notes/033-windows.md) · [Exact checks](checks/windows.js)
+
+**Result.** At $H=3,7,10,16,30,41,53,81$, any positive escape under the indicated cutoff either has a surplus of odd departures tending to infinity, or eventually uses just two specified blocks. In the second case a fractional-part condition on a geometric sequence is necessary and sufficient for existence. Six rows use a single interval. Two rows use two intervals to restrict the possible integer digits.
+
+**Checks.** The JavaScript certificate compared 2,640 finite integer paths with their affine descriptions and independently tested 2,588 periodic patterns against the real cutoff. The positive starts used for the finite tests may depend on length.
+
+**Gap.** The interval condition still has to hold forever for one real seed. We next look for restrictions on how much repetition or linear dependence the two possible block choices can exhibit.

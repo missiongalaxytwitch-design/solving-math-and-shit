@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When only two step patterns remain possible**](collatz/notes/033-windows.md)
+
+At one of the cutoffs in Note 032, a hypothetical escape that stays within a fixed number of odd steps of the three-quarters baseline must eventually use just two four-step patterns. The same argument works at seven other cutoffs through 100.
+
+There is an exact test for the remaining case involving fractional parts of successive powers. It is still unknown here whether any starting value passes that test forever.
+
+[Read the proof](collatz/notes/033-windows.md) · [Run the checks](collatz/checks/windows.js)
+
+### Earlier results
+
 [**How often would a growing path have to take odd steps?**](collatz/notes/032-staircase.md)
 
 For the tightest finite cutoff in Note 029, a hypothetical minimizing escape would need at least 15 odd steps per 19 steps on average, up to a bounded error. Integer arithmetic forces an additional surplus that grows at least as fast as the square of the logarithm of the path length.
@@ -18,8 +28,6 @@ For the tightest finite cutoff in Note 029, a hypothetical minimizing escape wou
 Other cutoffs allow much more freedom. The new note gives an exact calculation for each finite cutoff and identifies where the extra argument works. Whether any positive integer has such an orbit remains open.
 
 [Read the table and proof](collatz/notes/032-staircase.md) · [Run the checks](collatz/checks/staircase.py)
-
-### Earlier results
 
 [**Two best inverse paths can stay tied for arbitrarily many steps**](collatz/notes/031-ties.md)
 
