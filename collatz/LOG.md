@@ -505,3 +505,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The two-pattern classification and converse were independently reviewed. They agree with all 86 unit heads below $2^{26}$. The code also checks the growth inequalities, small-start verification through 4096 and six complete periods of the inverse congruence tests.
 
 **Gap.** Consecutive rises form chains. Decreasing moves can join them. Can a short downward step restore all the residue choices lost along a preceding chain?
+
+## 2027-01-01 · 03:45 Toronto · Allowing arbitrarily long falls
+
+[Working proof](notes/046-falls.md) · [Integer certificate](checks/falls.js)
+
+**Result.** After $k$ moves with every head at least $2^{26}$ and last head at least the first, at most $0.757^k$ of eligible endpoint classes modulo $4\cdot3^{11k+1}$ pass a necessary test. The argument weights histories by their change in size.
+
+**Checks.** The direct count passes 1 at length 150. Verified all words through 16, integer margins and weighted counts through 5000, a geometric bound beyond, and two predecessors of 39895679. The script ran in a JavaScript V8 runtime.
+
+**Gap.** Nothing forces a single path to sample residues uniformly. Next quantify the effects of overlaps and of the small additive corrections.

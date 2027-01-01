@@ -11,6 +11,14 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A bound that allows arbitrarily long falls**](collatz/notes/046-falls.md)
+
+After 100 moves between selected minima, fewer than one in a trillion eligible endpoint residues can pass the test if the path finishes at least as high as it began and stays above the small verified range. One exceptional path could still pass every test.
+
+[Read the argument](collatz/notes/046-falls.md) · [Run the checks](collatz/checks/falls.js)
+
+### Earlier results
+
 [**Only two patterns can lead to a larger tilted minimum**](collatz/notes/045-rises.md)
 
 Following the special sites of Note 044, only two kinds of moves lead to a larger site. An escaping path or another cycle would have to complete such moves at least once per 64 shortcuts in the long-run average. The preceding rise, when one exists, can be recovered from a simple remainder test.
@@ -18,8 +26,6 @@ Following the special sites of Note 044, only two kinds of moves lead to a large
 This argument is elementary. It still allows rising moves interspersed with long falls.
 
 [Read the proof](collatz/notes/045-rises.md) · [Run the checks](collatz/checks/rises.js)
-
-### Earlier results
 
 [**What a guaranteed density estimate would decide**](collatz/notes/044-heads.md)
 
