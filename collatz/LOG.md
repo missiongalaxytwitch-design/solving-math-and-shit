@@ -259,3 +259,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Four disjoint windows on the trajectory from 27 give the shortest example with unequal odd counts in some columns. A census through length ten finds 347,510 equalities at length ten alone. We also checked 4,096 six-block strings and repeated the four-letter example through 4,096 steps.
 
 **Open.** The comparison requires aligned odd counts and does not force enough cancelling intervals on a general escape. Exact equalities of pair sums remove part of the estimate. Determine when they can persist on a single orbit.
+
+## 2027-01-01 · 00:59 Toronto · Equal sums require a low visit
+
+[Working proof](notes/022-sidon.md) · [Enumeration](checks/sidon.py) · [Exact totals](data/sidon.csv)
+
+**Finding.** On any simple shortcut segment, a nontrivial equality between two pair sums of span $L$ forces a visit to a state with $o(L)$ binary digits. The largest participating log height is at most $(1-\log_3 2)L+o(L)$. This bounds both the number of short-span equalities on one path and the duration of consecutive zeros in Note 021. A separate argument treats sums of four odd states using the affine obstruction in paper 346.
+
+**Check.** We solved 41,680,884 linear equations or constant tests covering every possible positive start at spans 2 through 16. There were 254 three-date progressions and 1,926 four-date equalities. We also checked consecutive translations directly on the trajectory from 27.
+
+**Limit.** The growth corollary requires a positive lower exponential rate for actual values. The proof gives no effective onset. Sparse simultaneous equalities at distant dates and escapes with eventually unique sums are still possible under these bounds.

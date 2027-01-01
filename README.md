@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Equal sums force a low point**](collatz/notes/022-sidon.md)
+
+Starting at 589,760, the values at steps 0 and 10 have the same sum as those at steps 12 and 16. The search checks pair sums for every positive starting integer through a span of 16 shortcut steps by solving one linear equation per candidate in each parity class.
+
+The working proof shows that on much longer stretches an exact equality forces the path to visit a comparatively small number. An escape whose values eventually grow at least exponentially could have only finitely many equalities of this kind. Whether an escape exists remains open.
+
+[See the full counts](collatz/data/sidon.csv) · [Reproduce the search](collatz/checks/sidon.py)
+
+### Earlier results
+
 [**Four windows can cancel without matching in pairs**](collatz/notes/021-four.md)
 
 On the path from 27, four stretches starting at steps 8, 23, 39 and 60 have different odd and even patterns. Their four additive terms cancel exactly when we subtract one pair of results from the other.
@@ -18,8 +28,6 @@ On the path from 27, four stretches starting at steps 8, 23, 39 and 60 have diff
 We give a bound on how long this cancellation can persist under specified conditions. It works even when the path falls very low. Exact equalities of pair sums are one reason the argument can lose information.
 
 [See the example on one path](collatz/notes/021-four.md#3-four-windows-on-one-path) · [Reproduce the checks](collatz/checks/four.py)
-
-### Earlier results
 
 [**Deep drops must also resist repeated blocks**](collatz/notes/020-hybrid.md)
 
