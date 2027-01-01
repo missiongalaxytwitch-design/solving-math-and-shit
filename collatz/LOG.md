@@ -43,3 +43,11 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Verification.** Checked every class in the 207 cells from the first note by constructing and replaying an example. The proof supplies the extension to whole classes. No peer review or Lean build is claimed.
 
 **Next.** Include prefixes with even inputs at higher costs. Count the union of qualifying ternary residues without double counting. Test whether the resulting exclusions survive the transition from the initial rise to the first return below the peak. In parallel, examine which quantitative bounds on the density of exceptional starts would exclude individual exceptions.
+
+## 2026-12-31 · Two early meetings can exclude the same starts
+
+[Argument](notes/003-union.md) · [Union counts](data/union-12.csv) · [Cut search](checks/union.py) · [Inverse audit](checks/inverse_audit.py)
+
+**Result.** Allowing intervening halvings and lifting the successful residue classes to a common modulus gives exact coverage through excess 12. The two searches agree on 16 comparisons. At valuation 2 a class is counted twice if we add the counts at the first three positions. The corrected total is 5,854 out of 354,294. The note also gives a specific later visitor showing why an affine slope test can miss small exceptions.
+
+**Next.** Remove the visitor deadline for a specified position. Distinguish entrances from a different branch from genuinely first meetings, and quantify the probability lost at the third position.

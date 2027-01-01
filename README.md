@@ -21,6 +21,10 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 The example extends exactly to every pair of the form $m=95+128t$ and $n=121+162t$ for integers $t\ge0$. The second note gives a test for any eligible start at the minimum cost, with [273 class records](collatz/data/residues.csv) and a [replay script](collatz/checks/residues.py).
 
+[**Counting visitors beyond the minimum**](collatz/notes/003-union.md)
+
+More than one meeting can certify the same start. Two enumeration methods agree on the overlap at the first three steps through excess 12.
+
 ### What we are working on
 
 * **Merging orbits.** A least counterexample could never share a later value with a smaller start. How much work can it take to certify such a meeting?
