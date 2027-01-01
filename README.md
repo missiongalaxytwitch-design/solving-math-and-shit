@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many times must a cycle turn uphill?**](collatz/notes/135-minima.md)
+
+Assuming the published verification below $2^{71}$, any extra loop of at most a quintillion ordinary steps would have to turn uphill at least **8,469 times**. At shorter lengths the restrictions can be much stronger. The calculation does not rule out such loops.
+
+[Read the argument](collatz/notes/135-minima.md) · [See all 52 cutoffs](collatz/data/minima.csv) · [Run the calculation](collatz/checks/minima.js)
+
+### Earlier results
+
 [**Recognizing repeated visits at every site of a cycle**](collatz/notes/134-reverse-laps.md)
 
 Add up weighted routes into a number. A single visit per start contributes very little at large scales. A loop would produce a growing total at every number on it, even counting only starts outside the loop. The waiting time still depends on the unknown period.
 
 [Read the proof](collatz/notes/134-reverse-laps.md) · [Run the checks](collatz/checks/reverse-laps.js)
-
-### Earlier results
 
 [**A shared bound for all extra cycles and escaping paths**](collatz/notes/133-collective.md)
 

@@ -1401,3 +1401,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The forward and inverse procedures matched on 876 arrivals. The lap identity and branching tests covered 120 target positions including controls under changed rules. Independent review checked the contribution from outside starts.
 
 **Gap.** The horizon depends on the unknown period. Large-scale absence alone would still allow finitely many extra cycles. Next, investigate finite restrictions on the local minima within a cycle.
+
+## 2027-01-01 · 13:06 Toronto · Counting local minima at 52 length cutoffs
+
+[Argument](notes/135-minima.md) · [Checker](checks/minima.js) · [Table](data/minima.csv)
+
+**Conditional result.** Given Bařina's verification below $F=2^{71}$, an extra cycle with $h$ shortcut steps, $k$ odd steps and $m$ local minima satisfies $h\ln 2-k\ln 3<m/(2F)$. Thus any extra cycle shorter than 208,258,883,542,064,791 ordinary steps requires at least 230,671 minima. The comparison with Hercher's Corollaries 17 and 19 distinguishes the two verification floors.
+
+**Checks.** Two implementations agreed on all 1,480,593 search nodes by depth. Integer bounds on the logarithms certify the 52 rows, with both strict cutoffs and the four integers needed for each argument. We did not recompute the underlying verification range.
+
+**Gap.** These bounds weaken for longer periods. Next, examine whether alternative ancestors can force a larger deficit across several successive minima.
