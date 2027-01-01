@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting long paths from much smaller starts**](collatz/notes/097-restart.md)
+
+Group prefixes by time and odd count, then finish on smaller integers. Under a recent estimate on residues modulo three, this approximates the entire odd-count distribution. The checks compare the model with exact counts and show where increasing the cutoff made the estimate worse.
+
+[Read the argument](collatz/notes/097-restart.md) · [Run the calculation](collatz/checks/restart.js)
+
+### Earlier results
+
 [**Two ways to fail, measured at one common date**](collatz/notes/096-one-date.md)
 
 Count how often even steps outnumber odd ones. Under the stated research assumptions, two thresholds separate the density of escaping paths from the density of paths that enter another cycle. The lower bound that would settle the conjecture is still missing.
 
 [Read the argument](collatz/notes/096-one-date.md) · [Check the counts](collatz/checks/one-date.js)
-
-### Earlier results
 
 [**What can a count of odd steps tell us?**](collatz/notes/095-crossing.md)
 

@@ -1015,3 +1015,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Counted both tails across six octaves through height 20. Checked the fair probabilities by integer binomial sums and the finite implications by direct iteration.
 
 **Gap.** Need a lower bound on how many words in the specified binomial tail have small representatives in one octave. Finite counts give both signs.
+
+## 2027-01-01 · 08:51 Toronto · Compressing the count comparison
+
+[Proof and data](notes/097-restart.md) · [Calculation](checks/restart.js)
+
+**Result.** A finite recursion approximates the full odd-count law, the first entry below a specified height and a terminal residue. Under T1, a logarithmic cutoff gives a polynomial-time version of the lower-bound question in Note 096. The direct finite error check may be expensive or vacuous.
+
+**Checks.** Verified terminal mass and compared the model with exhaustive counts on three octaves. Larger model calculations through height 512 do not certify the underlying paths.
+
+**Gap.** The cutoff must grow. The next question is how much of the shortfall can be attributed to the time spent after reaching a small representative.
