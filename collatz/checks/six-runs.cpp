@@ -85,6 +85,52 @@ bool small(const Num& x,int k){
 struct Word {uint16_t h,b,k,a,r;}; // b^k a^r
 struct Hit {};
 L inserts,probes,closeCount,positive;
+L candidates=0,odd=0;
+void direct(const Num& gap,int shift,int h){
+  // gap is the quotient after exact divisions by 3. The remaining
+  // scale is 2^shift. Here r=h, so X=2^h D_* with D_* odd.
+  ++candidates;
+  auto bit=[&](int i){return (gap[i/32]>>(i%32))&1u;};
+  for(int i=0;i<shift;i++)require(!bit(i));
+  if(!bit(shift))return;
+  ++odd;
+  array<int,1024> b{};
+  int n=0;
+  for(int i=shift;i<32*d;i++)if(bit(i)){
+    n=i-shift+h+1;require(n<=155);b[n-1]=1;
+  }
+  require(n>0);
+  int p=0,last=0;
+  for(int steps=0;steps<5000;steps++){
+    if(n<=70)return;
+    if(p>=8 && last>=2 && !b[0]){
+      require(n<=280);
+      return;
+    }
+    // Form 3X-1 in binary. Then X' = (oddpart(3X-1)+1)/2.
+    int carry=-1;
+    for(int i=0;i<n;i++){
+      int u=3*b[i]+carry;
+      b[i]=(u+2)%2;carry=(u-b[i])/2;
+    }
+    while(carry){require(n<1024);b[n++]=carry%2;carry/=2;}
+    int t=0;
+    while(t<n && !b[t])++t;
+    require(t<n);
+    if(last!=t+1)++p;
+    last=t+1;
+    carry=1;
+    for(int i=t+1;i<n;i++){
+      int u=b[i]+carry;
+      b[i-t-1]=u%2;carry=u/2;
+    }
+    n-=t+1;
+    if(carry)b[n++]=1;
+    require(n>=1 && b[n-1]);
+  }
+  throw runtime_error("direct check exhausted");
+}
+bool traceCandidates=false;
 void verify(const Word& v,const Num& y){
   ++closeCount;
   int M=H-v.h,t=M,n=0;
@@ -98,7 +144,10 @@ void verify(const Word& v,const Num& y){
   if(!small(gap,32*d-w-1))return;
   ++positive;
   for(int i=0;i<n;i++)if(div3(gap,false))return;
-  if(small(gap,32*d-(t-M)-w-1))throw Hit{};
+  if(small(gap,32*d-(t-M)-w-1)){
+    if(!traceCandidates)throw Hit{};
+    direct(gap,32*d-t,v.h);
+  }
 }
 struct Item{L key; U next; Word word;};
 struct HitTable{
@@ -217,4 +266,7 @@ int main(){
   // the modular test and the total rise allowance.
   run(103,18,33,{0,0,9,9,55,57,62,67});
   run(132,39,42,{0,0,21,21,28,38,45,50});
+  traceCandidates=true;
+  run(154,1,36,{0,0,0,0,7,17,24,29});
+  cout<<"Candidates "<<candidates<<" odd quotients "<<odd<<endl;
 }

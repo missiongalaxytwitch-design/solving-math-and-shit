@@ -86,3 +86,37 @@ for(const [j,c] of [[248,[77,77,77,77,78,82,87,93,98,103,132]],
                     [246,[77,77,78,82,87,93,98,103,132]]])
   c.forEach((v,i)=>ok(Math.max(77,H(j-i-2))>=v));
 console.log("height and period comparisons pass");
+
+// Alternative using the original last cut 154. The later heights
+// already in h can be kept since they are all smaller.
+const D154=[0,0,0,0,7,17,24,29];
+for(let p=2;p<=7;p++)ok(H(236-p)>=154+D154[p]);
+ok(317*154-815<=200*H(228));
+ok(200*154+117*(154+36)-332<=200*H(228));
+h[236]=154;
+for(const [j,c] of [[248,[77,77,77,77,78,82,87,93,98,103,154]],
+                    [246,[77,77,78,82,87,93,98,103,154]]])
+  c.forEach((v,i)=>ok(Math.max(77,H(j-i-2))>=v));
+inventory(154,1,36,D154);
+// Use original odd labels to reproduce the two modular candidates.
+function trace(h){
+  let x=(247184558905118140391400279168077n<<BigInt(h+1))-1n;
+  const states=[x],runs=[];
+  for(let k=1;k<=5000;k++){
+    let a=0;
+    x=3n*x+1n;
+    while(x%2n===0n){x/=2n;a++;}
+    if(!runs.length || runs[runs.length-1][0]!==a)runs.push([a,0]);
+    runs[runs.length-1][1]++;
+    states.push(x);
+    if(runs.length>=8 && a>1 && (3n*x+1n)%4n===2n){
+      ok(k===153 && (x+1n)/2n<2n**187n);
+      console.log(h,k,String((x+1n)/2n));
+      return states;
+    }
+  }
+  throw Error("no cut");
+}
+const a=trace(42),b=trace(43);
+ok(a.findIndex((x,i)=>x===b[i])===44 && a[153]===b[153]);
+console.log("original terminal cut and both paths pass");

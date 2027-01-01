@@ -1575,3 +1575,9 @@ A C++17 implementation using complete integer residues matched every query count
 **Checks.** All 22 positive gaps in the first pair of searches failed the full residue test. The second pair used weaker pruning and, for height 132, a different rise budget. No candidate survived. A separate calculation reproduced all insert and query counts.
 
 **Limits.** This version uses the maximum step counts along with Note 149’s earlier inputs. It still allows longer cycles and escape to infinity.
+
+### 2027-01-01 · 15:31 Toronto · Two exceptional inputs remove an extra assumption
+
+[Calculation and explicit trajectories](notes/150-six-runs.md) · [Full checker](checks/six-runs.cpp) · [Odd-label replay](checks/six-runs.js)
+
+The new height-154 calculation keeps the 262-run comparison without using the recorded maximum step counts. Of 8,937,888,370 queries, 1,207 gaps passed the outer test and two possible integer starts survived division. The paths merge after 44 odd steps and reach a permissible cut after 153. A second program using the original odd labels reproduced the merger and endpoint. The original opening exclusions and other external inputs of Note 149 remain necessary in this proof.

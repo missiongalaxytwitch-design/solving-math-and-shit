@@ -4,9 +4,9 @@
 
 **Result under the stated inputs.** A nontrivial positive Collatz cycle must have at least **262 maximal cyclic runs of equal halving counts**. For each odd number, count the halvings after tripling and adding one until the next odd number. Consecutive equal counts form one run, joining both ends of the period.
 
-We retain the external inputs in [Note 149 §1](149-longer-cuts.md). We also rely on the maximum step counts reported for the two opening searches, as explained below. We have not independently rerun those earlier searches. No claim of formal verification or priority is intended. This result limits one kind of possible counterexample. It leaves larger cycles and escape to infinity open.
+We retain the external inputs in [Note 149 §1](149-longer-cuts.md). The shorter calculation in §§1–5 uses the reported maximum step counts. **Section 6 removes that extra dependency** by checking two exceptional inputs directly. We have not independently rerun those earlier searches. No claim of formal verification or priority is intended. This result limits one kind of possible counterexample. It leaves larger cycles and escape to infinity open.
 
-Two changes suffice. First, the opening search only needs a last height threshold of 132. Second, cutting after at least eight runs instead of seven recovers enough height at the other end of the calculation. We can test all the new words by recursively listing at most four runs on the right.
+There are two routes to the same comparison. In the first, the opening search only needs a last height threshold of 132. In both, cutting after at least eight runs instead of seven recovers enough height at the other end of the calculation. We can test all the new words by recursively listing at most four runs on the right.
 
 ## 1. Reading one more bound out of the earlier computation
 
@@ -109,7 +109,7 @@ Section 1 excludes both. This proves the conditional comparison.
 
 ## 5. Reproduction and limits
 
-Compile **collatz/checks/six-runs.cpp** with an optimizing 64-bit C++17 compiler. For example use **c++ -std=c++17 -O3 collatz/checks/six-runs.cpp -o six** and then **./six**. We used MSVC with **/EHsc /O2 /std:c++17**. The control injects a gap corresponding to the permitted integer 1 in an empty-left comparison. The checker must flag it. The four searches then print $N$, inserts, queries, reconstructions and positive gaps in the outer interval.
+Compile **collatz/checks/six-runs.cpp** with an optimizing 64-bit C++17 compiler. For example use **c++ -std=c++17 -O3 collatz/checks/six-runs.cpp -o six** and then **./six**. We used MSVC with **/EHsc /O2 /std:c++17**. The control injects a gap corresponding to the permitted integer 1 in an empty-left comparison. The checker must flag it. The first four searches then print $N$, inserts, queries, reconstructions and positive gaps in the outer interval.
 
 | Test | $N$ | $w$ | Inserts | Queries | Reconstructions | Positive gaps | Survivors |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -122,4 +122,40 @@ The 22 positive gaps in the second row all fail the exact size or divisibility r
 
 Run **node collatz/checks/six-runs.js** to check the four height comparisons, the shifted rows, the terminal bounds and the lists. It also reproduces every insert and query count without any residue arithmetic. For each total shift it enumerates divisors to obtain the possible losses, and it counts possible final runs using sorted lists of losses. The programs agree on enumeration sizes. This does not give an independent check of the values of the residues.
 
-The bound still depends on the external computations in Note 149 and the extra step information in §1. A useful next test is whether the comparison can avoid the reported maximum step counts entirely. No finite lower bound on the run count excludes all other cycles.
+## 6. Keeping the original terminal height of 154
+
+We can avoid the maximum step counts in §1. Prove **$h_{236}=154$** directly, then keep the three shared height comparisons and the remaining rows. All earlier bounds used by the later rows are at least as strong. At both opening tests the last threshold now comes from $h_{236}$, so we can use the original two lists ending in 154 without modification.
+
+Use another six-run search with
+$
+        N=154,\quad f=1,\quad w=36,\quad
+        (\Delta_2,\ldots,\Delta_7)=(0,0,7,17,24,29).
+$
+The prior heights at indices 234 through 229 are at least 154, 161, 161, 171, 178 and 183. Each supplies the claimed offset. No short rise case is needed. For at least seven initial falling runs use $1.585(154)-4.075<280$. Otherwise a total of at most 190 rising steps gives
+$
+                     154+0.585(190)-1.660=263.490<280=h_{228}.
+$
+
+The modular calculation produced two candidates. In this run each block has a single opening length $r$, so we can recover the **only possible input per match**. With $T$ the full scaling precision from Note 148 §9, the scaled gap must equal
+$
+                 2^{T-M-\ell}3^v D_*,\qquad X=2^r D_* .
+$
+The size bound in (3) of Note 149 ensures that reduction has not wrapped the left side of that congruence. Divide out the powers exactly and retain only odd $D_*$. An actual violation must start at one of these inputs, even if the visible modular word omitted part of a run.
+
+| Inserts | Queries | Positive gaps | Candidates after division |
+|---:|---:|---:|---:|
+| 3,466,323 | 8,937,888,370 | 1,207 | 2 |
+
+The two possibilities share
+$
+ D_*=247184558905118140391400279168077,\qquad r\in\{42,43\}.
+$
+Their **original odd labels** are $2^{r+1}D_*-1$. Their trajectories first merge after 44 odd departures. In shifted coordinates after 42 rises the values are $Y$ and $2Y$ with $Y=3^{42}D_*$. Their next two halving counts are respectively $(2,1)$ and $(1,3)$, so both arrive at $(9Y+3)/8$.
+
+In each case the first stage boundary with at least eight runs occurs after 153 odd departures. The shifted value there is
+$
+       105597593500257905482593837721665896721907459195533097270.
+$
+It has 187 binary digits and lies strictly below $2^{280}$. Thus both exceptional inputs also give a valid cut. The C++ checker reconstructs them from the residues and follows the shifted recurrence in binary. The JavaScript checker counts the lists separately and follows the original unshifted odd labels by direct tripling, adding one and halving. Both programs include this additional check in the commands above.
+
+The resulting **262-run comparison requires only the external inputs of Note 149**. The imports still include the original opening exclusions, the length and height calculations, the convergence verification and the separation estimate. Neither route addresses divergence or excludes cycles with more runs.

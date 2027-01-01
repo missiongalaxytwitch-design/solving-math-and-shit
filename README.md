@@ -38,7 +38,7 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 [**A conditional lower bound of 262 runs**](collatz/notes/150-six-runs.md)
 
-Count the halvings from each odd number to the next. Combine consecutive equal counts into runs, joining both ends of the cycle. A new check covering six intervening runs raises the lower bound from 261 to 262 under the earlier verification and search assumptions. The note explains exactly how the reported maximum step counts enter the argument.
+Count the halvings from each odd number to the next. Combine consecutive equal counts into runs, joining both ends of the cycle. A new check covering six intervening runs raises the lower bound from 261 to 262 under the earlier verification and search assumptions. The two remaining candidates in the larger search merge after 44 odd steps. Their exact paths let us keep the original opening tests.
 
 [Read the argument](collatz/notes/150-six-runs.md) · [Search](collatz/checks/six-runs.cpp) · [Check list sizes](collatz/checks/six-runs.js)
 
