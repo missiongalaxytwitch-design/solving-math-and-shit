@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**The scores up to the first visit to 1 occupy zero length**](collatz/notes/141-thin-scores.md)
+
+Start at 1 on a score scale. Each time the path leaves an odd number $w$, multiply the score by $3w/(3w+1)$. Stop when the path reaches 1. Include the limiting scores of any paths that never get there. Even after adding all limit points, the set of scores has dimension one and zero length. The proof gives matching upper and lower counts for the number of short intervals needed to cover it.
+
+[Read the proof](collatz/notes/141-thin-scores.md) · [Run the checks](collatz/checks/thin-scores.js)
+
+### Earlier results
+
 [**How a cycle could get close to the local bound**](collatz/notes/140-weighted-windows.md)
 
 If a cycle gets close to the earlier bound on average, it must have relatively few uphill turns. But then a single climb must be extremely long. The proof counts parity words while allowing exceptional stretches anywhere in the cycle.
 
 [Read the argument](collatz/notes/140-weighted-windows.md) · [Run the checks](collatz/checks/weighted-windows.js)
-
-### Earlier results
 
 [**What an escape would force on the real line**](collatz/notes/139-reciprocal-law.md)
 

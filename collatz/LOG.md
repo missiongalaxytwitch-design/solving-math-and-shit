@@ -1461,3 +1461,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Integer comparisons through 52 spacings and 206,869 decoder tests. Separate reviews examined the weighted count, distinctness of starts and growth during the largest excursion.
 
 **Gap.** The exceptional minima may concentrate in one block. The bound still allows enough of them for an enormous excursion. The fixed-floor result of Note 138 is numerically stronger at its particular floor.
+
+## 2027-01-01 · 14:00 Toronto · Covering every score, including the limit points
+
+[Proof](notes/141-thin-scores.md) · [Checks](checks/thin-scores.js) · [Pair estimate source](https://rstation.ai/problems/collatz/papers/374)
+
+**Result.** At interval length $1/X$ the closed set of reciprocal-product scores up to the first visit to 1 has covering number of order $X/\sqrt{\ln X}$. This matches the lower estimate of Note 139 and shows that the closure has zero Lebesgue measure despite having dimension one. The same order holds for each possible escaping component. The proof uses exact clock alignment and a rescaling whose rounding errors do not accumulate.
+
+**Checks.** At target 5 the code verifies 65,536 rescaling edges, 32,512 comparisons after removing low bits and 46,046 tilted cuts. Separate review checked the transfer from a single octave to the full support. Section 3 includes a proof of the pair-tail estimate used from the December manuscript.
+
+**Gap.** The order of the covering count is shared by the known basin of 1 and any escaping component. Can we distinguish them using the presence of an actual terminal point?
