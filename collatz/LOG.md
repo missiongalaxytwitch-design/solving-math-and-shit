@@ -805,3 +805,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Enumerated 524,288 odd residue classes at depth 20. The lower bounds in the binary model are 2,648 and 7,183 parts per million for the two directions, each rounded down. We checked the input statements against the cited manuscripts. The code does not verify those manuscripts.
 
 **Gap.** The error after passage to the limit can dominate the permanent disagreements. Resolving that smaller population requires a rate or a statistic that cancels the temporary effect.
+
+## 2027-01-01 · 06:26 Toronto · A computable test at the scale of permanent disagreements
+
+[Conditional proof and dependencies](notes/076-representatives.md) · [Exact examples](checks/representatives.js)
+
+**Result.** Replace each start by its earliest tilted minimum and test that representative under any height cap tending to infinity. Under the cited arrival, residue and synchronization estimates, only $o(Y/\sqrt{\log Y})$ of the directed disagreement indicators change. With the density law and paper 355, an explicit finite count on each octave gives an equivalent limiting criterion. Section 5 gives a total variation formula for pairs of different representatives.
+
+**Checks.** Replayed both arms in two small octaves and on the 54 selected heads of Note 049. The two small octaves gave only the representative 1. All selected pairs had different representatives. At cap 64, 43 of those pairs appeared to disagree even though every sampled orbit reached 1.
+
+**Gap.** No effective onset for the approximation is known here. The next target is an upper bound on the normalized finite count along an unbounded sequence. The stress cases show why extrapolating from a finite run cannot certify it.

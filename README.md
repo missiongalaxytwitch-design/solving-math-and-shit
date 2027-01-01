@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A finite tripling test using a representative of each path**](collatz/notes/076-representatives.md)
+
+Find one representative on each path, then give that representative a height limit. Under the cited research assumptions this finite test preserves the leading count of permanent disagreements between a number and its triple. The remaining obstacle is proving that the count grows slowly enough.
+
+[Read the reduction](collatz/notes/076-representatives.md) · [Check the examples](collatz/checks/representatives.js)
+
+### Earlier results
+
 [**When raising a height cap creates disagreements**](collatz/notes/075-transitions.md)
 
 Two numbers that really reach 1 can first appear to fail together, then disagree when given more room. A conditional limit formula predicts how often this happens for a number and its triple. The calculation uses the same starting bits for both paths.
 
 [Read the argument](collatz/notes/075-transitions.md) · [Verify the numerical bounds](collatz/checks/transitions.js)
-
-### Earlier results
 
 [**How many different exits can the two arms share?**](collatz/notes/074-shared.md)
 
