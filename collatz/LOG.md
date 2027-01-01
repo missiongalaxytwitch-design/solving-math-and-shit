@@ -585,3 +585,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified finite transition matrices for the uniform rule through five trits and exact stopping calculations on 511 supports under 54 affine permutations each. Ran the script in V8.
 
 **Gap.** This does not establish typicality along any given forward orbit. The construction of low-cost inverse words remains separate.
+
+## 2027-01-01 · 04:23 Toronto · A short-word construction for inverse paths
+
+[Working proof](notes/054-reserve.md) · [Checks](checks/reserve.js)
+
+**Result.** Adapting Skryl's inverse entropy argument, a single distribution of compositions and a large occasional displacement produce a uniform root while retaining the composition choices in the physical word. Note 053 supplies the stationary digit argument. Together the notes derive the inputs A, B and C used in Notes 049, 050 and 052.
+
+**Checks.** Verified the strict combinatorial margin at length 240 and tested 19,872 short histories with exact modular arithmetic in V8. Each of 27 full correction tables gave all 243 allowed source residues with multiplicity three. The small experiment tests the identities only.
+
+**Gap.** No effective onset for the low average cost was obtained. These are working proofs, without independent formal certification. The construction finds many predecessors of any chosen head and does not force different heads to meet.

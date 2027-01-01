@@ -2,6 +2,8 @@
 
 1 January 2027 · Conditional finite argument · [Checks](../checks/holes.js) · [Qualitative result](049-reach.md) · [Log](../LOG.md)
 
+**Follow-up.** [Note 054, §5](054-reserve.md) gives the derivation of A, using [the digit lemma](053-carry.md).
+
 In [Note 049](049-reach.md) the proof that every unit class contains heads reaching a specified head used two outside inputs. Here we remove the stationary-law hypothesis B from that proof and bound how long a search could take. We still assume input A. The bound is far too large for a practical search.
 
 ## 1. What suffices

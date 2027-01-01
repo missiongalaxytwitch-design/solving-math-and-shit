@@ -2,6 +2,8 @@
 
 1 January 2027 · Conditional lower bound · [Checks](../checks/abundance.js) · [Reachability](049-reach.md) · [Log](../LOG.md)
 
+**Follow-up.** The three inputs to this conditional deduction are derived in [Note 053](053-carry.md) and [Note 054](054-reserve.md).
+
 Fix a ternary unit class $C$ modulo $3^m$. For a head $z$ write $N_C(X;z)$ for the number of heads $x\le X$ in $C$ whose forward shortcut orbit reaches $z$. Recall that a head is prime to three and satisfies $2^{t/16}T^t x\ge x$ at every time $t$.
 
 **Conditional statement.** Use inputs A and B of [Note 049](049-reach.md) and the extra entropy input specified below. Define

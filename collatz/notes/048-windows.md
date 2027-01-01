@@ -2,6 +2,8 @@
 
 1 January 2027 · Working proof · [Exact checks](../checks/observation.js) · [Distinct endpoint count](047-strips.md) · [Log](../LOG.md)
 
+**Follow-up.** [Note 051](051-delay.md) extends the window with growing precision. [Note 049](049-reach.md), with the arguments of [Notes 053](053-carry.md) and [054](054-reserve.md), addresses infinite observation at fixed precision.
+
 [Note 047](047-strips.md) allowed arbitrarily large starts at each fixed observation length. This note handles two changes. The upper bound now includes **every** start above the small verification threshold, including exceptional moves caused by the affine addition. The lower construction can demand that the observation time grow with the endpoint.
 
 ## 1. Statement

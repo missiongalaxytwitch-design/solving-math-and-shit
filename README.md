@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Constructing many short inverse paths**](collatz/notes/054-reserve.md)
+
+Notes 053–054 give proofs of the three outside inputs used in Notes 049–050. Together they explain why many genuine paths reaching 1 pass every fixed remainder test considered there. The same reasoning would apply to a different component if one exists. Proving that all paths meet remains open.
+
+[Read the argument](collatz/notes/054-reserve.md) · [Check the construction](collatz/checks/reserve.js)
+
+### Earlier results
+
 [**A stopping argument for the missing ternary digits**](collatz/notes/053-carry.md)
 
 We give a proof of the stationary-law input used in Notes 049–050. The argument measures how much a choice of when to examine a digit could reveal. This concerns a family of random inverse paths. It imposes no randomness assumption on the orbit of an individual integer.
 
 [Read the proof](collatz/notes/053-carry.md) · [Run the checks](collatz/checks/carry.js)
-
-### Earlier results
 
 [**A finite bound for reaching a prescribed ternary class**](collatz/notes/052-holes.md)
 

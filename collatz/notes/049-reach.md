@@ -2,6 +2,8 @@
 
 1 January 2027 · Conditional proof and independent finite examples · [Integer witnesses](../checks/reach.js) · [Previous question](048-windows.md) · [Log](../LOG.md)
 
+**Follow-up.** [Note 053](053-carry.md) proves B, and [Note 054](054-reserve.md) derives A. [Note 052](052-holes.md) also gives a finite alternative using A alone.
+
 **Finite result.** Each of the 54 classes prime to three modulo 81 contains a positive number greater than one that is a genuine tilted minimum and reaches 1. The script supplies all 54 integers and checks them directly.
 
 **Conditional general result.** Assuming the two inverse-path results specified below, fix **any** head $z$. In every unit residue modulo every fixed power of three there are arbitrarily large heads that eventually reach $z$. This includes $z=1$. It would also apply to a head in any other component, if one exists.
