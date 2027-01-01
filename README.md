@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting a drop and a late climb together**](collatz/notes/128-two-observations.md)
+
+How much of a trajectory can be left out while still identifying the start? Two strings of parities and a few counts can suffice even with a gap in between. This improves the ceiling required for our estimate of the success count. The argument still allows a permanent failure.
+
+[Read the proof](collatz/notes/128-two-observations.md) · [Run the checks](collatz/checks/two-observations.js)
+
+### Earlier results
+
 [**What a finite ceiling says about the success count**](collatz/notes/127-first-wall.md)
 
 Raising the ceiling from 4,615 to 4,616 cuts the number of starts that pass a short test but fail the full test from 410 to 17. Counting the first exit at each step gives a sharper estimate of the gap. A single permanent failure still fits the bound.
 
 [Read the proof](collatz/notes/127-first-wall.md) · [Run the checks](collatz/checks/first-wall.js)
-
-### Earlier results
 
 [**How often can a start set a new peak record?**](collatz/notes/126-climbs.md)
 

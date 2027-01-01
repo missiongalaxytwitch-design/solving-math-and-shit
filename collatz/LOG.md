@@ -1331,3 +1331,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Two methods agree at every early exit date across eleven ceilings up to 262,144. Integer bounds verify the entropy margins. An independent review checked the transfer at the minimum and the effect of changing the split. The arguments depend on earlier notebook proofs and have no formal verification.
 
 **Gap.** A fixed least failure remains possible. Can one count the drop and the late climb jointly?
+
+## 2027-01-01 · 12:22 Toronto · Two observations with an omitted middle
+
+[Proof](notes/128-two-observations.md) · [Checks](checks/two-observations.js)
+
+**Result.** For every fixed $0<q<\kappa=0.05004447\ldots$, $|1-B(X)|\ll_q n_X^{-0.091}+X^{-q}$. The short climb argument uses two separated strings with a common tilted minimum and a two-dimensional Subspace Theorem estimate. For a longer climb the first and last groups of observations compete, filling gaps if the total width is short. At $q=0.05$ the required ceiling for the $R^{-0.091}$ estimate drops to $R^{1.82}$.
+
+**Checks.** Integer bounds verify the entropy margins. A finite illustration found 1,330 short suffixes in ten shells, 937 with a nonempty omitted segment, and no repeated keys. A separate review checked the two-string separation and the width argument. The proof is ineffective and has no formal verification.
+
+**Gap.** The endpoint $q=\kappa$ is open here. More centrally, what forces a first unresolved start to change as the ceiling grows?
