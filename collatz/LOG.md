@@ -1175,3 +1175,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** All 903 adjacent differences agreed within integer rounding bounds through shortcut date 44. Independently checked the early layers on 262,144 forward starts.
 
 **Gap.** The limiting series increases to $p$. Its equality to one is still open. Finite uncorrected columns can overshoot one. Next, quantify the delay in the second expansion.
+
+## 2027-01-01 · 10:43 Toronto · Correcting for later laps
+
+[Proof](notes/113-records.md) · [Checks](checks/records.js)
+
+**Result.** An exact recurrence at consecutive records gives the correction needed when a score first rises above zero after the path reaches 1. The increasing sum in Note 112 and the raw first-hit totals differ by an absolutely summable sequence. The proof also gives a formula for the signed sum.
+
+**Checks.** Compared 253,728 integer cells for each of two tilts. Checked all first-hit totals through date 36 and four longer paths with delayed records.
+
+**Gap.** The increasing sum uses limiting coefficients. A useful next test is to replace them by certified finite lower approximations and identify the information needed for upper bounds.

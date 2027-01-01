@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Separating the first hit from later laps around 1 and 2**](collatz/notes/113-records.md)
+
+Starting at 27, one of our scores takes 406 extra steps to register a hit. We can account for that delay exactly. The difference between two ways of counting arrivals has a finite total even when every difference is taken in absolute value.
+
+[Read the proof](collatz/notes/113-records.md) · [Run the checks](collatz/checks/records.js)
+
+### Earlier results
+
 [**Counting the contribution of each odd step**](collatz/notes/112-charges.md)
 
 Every odd step adds a little extra growth. We can assign nonnegative weights to the odd sites and add those weights to recover the fraction of starts reaching 1. The sum grows as we include more levels. Its final value is unknown.
 
 [Read the proof](collatz/notes/112-charges.md) · [Run the checks](collatz/checks/charges.js)
-
-### Earlier results
 
 [**Recovering inverse-tree totals from a shorter forward search**](collatz/notes/111-transfer.md)
 
