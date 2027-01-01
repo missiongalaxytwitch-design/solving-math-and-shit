@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A sharp gap between two routes to 1**](collatz/notes/099-branches.md)
+
+If neighboring starts at or above 128 both reach 1 and take different routes into 8, the one using 16 must arrive at least five shortcut steps earlier or at least three later. This general bound uses a published delay record. Both endpoints occur in small examples checked directly.
+
+[Proof and assumptions](collatz/notes/099-branches.md) · [Run the integer checks](collatz/checks/branches.js)
+
+### Earlier results
+
 [**What would a rate in the coin comparison prove?**](collatz/notes/098-delays.md)
 
 Under the stated estimates, any positive power saving in the shortfall from the fair-coin prediction would bound the time to 1 by a polynomial for every start. We give the converse for some power and identify the sum of delays that still needs to be controlled.
 
 [Read the proof](collatz/notes/098-delays.md) · [Run the checks](collatz/checks/delays.js)
-
-### Earlier results
 
 [**Counting long paths from much smaller starts**](collatz/notes/097-restart.md)
 

@@ -1035,3 +1035,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Checked the timing inequalities on five restart ranges. Recomputed truncated delay sums using all eleven heads below $2^{22}$.
 
 **Gap.** No decay for the full reciprocal tail is proved. Need a restriction on delayed heads that survives the limit as the height cutoff grows.
+
+## 2027-01-01 · 09:00 Toronto · Separating the routes through 5 and 16
+
+[Proof and sources](notes/099-branches.md) · [Checks](checks/branches.js)
+
+**Result.** A graded count of shifted corrections bounds the first-hit product below $15/8$ using the local census. With the external ordinary delay cap below $2^{64}$, the two routes into 8 have separated product ranges. For neighboring starts at or above 128 using opposite routes, the 16 route must arrive at least five shortcuts earlier or at least three later.
+
+**Checks.** Verified the integer certificate and the census below $2^{20}$. All 67,725 eligible pairs in this range meet the restriction. Both endpoint gaps occur. The large external search was not replayed.
+
+**Gap.** The restriction concerns two successful paths. Can it constrain counts that include an unresolved neighbor?
