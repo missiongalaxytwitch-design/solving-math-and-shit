@@ -1221,3 +1221,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 [Corrected appendix](notes/114-precision.md) · [Regression check](checks/precision.js)
 
 An exceptional prediction can replace a score of 2 with $-1$. The per-start change bound is 3. The updated check exhibits this at 98,304. The block constant 10 still covers all the exceptional terms, leaving the error estimate and later results unchanged.
+
+## 2027-01-01 · 11:04 Toronto · Finite upper bounds from joined paths
+
+[Proof](notes/117-sinks.md) · [Checks](checks/sinks.js)
+
+**Result.** A graph of the first $N$ edges from every start through $X$ gives upper bounds for the failure density, escape density and escape remainder. After normalization they converge to those quantities whenever both parameters grow. All observed edges can be reused, removing any required relative rate.
+
+**Checks.** Compared the graph calculation with all 101 binary label choices across the small cases. The graph at 65,536 starts and 32 steps had 102,835 vertices and 96 unresolved sinks.
+
+**Gap.** The explicit source error is too large to infer a numerical density at these sizes. No proof that the optima tend to zero. Next, investigate which positive contributions are forced by the depth cutoff itself.

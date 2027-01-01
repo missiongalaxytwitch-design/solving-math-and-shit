@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What can we learn before a path reaches 1?**](collatz/notes/117-sinks.md)
+
+When two paths meet they have the same future. One graph uses those meetings to bound three possible kinds of missing weight. We prove that the bounds become exact as the number of starts and the search depth grow, even if depth grows very slowly.
+
+[Read the proof](collatz/notes/117-sinks.md) · [Run the checks](collatz/checks/sinks.js)
+
+### Earlier results
+
 [**Counting paths even if they never reach 1**](collatz/notes/116-components.md)
 
 An orbit that repeats eventually uses up all of a particular weight. An orbit that runs off to infinity would leave some over. We give a formula for that remainder and show why making it vanish would still leave other cycles to rule out.
 
 [Read the argument](collatz/notes/116-components.md) · [Run the checks](collatz/checks/components.js)
-
-### Earlier results
 
 [**How much delay comes from the way we count?**](collatz/notes/115-heads-and-records.md)
 
