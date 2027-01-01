@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Two deadlines with the same predicted pass rate**](collatz/notes/092-paired-deadlines.md)
+
+One test gives the starts less time to reach 1 but requires fewer hits. Under the research assumptions, proving the second test passes no more often in the limit would settle Collatz. We bound how large the difference would be if any orbit failed, and check a comparison target where a positive difference is required.
+
+[Read the argument](collatz/notes/092-paired-deadlines.md) · [Run the checks](collatz/checks/paired-deadlines.js)
+
+### Earlier results
+
 [**How many first visits fit a time window?**](collatz/notes/091-clock-windows.md)
 
 Require a fraction of each block to reach 1 unusually early. Under the stated research inputs, showing that at least half the blocks pass one particular test in the limit would prove Collatz. We derive the joint prediction for several deadlines, including for widely spaced starting numbers. The half-block lower bound remains open.
 
 [Read the argument](collatz/notes/091-clock-windows.md) · [Run the checks](collatz/checks/clock-windows.js)
-
-### Earlier results
 
 [**How many successes does a larger block need?**](collatz/notes/090-block-fractions.md)
 

@@ -965,3 +965,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested 33,000 grid records and 524,288 progression records. The exact equality of the two clocks is a counterexample to dropping the boundary hypothesis. Only one starting integer per ordinary octave has exact equality for visits to 1.
 
 **Gap.** No independent lower bound of one half. Next bound the effect of several distinct endpoints at earlier deadlines.
+
+## 2027-01-01 · 08:05 Toronto · Comparing two deadlines
+
+[Reduction and probability estimate](notes/092-paired-deadlines.md) · [Checks](checks/paired-deadlines.js)
+
+**Result.** Under Note 091, a failure would give a strictly positive limiting difference between two specific block tests. It lies between $D p(1-p)/2$ and $D p(1-p)$, where $D$ is about 0.001574. We prove the estimate by counting additional Brownian endpoints below a common cutoff. A separate expansion quantifies the contribution of more than one possible endpoint at very early times.
+
+**Checks.** All 4,500 finite coalescing-walk comparisons passed. Direct runs for targets 1 and 5 show both exclusive events can occur. The finite differences are too large to substitute for the limiting values.
+
+**Gap.** Need an opposite inequality up to vanishing absolute error on a subsequence for target 1. Any proof must distinguish the positive excess for target 5.
