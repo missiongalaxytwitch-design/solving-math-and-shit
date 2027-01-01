@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many different entries do the switch tests see?**](collatz/notes/087-coverage.md)
+
+Some switched paths merge and some small numbers appear much more often than others. Under the stated assumptions, we locate the transition to seeing every eligible first entry below a cutoff. A finite example shows how repeated observation times can leave some entries out of reach.
+
+[Read the argument](collatz/notes/087-coverage.md) · [Run the checks](collatz/checks/coverage.js)
+
+### Earlier results
+
 [**How quickly can the acceptance fraction fall?**](collatz/notes/086-persistence.md)
 
 The switch test has a conditional exponential decay bound if a counterexample exists. A proof that the acceptance fraction falls more slowly than any exponential along a subsequence would suffice. We separate the probability estimate from the unverified links to integer trajectories.
 
 [Read the proof](collatz/notes/086-persistence.md) · [Run the checks](collatz/checks/persistence.js)
-
-### Earlier results
 
 [**Changing the rule once along a descent**](collatz/notes/085-switch.md)
 

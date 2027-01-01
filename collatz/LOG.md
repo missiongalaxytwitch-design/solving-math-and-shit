@@ -915,3 +915,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Enumerated four finite random-walk systems and tested every split of their birth lists for stochastic domination. All 262,144 starts in the largest integer octave passed nine deadlines, but only seven observation dates were distinct.
 
 **Gap.** The lower estimate from coalescence still permits exponential decay at every density below one. We have no proof ruling that out for positive Collatz trajectories.
+
+## 2027-01-01 · 07:26 Toronto · Coverage of the first entries
+
+[Argument](notes/087-coverage.md) · [Checks](checks/coverage.js)
+
+**Result.** Proved a linear mean with bounded error and a linear variance bound for the number of distinct endpoints in the Brownian experiment. Under the switch and entrance hypotheses this locates the coverage transition at order $R\log R$ tests with a window of order $R$, accounting for nonuniform entry probabilities.
+
+**Checks.** Two exact weighted counts agreed at 61 draw counts. For $R=24$ in the octave starting at 131,072 the nine scheduled tests used just seven different dates. No start covered all eight sites. Permitting every date through $2N$ let 393 starts do so.
+
+**Gap.** A complete collection followed to 1 certifies every integer up to half the cutoff. Collecting entries does not control their future. The limit in octave size comes first.
