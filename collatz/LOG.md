@@ -635,3 +635,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the three-row obstruction on 4,096 inputs and tested 267,264 nonzero offsets and 9,216 pure multiples in V8. The 2,023 first contacts passed the strict interval and common-state tests. In 793 instances two or more rows first arrived together.
 
 **Gap.** The three-row obstruction excludes two patterns but is compatible with full rank. A proof by linear dependence must use more than duplicated formulas.
+
+## 2027-01-01 · 04:50 Toronto · Exact signature counts and the binary rank test
+
+[Counting proof](notes/059-signatures.md) · [Code](checks/signatures.js)
+
+**Result.** The distinct binary row formulas have exponential rate $0.96538444\ldots$ in bits per low digit. A forward prefix argument, related to Weaver's inverse cost barrier, gives an upper bound with a further factor $(m+1)^{-1.06861969\ldots}$. The matching exponential lower bound uses uniform inverse cost. Under the comparison in Note 058, the signature count is the exact rank for a nonconstant invariant label of mean strictly between zero and one in the stated range.
+
+**Checks.** Forward and reverse enumeration agreed on every multiplicity over 131,070 histories, including 43,682 nonzero inputs divisible by three. Verified 41,108 least representatives against their prefixes and 524,280 lifted evaluations in V8.
+
+**Gap.** The rank test requires a dependence after identical formulas have been removed. No such dependence is established. A matching polynomial factor in the signature count also remains open here.
