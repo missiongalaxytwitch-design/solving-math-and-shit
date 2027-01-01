@@ -945,3 +945,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested targets 1 and 5 on four strides and three scales. Of 4,096 blocks of eight consecutive starts at the largest scale, 82 reached 1 strictly at matching times and odd counts. With stride three and offset one the count fell to three. Independent reviews checked the phase margins and the requirement on the auxiliary odd modulus.
 
 **Gap.** We need one success per block with a vanishing fraction of uncovered blocks in at least one progression along an unbounded sequence of scales. A fixed positive fraction of covered blocks does not suffice.
+
+## 2027-01-01 · 07:51 Toronto · A threshold for the number of successes in a block
+
+[Conditional proof](notes/090-block-fractions.md) · [Checks](checks/block-fractions.js)
+
+**Result.** For blocks of $2^h$ progression terms at scale $2^m$ with $\sqrt m=o(h)$ and $h=o(m)$, a fraction $e^{-Am/h}$ of successes in almost every block along a subsequence would suffice for any fixed $A>0$. Under the cited inputs this fraction is already guaranteed when $A$ tends to infinity, whether or not Collatz holds. The lower count uses bands of parity words, the pair law and disjoint strict visits on several clocks.
+
+**Checks.** Verified the affine cell formulas through 12 bits and the no-repetition inequality on 184,320 starts. At the short control deadline every block of 256 consecutive starts in the largest octave had a success, but 27 of those blocks had fewer than a quarter.
+
+**Gap.** The bound on poor blocks still allows a positive remainder for every fixed threshold. Next investigate the distribution of the logarithm of the successful fraction.

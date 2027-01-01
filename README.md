@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many successes does a larger block need?**](collatz/notes/090-block-fractions.md)
+
+When the blocks get large enough, finding a single success in almost every block stops distinguishing the two possible answers to Collatz. We derive a conditional threshold for the fraction of starts that must reach 1 and show why the constant in that threshold matters.
+
+[Read the argument](collatz/notes/090-block-fractions.md) · [Run the checks](collatz/checks/block-fractions.js)
+
+### Earlier results
+
 [**Whole blocks arriving at a specified site on the same two clocks**](collatz/notes/089-strict-blocks.md)
 
 One failure would force entire blocks of failures even on arithmetic progressions chosen after seeing the results. The conditional proof fixes both the arrival time and the number of odd steps. This gives a test requiring only one successful member per block, with a vanishing fraction of exceptions allowed.
 
 [Read the proof](collatz/notes/089-strict-blocks.md) · [Run the checks](collatz/checks/strict-blocks.js)
-
-### Earlier results
 
 [**Are popular entry sites more likely to reach 1?**](collatz/notes/088-popularity.md)
 
