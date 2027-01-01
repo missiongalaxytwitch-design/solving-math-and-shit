@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**The mean time with a five-step-per-bit cap**](collatz/notes/110-clock.md)
+
+Take every start through a power of two, stop each count at five times the exponent, and average. The limiting growth rate detects any failure. We derive the correction term and show how far finite measurements can be from it.
+
+[Read the proof](collatz/notes/110-clock.md) · [Run the checks](collatz/checks/clock_mean.js)
+
+### Earlier results
+
 [**When can the shortfalls cancel?**](collatz/notes/109-deficit.md)
 
 The weighted totals for first arrivals can overshoot their predicted value. We prove that if their accumulated shortfall stays bounded above along even one unbounded sequence of dates, every positive start must reach 1 within a polynomial time bound. We have yet to establish that boundedness.
 
 [Read the argument](collatz/notes/109-deficit.md) · [Run the checks](collatz/checks/deficit.js)
-
-### Earlier results
 
 [**A single arrival date tests both kinds of failure**](collatz/notes/108-slopes.md)
 

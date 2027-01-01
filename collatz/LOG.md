@@ -1145,3 +1145,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Computed all first-arrival layers through shortcut date 47, including 500,106 starts in the last layer. Independently checked the first 19 layers by forward iteration and enclosed all printed decimals by integer arithmetic.
 
 **Gap.** No bounded subsequence or sufficient growth estimate is proved. Finite changes of sign do not decide either possibility.
+
+## 2027-01-01 · 10:26 Toronto · The capped forward mean
+
+[Proof](notes/110-clock.md) · [Checks](checks/clock_mean.js)
+
+**Result.** The unweighted mean of the first $5m$ steps from starts through $2^m$, stopping at 1, has a limiting slope that determines the density of failures. Above the typical time by more than a square-root scale with a fixed power margin, we relate the centered mean to the signed deficit in Note 109 with an explicit constant.
+
+**Checks.** Computed the capped times for 4,194,304 starts with two caps at each of six scales. Replayed every start through 65,536 and a subsample thereafter. At the largest scale the two terms in the asymptotic comparison still differ by about 13 steps for the smaller cap.
+
+**Gap.** The limiting slope has not been evaluated. No uniform upper bound on the centered mean along an unbounded sequence is known here.
