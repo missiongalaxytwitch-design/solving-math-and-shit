@@ -645,3 +645,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Forward and reverse enumeration agreed on every multiplicity over 131,070 histories, including 43,682 nonzero inputs divisible by three. Verified 41,108 least representatives against their prefixes and 524,280 lifted evaluations in V8.
 
 **Gap.** The rank test requires a dependence after identical formulas have been removed. No such dependence is established. A matching polynomial factor in the signature count also remains open here.
+
+## 2027-01-01 · 04:59 Toronto · A one-way tripling test
+
+[Elementary reduction](notes/060-tripling.md) · [Exact certificate](checks/tripling.js)
+
+**Result.** It suffices to prove that success for $u$ implies success for $3u$ on the specified periodic subset of $5\bmod6$. If the conjecture fails and $N$ is the least failing start coprime to three, one of at most five explicitly determined tests near $N$ must violate this implication. This argument does not require any of the analytic inputs in Notes 056–059.
+
+**Checks.** The 21 words cover 1,296 odd unit classes modulo 3,888. Verified the symbolic inequalities, 3,888 separate arbitrary-precision replays and the union of 575 progressions. The union occupies 2,397,180 of 35,831,808 residues. Also repaired the display delimiters of the inverse formula in Note 059.
+
+**Gap.** The certificate uses the tripling implication as an assumption. Proving it for all its required arguments is equivalent to the original problem.

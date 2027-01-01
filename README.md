@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A one-way tripling test**](collatz/notes/060-tripling.md)
+
+If every number of the form $6k+5$ that reaches 1 also does so after tripling, then Collatz is true. A finite certificate shows that it even suffices to prove this implication on a smaller periodic set. The implication itself remains open.
+
+[Read the elementary reduction](collatz/notes/060-tripling.md) · [Verify all 1,296 classes](collatz/checks/tripling.js)
+
+### Earlier results
+
 [**How many different rows survive?**](collatz/notes/059-signatures.md)
 
 After sixteen shortcut steps, 65,536 choices of the low binary digits leave 19,275 distinct formulas for the rest of the input. We count the formulas two ways, prove an upper bound at arbitrary lengths and explain the extra assumption needed to turn this count into a rank test for the conjecture.
 
 [Read the counting proof](collatz/notes/059-signatures.md) · [Reproduce the counts](collatz/checks/signatures.js)
-
-### Earlier results
 
 [**Which rows can satisfy a linear relation?**](collatz/notes/058-triangular.md)
 

@@ -136,9 +136,9 @@ Thus a prefix forces agreement on all high parts if the trajectories have merged
 The [script](../checks/signatures.js) computes the signatures directly and by reversing parity words. For the latter start with a target $1\le b<3^j$ coprime to three and try every positive composition of total cost at most $m$ into $j$ parts. Require integrality at each move. The final child may be divisible by three, since the original input need not be a unit. Pad with initial halvings. Conversely every positive residue has this unique description by the positions of its odd departures, reading backwards. The zero residue supplies the only $j=0$ case.
 
 For efficient enumeration the code takes the positions $1\le s_1<\cdots<s_j\le m$ of the odd steps counting from the **end**, then computes the unique $0\le b<3^j$ satisfying
-$
+$$
                   b\equiv\sum_{i=1}^j3^{i-1}2^{-s_i}\pmod{3^j}.
-$
+$$
 This follows by successively undoing the inverse moves of cost $s_i-s_{i-1}$, starting with $s_0=0$. The code compares the entire multiplicity of each signature in both enumerations. It also checks prefix minimality and (1) on lifted inputs.
 
 | Low bits | Inputs | Distinct signatures |
