@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What can a count of odd steps tell us?**](collatz/notes/095-crossing.md)
+
+Start a score at the reciprocal of the starting number. Double it on an even step and multiply it by two thirds on an odd step. If the score first reaches or exceeds 16, the next 16 parities tell us which kind of cycle the path entered. A path that never crosses must escape. We still need to rule out both escape and other cycles.
+
+[Read the proof](collatz/notes/095-crossing.md) · [Run the integer checks](collatz/checks/crossing.js)
+
+### Earlier results
+
 [**How small a change can manufacture a cycle?**](collatz/notes/094-two-output.md)
 
 Swap the outputs at two large odd inputs. We find how little the outputs can change while creating a cycle of limited length, even with long forward and backward checks intact. All the examples reach 1 under the original Collatz rule. They show exactly where one possible proof strategy loses information.
 
 [Read the construction](collatz/notes/094-two-output.md) · [Run the checks](collatz/checks/two-output.js)
-
-### Earlier results
 
 [**When does the number of runs peak?**](collatz/notes/093-run-profile.md)
 

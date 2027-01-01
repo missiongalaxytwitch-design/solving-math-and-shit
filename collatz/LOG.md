@@ -995,3 +995,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified twelve pairs, one via 5 and one via 16 at each of six heights. At height 2,048 the altered cycle has 485 sites, with 512 forward parity bits and 324 inverse levels preserved. Every chosen input reaches 1 under the original rule.
 
 **Gap.** The swaps break strict order on odd outputs. Test whether that order can force the missing balance at the branches entering 8.
+
+## 2027-01-01 · 08:35 Toronto · A first crossing and sixteen parity bits
+
+[Proof](notes/095-crossing.md) · [Integer checks](checks/crossing.js)
+
+**Result.** The score $2^t/(x3^{J_t})$ first crosses 16 exactly on eventually periodic paths. At that crossing eight odd departures among the next sixteen characterize reaching 1. More than eight would certify a different cycle. The proof bounds the product correction on distinct sites above 65,536 by 8. A shorter version uses a separate published computation.
+
+**Checks.** Recomputed the odd-site bounds by integer recurrence through height 400 with an analytic tail. Verified the small range through 65,536 and checked the crossing on examples through $2^{127}-1$.
+
+**Gap.** No bound forces all starts to cross or rules out the extra-cycle signature. Next examine what counts at one common date reveal about these two possible failures.
