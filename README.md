@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**What an escape would force on the real line**](collatz/notes/139-reciprocal-law.md)
+
+Every odd step from $v$ multiplies a running score by $3v/(3v+1)$. A loop drives it to zero. If just one start escaped forever, the scores of starts that join it would have to spread over a set of dimension one in the limit. We bound the share of starts in small intervals and identify what a gap would require.
+
+[Read the proof](collatz/notes/139-reciprocal-law.md) · [Run the checks](collatz/checks/reciprocal-law.js)
+
+### Earlier results
+
 [**A stronger bound on the number of uphill turns**](collatz/notes/138-affine-minima.md)
 
 Assuming the published verification below $2^{71}$, any extra cycle of at most a quintillion ordinary steps needs **at least 9,074 local minima**, up from 8,469 in Note 135. A new calculation finishes the search left open in the entry for Note 136. The table gives stronger restrictions at shorter lengths.
 
 [Read the argument](collatz/notes/138-affine-minima.md) · [All 52 cutoffs](collatz/data/affine-minima.csv) · [Run the calculation](collatz/checks/affine-minima.js)
-
-### Earlier results
 
 [**A limit of tests for small predecessors**](collatz/notes/137-local-barrier.md)
 

@@ -1441,3 +1441,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Direct parity splitting exhausted 37,038,720 nodes at a slightly stricter threshold. A search using extra predecessor tests also finished at $7/15$. Separate logarithm bounds verified all 52 cutoffs. We did not recompute the external verification range.
 
 **Gap.** This does not exclude an arbitrarily long cycle. Next, examine the concentration of near-extremal pairs of rises using the scarcity of possible parity words. The separate problem of escape remains open.
+
+## 2027-01-01 · 13:43 Toronto · A real distribution for each possible escape
+
+[Proof](notes/139-reciprocal-law.md) · [Checks](checks/reciprocal-law.js)
+
+**Result.** The reciprocal correction product has a limiting distribution over starts. The atom at zero counts eventual periodicity. Each escaping component would give an atomless measure of Hausdorff dimension one. We give a local covering estimate at every point, upper and lower interval bounds and a restriction on the endpoints of any gap.
+
+**Checks.** Seven inverse trees, 826,040 nodes through date 36, independent forward comparisons through date 11, and 569 odd increments on six paths stopped at 1. Independent reviews supplied the shorter increment proof and the local covering argument.
+
+**Gap.** The distribution describes an escape if one exists. It does not establish one or rule one out. The sharper covering estimate still falls short of forcing positive length. Can the arithmetic of gap endpoints strengthen it?
