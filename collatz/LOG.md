@@ -1371,3 +1371,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Forward and reverse enumeration agreed on 408 pairs of reference and visiting starts across three examples and 3,551 date pairs. Independent reviews checked the uniform upper bound and converse. No escape is inferred from any finite segment.
 
 **Gap.** The summable case has not been ruled out. Nontrivial cycles would need a separate exclusion.
+
+## 2027-01-01 · 12:43 Toronto · Two finite search parameters
+
+[Argument](notes/132-visitor-clock.md) · [Checks](checks/visitor-clock.js)
+
+**Result.** A visitor clock of $20(t+\lceil R\log_2 3\rceil+s+5)$ approximates the unrestricted probability to $2^{-s}$ for every fixed observation time $t$. A selected minimum $b$ on an escape would pass a uniform test on at least half the depths through $4(2^{48}b+1)$. Note 126 also gives an ineffective $O(b^{0.909})$ bound on the sum of the probabilities over depths.
+
+**Checks.** Reproduced eight finite fractions, checked five deadline formulas and resolved three full deadlines by preliminary tests. A search without this preliminary test was interrupted. The large nontrivial deadlines were not exhausted.
+
+**Gap.** The observation time remains unbounded. A proof needs to exclude escape and rule out nontrivial cycles.

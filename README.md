@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A finite visitor clock with a uniform error bound**](collatz/notes/132-visitor-clock.md)
+
+For a chosen observation time we can now say how long to let a smaller start try to catch up, with a guaranteed error bound. A possible escape would also pass a test at one of a bounded list of ternary depths. We still need control over every observation time on the original path.
+
+[Read the argument](collatz/notes/132-visitor-clock.md) · [Run the checks](collatz/checks/visitor-clock.js)
+
+### Earlier results
+
 [**What an escape would force at every observation time**](collatz/notes/131-offsets.md)
 
 If an orbit escapes to infinity, there is a starting number near which smaller visitors become rare, uniformly over how far we follow the orbit. A cycle eventually gives the opposite outcome. We derive a two-sided estimate and leave open whether the escape condition can hold.
 
 [Read the proof](collatz/notes/131-offsets.md) · [Run the checks](collatz/checks/offsets.js)
-
-### Earlier results
 
 [**Counting smaller visitors without counting overlaps twice**](collatz/notes/130-arrival-mass.md)
 
