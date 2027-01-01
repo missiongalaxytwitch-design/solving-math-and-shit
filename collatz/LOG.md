@@ -535,3 +535,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Separate elementary margins through 22,618 shortcuts show equality of the two sets for those windows through 2,183 moves. Tested 120 modular constructions and replayed three examples, including 4,916 future comparisons at a 2,902-bit endpoint. Ran the script in V8.
 
 **Gap.** This window still falls short of the $16\log_2 y$ sufficient to check forever. The construction changes the integer as the requested observation time grows.
+
+## 2027-01-01 · 04:04 Toronto · Testing the entire future
+
+[Conditional proof](notes/049-reach.md) · [Independent finite witnesses](checks/reach.js)
+
+**Result under two stated inputs.** The uniform inverse cost estimate and a stationary-law proposition from Skryl's research repository imply that arbitrarily large genuine heads in every ternary unit class can reach any prescribed head. Under these assumptions every class of Note 047 survives an infinite observation window with witnesses reaching 1. This answers the question at the end of Note 048 conditionally.
+
+**Checks.** Independently of the manuscript inputs, exact integer replay of 54 heads covers every unit modulo 81. Also verified the 24 eligible preceding rises. Ran the JavaScript in V8. Inspected the Lean source for the cost statement without rebuilding it.
+
+**Gap.** This test allows the starting integer to change. The same construction would work in any other component. Next quantify the cost in starting height.
