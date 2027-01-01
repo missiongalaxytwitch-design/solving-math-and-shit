@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What would a linear record bound take?**](collatz/notes/105-residues.md)
+
+A few target residues can carry much more weight than the average. We isolate the cases that could defeat a linear bound and compare the required estimate with what we can prove. The link to actual first visits uses two manuscript results.
+
+[Argument and remaining gap](collatz/notes/105-residues.md) · [Check the counts](collatz/checks/residues.js)
+
+### Earlier results
+
 [**Four paths at one ceiling, twelve at another**](collatz/notes/104-corridor.md)
 
 How many starts can set a score record at the same time and site? If the final score is at most eight times every earlier score, the answer is at most four. At a ceiling of 32/3 the answer is twelve. Examples attain both bounds. The proof covers every date under the stated restriction.
 
 [Proof and sharp examples](collatz/notes/104-corridor.md) · [Run the certificate](collatz/checks/corridor.js)
-
-### Earlier results
 
 [**How often can one word occur after a record?**](collatz/notes/103-window.md)
 

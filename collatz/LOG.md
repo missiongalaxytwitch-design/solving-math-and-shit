@@ -1095,3 +1095,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Closed 155 and 1,882 states, checked every transition and the two cumulative inequalities. Replayed the sharp examples by separate inverse enumeration and forward iteration. Replayed two odd pairs just above eight.
 
 **Gap.** The restriction on all earlier scores excludes large excursions. Need control of returns after leaving the bounded range.
+
+## 2027-01-01 · 09:44 Toronto · Concentration at exceptional target residues
+
+[Argument](notes/105-residues.md) · [Checks](checks/residues.js)
+
+**Result.** A weighted count of inverse words over uniform ternary digits has upper tail $C\exp(-cu^{25/49})$. An exponential moment is equivalent to a linear worst-case bound. Only words with a suffix ratio above $32/3$ and final ratio at most $(h+1)^{24}$ need to be treated. With two additional manuscript inputs it suffices to count first visits to one specific family of target intervals and congruence classes.
+
+**Checks.** Summed all 14,348,907 classes at horizon 24 and checked the maximizing residues separately by inverse iteration.
+
+**Gap.** The tail exponent falls short of 1. Need to control concentration along nested residue classes across different lengths. This estimate alone would still leave peak decay and the cycle question open.
