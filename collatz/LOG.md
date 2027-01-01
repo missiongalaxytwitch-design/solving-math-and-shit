@@ -1549,3 +1549,9 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 Without diagonal sharing or bit truncation, 202,903,530 queries in rows 232 through 238 produced eight positive gaps in the outer interval. All eight failed the exact size or divisibility test. The control flagged the discarded row. This is a separate implementation of the same reduction. The first eight rows and imported inputs remain outside this replay.
 
 **Additional checks.** Rows 227 and 228 passed a further 2,338,972 exact queries, bringing the second implementation to nine rows. All eight candidate gaps remain confined to row 232.
+
+### 2027-01-01 · 15:14 Toronto · Full-width replay of all 15 new exclusions
+
+[Program](checks/shifted-cuts-full.cpp) · [Argument and counts](notes/148-shifted-cuts.md)
+
+A C++17 implementation using complete integer residues matched every query count in §7. Of 366 full reconstructions, nine positive gaps passed the outer test. None met the stronger requirements of (3). This includes the six rows outside the earlier direct replay. The imported tables and opening searches remain external. Separate reviews of the height induction and JavaScript implementation identified no new defect.

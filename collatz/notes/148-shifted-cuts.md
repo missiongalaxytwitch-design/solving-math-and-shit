@@ -238,4 +238,31 @@ Run **node collatz/checks/shifted-cuts-exact.js** for [a separate exact check](.
 
 All eight failed the stronger requirements in (3). Indeed a scaled gap must be a multiple of $3^v2^{M-\ell}$ with quotient at most $2^{M-w-1}$. The discarded row from §5 produces a flag here too. These checks confirm nine exclusions with no bit truncation. Both programs use the same mathematical reduction and neither is an external review.
 
-**Remaining work.** A second implementation of rows 214, 220, 224, 226, 229 and 230 and a replay of the imported calculations would strengthen confidence. Another shift would require clearing the earlier height comparisons again. Even arbitrarily large finite run bounds leave two possibilities open, cycles beyond the bound and trajectories escaping to infinity.
+## 9. Full-width replay of every row
+
+The [C++17 checker](../checks/shifted-cuts-full.cpp) keeps the entire residue for every right term. For each row let $T=32\lceil 2W/32\rceil$, increased to 64 if necessary. Use scale $2^T$ for every fraction. An entry with numerator $3^i$ at precision $t>0$ is
+$$
+              3^i\,2^{T-t}\pmod{2^T}.
+$$
+Precompute the powers of three modulo $2^T$ and their shifts by zero through 31 bits. For negative exponents perform modular division by three by adding zero, one or two moduli before ordinary division. This works because $2^T\equiv1\bmod3$. All additions and subtractions use base $2^{32}$ with carry. The program accumulates signed differences using the exponents and precisions in §5.
+
+Store the first 64 bits of the **negative** left term and the original run data. Let $x,y$ be this prefix and the corresponding prefix of a right term. If (4) holds then
+$$
+              (y-x)\bmod 2^{64}\ \le\ 2^{63-w}.
+$$
+Indeed, subtracting two floors changes the difference by less than one, and the upper endpoint on this scale is integral. This is a filter only. Search the bins containing the endpoints of the resulting short interval, reconstruct the entire left term for each match and add it to the entire right term. Require a positive gap at most $2^{T-w-1}$. Divide the gap by three exactly $v$ times, rejecting a nonzero remainder. The result must be at most $2^{T-\ell-w-1}$ by (3).
+
+The program shares lists along $m=h+u$ as in §4. It omits equal exponents within the left pair, unlike the first implementation. The opening control triggers a hit as expected. Build with an optimizing C++17 compiler, for example with **c++ -std=c++17 -O3 collatz/checks/shifted-cuts-full.cpp -o full** and run **./full**. On Windows we used MSVC with **/std:c++17 /EHsc /O2**.
+
+| Quantity | Full replay |
+|---|---:|
+| Blocks | 668 |
+| Left entries | 198,697,386 |
+| Right queries | 3,851,402,192 |
+| Full reconstructions after filtering | 366 |
+| Positive gaps within (4) | 9 |
+| Survivors of (3) | 0 |
+
+The program prints the row index followed by counts of left entries, queries, reconstructions and positive gaps. Every row matched the query total in §7. There was one positive gap in row 224 and eight in row 232. The other 13 rows had none. This confirms **all 15 new exclusions** without relying on the two-part error bounds in §5. It still depends on the split and diagonal grouping. The calculation in §8 checks nine rows without that grouping.
+
+**Remaining work.** The earlier length tables and both opening searches in §1 remain external inputs. Another shift would require further height comparisons. Even arbitrarily large finite run bounds leave two possibilities open, cycles beyond the bound and trajectories escaping to infinity.
