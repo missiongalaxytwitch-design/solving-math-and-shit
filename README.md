@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How a cycle could get close to the local bound**](collatz/notes/140-weighted-windows.md)
+
+If a cycle gets close to the earlier bound on average, it must have relatively few uphill turns. But then a single climb must be extremely long. The proof counts parity words while allowing exceptional stretches anywhere in the cycle.
+
+[Read the argument](collatz/notes/140-weighted-windows.md) · [Run the checks](collatz/checks/weighted-windows.js)
+
+### Earlier results
+
 [**What an escape would force on the real line**](collatz/notes/139-reciprocal-law.md)
 
 Every odd step from $v$ multiplies a running score by $3v/(3v+1)$. A loop drives it to zero. If just one start escaped forever, the scores of starts that join it would have to spread over a set of dimension one in the limit. We bound the share of starts in small intervals and identify what a gap would require.
 
 [Read the proof](collatz/notes/139-reciprocal-law.md) · [Run the checks](collatz/checks/reciprocal-law.js)
-
-### Earlier results
 
 [**A stronger bound on the number of uphill turns**](collatz/notes/138-affine-minima.md)
 

@@ -1451,3 +1451,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Seven inverse trees, 826,040 nodes through date 36, independent forward comparisons through date 11, and 569 odd increments on six paths stopped at 1. Independent reviews supplied the shorter increment proof and the local covering argument.
 
 **Gap.** The distribution describes an escape if one exists. It does not establish one or rule one out. The sharper covering estimate still falls short of forcing positive length. Can the arithmetic of gap endpoints strengthen it?
+
+## 2027-01-01 · 13:50 Toronto · Counting words with exceptional rises
+
+[Argument](notes/140-weighted-windows.md) · [Checks](checks/weighted-windows.js)
+
+**Result.** Under the two local conditions of Note 137, a cycle with at least $F^\alpha$ minima loses at least $\alpha^2/500$ from the mean bound $97/162$ for fixed $0<\alpha\le1$ and sufficiently large floors. The argument allows arbitrary exceptions between the most productive pairs. A finite version and Simons–de Weger's Corollary 13 force an extremely long rise in the complementary near-equality case.
+
+**Checks.** Integer comparisons through 52 spacings and 206,869 decoder tests. Separate reviews examined the weighted count, distinctness of starts and growth during the largest excursion.
+
+**Gap.** The exceptional minima may concentrate in one block. The bound still allows enough of them for an enormous excursion. The fixed-floor result of Note 138 is numerically stronger at its particular floor.
