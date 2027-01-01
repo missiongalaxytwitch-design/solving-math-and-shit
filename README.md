@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting the contribution of each odd step**](collatz/notes/112-charges.md)
+
+Every odd step adds a little extra growth. We can assign nonnegative weights to the odd sites and add those weights to recover the fraction of starts reaching 1. The sum grows as we include more levels. Its final value is unknown.
+
+[Read the proof](collatz/notes/112-charges.md) · [Run the checks](collatz/checks/charges.js)
+
+### Earlier results
+
 [**Recovering inverse-tree totals from a shorter forward search**](collatz/notes/111-transfer.md)
 
 Two forward calculations estimate the accumulated first-arrival shortfall. One uses only positive weights between two cutoffs. We give error bounds and show why holding the starting range fixed can produce a misleading plateau.
 
 [Read the argument](collatz/notes/111-transfer.md) · [Run the checks](collatz/checks/transfer.js)
-
-### Earlier results
 
 [**The mean time with a five-step-per-bit cap**](collatz/notes/110-clock.md)
 

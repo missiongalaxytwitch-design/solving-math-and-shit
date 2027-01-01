@@ -1165,3 +1165,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Compared 24 finite signed sums with their interval rearrangements. Computed the independent inverse totals through horizon 48. Every start through 786,432 reached 1 by date 319, explaining the fixed-range plateau at caps 512 and 1,024.
 
 **Gap.** The search is still superpolynomial, and the error constants have not been evaluated for the displayed samples. We still need an upper bound as both parameters increase.
+
+## 2027-01-01 · 10:38 Toronto · A positive series for successful starts
+
+[Proof](notes/112-charges.md) · [Checks](checks/charges.js)
+
+**Result.** Restoring the additive term of each odd step accounts for the entire density of successful starts. A second expansion groups the same sum by the site of a tilted coefficient maximum. Its coefficients have uniform convergence estimates.
+
+**Checks.** All 903 adjacent differences agreed within integer rounding bounds through shortcut date 44. Independently checked the early layers on 262,144 forward starts.
+
+**Gap.** The limiting series increases to $p$. Its equality to one is still open. Finite uncorrected columns can overshoot one. Next, quantify the delay in the second expansion.
