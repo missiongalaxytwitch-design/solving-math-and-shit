@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When the two signs climb together**](collatz/notes/081-signs.md)
+
+Using the same rule on both paths gives frequent shared late climbs for either sign. Changing the sign on only one path makes those climbs exponentially rarer. A separate check with the minus rule found 23,779 pairs ending in different cycles, even though the early screen kept exactly as many pairs as it did for the plus rule.
+
+[Read the proof](collatz/notes/081-signs.md) · [Run the control](collatz/checks/signs.js)
+
+### Earlier results
+
 [**How long should the early exit test run?**](collatz/notes/080-late.md)
 
 A short watch can mistake a late climb for a permanent failure. We count how often one path climbs past the cap while its partner stays below it. With the cited research assumptions this gives a sharp timing threshold for the test in Note 079.
 
 [Read the argument](collatz/notes/080-late.md) · [Run the checks](collatz/checks/late.js)
-
-### Earlier results
 
 [**A finite test that discards early exits**](collatz/notes/079-screen.md)
 

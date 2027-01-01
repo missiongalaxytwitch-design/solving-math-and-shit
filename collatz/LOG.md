@@ -855,3 +855,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified 11,766 prefix replacements at length 18 and constructed adjusted count gaps in both directions. At $Y=262144$, all 25,454 disagreements left after six steps had both tilted minima equal to 1. Watching for 90 steps left five disagreements.
 
 **Gap.** The estimate measures the extra disagreements admitted by shortening the screen. We still need to control the original normalized count.
+
+## 2027-01-01 · 06:52 Toronto · Checking the minus rule against the plus rule
+
+[Proof](notes/081-signs.md) · [Integer checks](checks/signs.js)
+
+**Result.** At a fixed multiple of the sample size, simultaneous late first exits for $x,3x$ under either common rule have the single-path order from Note 080. Using opposite rules instead saves an exponential factor even for two different exceedance dates. The proof uses a three-bit congruence and a change of probabilities.
+
+**Checks.** At $Y=262144$ both common rules retained 120,553 pairs through step six. The minus rule had 23,779 certified pairs where one arm reached 1 and the other reached the cycle through 5 or 17. A further 8,417 pairs had one capped success and one exit.
+
+**Gap.** A simultaneous change of sign preserves the joint parity law on binary residues. The contrast with mixed signs does not yet identify the ultimate labels.
