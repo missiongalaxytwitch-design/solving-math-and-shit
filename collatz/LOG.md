@@ -1607,3 +1607,13 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Checks.** In the largest row we generated 240,395,885 right entries before replay. Of the five rows, two had positive gaps, with 1,184 and two respectively. None gave a candidate. Both directions detected the artificial internal-rise control. A separate program reproduced the enumeration counts.
 
 **Limits.** The 263 comparison uses the opening maxima 105 and 102 alongside Note 149’s inputs. The [262 comparison](notes/150-six-runs.md) remains available without the two maxima. The new search needs independent residue verification. Larger cycles and escape remain open.
+
+## 2027-01-01 · 15:59 Toronto · First passage below a falling threshold
+
+[Working deduction](notes/153-first-drop.md) · [Checks](checks/first-drop.js)
+
+**Result.** With a reciprocal-power bias on the odd starting integer, the first drop by a prescribed factor with an added penalty for waiting has a conditional exponential law for its probability. We also give a formula for the mass hitting at a specified time in a range of speeds and prove concentration of the first-hit time given a hit. Restricting to individual odd levels introduces a mass-ratio exponent.
+
+**Checks.** The finite test covered 998,237 suffix inequalities and 42,752 inverse endpoints. Separate numerical tests checked the optimizer.
+
+**Limits.** The fractional-power upper bound uses a manuscript estimate. The ordinary law would be the same inside a component escaping to infinity. The exponent governing the level ratios remains unknown.

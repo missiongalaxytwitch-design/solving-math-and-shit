@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**When does a large drop first occur?**](collatz/notes/153-first-drop.md)
+
+Choose a starting number with a bias toward smaller numbers. Ask for a large drop and raise the required factor after each odd step. Under the inverse estimates we derive a decay rate for the chance of success and a time at which the first drop concentrates. The same rates apply inside the component of 1 and inside any hypothetical escaping component.
+
+[Argument](collatz/notes/153-first-drop.md) · [Finite checks](collatz/checks/first-drop.js)
+
+### Earlier results
+
 [**A conditional lower bound of 263 runs**](collatz/notes/152-seven-runs.md)
 
 A run is a stretch of odd steps with the same number of halvings after each one. Allowing rising steps on both sides of the split lets the search check seven intervening runs. None of the 1,186 preliminary matches survived the full test. This extension uses two reported maximum step counts in addition to the earlier assumptions.
 
 [Argument](collatz/notes/152-seven-runs.md) · [Search](collatz/checks/seven-runs.cpp) · [Separate checks](collatz/checks/seven-runs.js)
-
-### Earlier results
 
 [**Counting integers at a moving odd level**](collatz/notes/151-level-mass.md)
 
