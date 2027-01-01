@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What would a rate in the coin comparison prove?**](collatz/notes/098-delays.md)
+
+Under the stated estimates, any positive power saving in the shortfall from the fair-coin prediction would bound the time to 1 by a polynomial for every start. We give the converse for some power and identify the sum of delays that still needs to be controlled.
+
+[Read the proof](collatz/notes/098-delays.md) · [Run the checks](collatz/checks/delays.js)
+
+### Earlier results
+
 [**Counting long paths from much smaller starts**](collatz/notes/097-restart.md)
 
 Group prefixes by time and odd count, then finish on smaller integers. Under a recent estimate on residues modulo three, this approximates the entire odd-count distribution. The checks compare the model with exact counts and show where increasing the cutoff made the estimate worse.
 
 [Read the argument](collatz/notes/097-restart.md) · [Run the calculation](collatz/checks/restart.js)
-
-### Earlier results
 
 [**Two ways to fail, measured at one common date**](collatz/notes/096-one-date.md)
 

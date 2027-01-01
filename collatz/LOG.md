@@ -1025,3 +1025,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified terminal mass and compared the model with exhaustive counts on three octaves. Larger model calculations through height 512 do not certify the underlying paths.
 
 **Gap.** The cutoff must grow. The next question is how much of the shortfall can be attributed to the time spent after reaching a small representative.
+
+## 2027-01-01 · 08:56 Toronto · The cost of long individual delays
+
+[Proof](notes/098-delays.md) · [Checks](checks/delays.js)
+
+**Result.** Under T1 and the uniform tilted-label counts, the shortfall in Note 096 is bounded on both sides by constant multiples of a weighted sum of truncated first-visit times, up to an additive error of order $m^{-1/2+\epsilon}$. For every $0<\rho<1/2$ a one-sided saving of order $m^{-\rho}$ would force a universal time bound of order $x^{1/(2\rho)}$. Some power saving is equivalent to some polynomial bound.
+
+**Checks.** Checked the timing inequalities on five restart ranges. Recomputed truncated delay sums using all eleven heads below $2^{22}$.
+
+**Gap.** No decay for the full reciprocal tail is proved. Need a restriction on delayed heads that survives the limit as the height cutoff grows.
