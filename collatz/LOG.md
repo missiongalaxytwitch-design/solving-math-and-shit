@@ -1361,3 +1361,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Verified two rational recurrences through six trits and compared eight finite congruence counts with direct inverse searches. Separate review checked the recovery of the cut from a prefix and the constant in the second moment.
 
 **Gap.** Controlling a single time does not decide the fate of a fixed starting number. Next, compare all observation times on one hypothetical escape.
+
+## 2027-01-01 · 12:38 Toronto · A uniform test for an escape
+
+[Proof](notes/131-offsets.md) · [Checks](checks/offsets.js)
+
+**Result.** An escape exists exactly when some $b$ has summable smaller-visitor probabilities over ternary depths $R$, each taken in supremum over all observation dates $t$ on the progression $b\bmod 2^t3^R$. Within each escaping component a minimum of the limiting normalized height, with ties broken by start, satisfies this criterion. A two-sided estimate groups odd ancestors by their unique excess odd count. A separate lower bound uses the uniform inverse cells of Note 106.
+
+**Checks.** Forward and reverse enumeration agreed on 408 pairs of reference and visiting starts across three examples and 3,551 date pairs. Independent reviews checked the uniform upper bound and converse. No escape is inferred from any finite segment.
+
+**Gap.** The summable case has not been ruled out. Nontrivial cycles would need a separate exclusion.

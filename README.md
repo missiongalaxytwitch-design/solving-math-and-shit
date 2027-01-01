@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What an escape would force at every observation time**](collatz/notes/131-offsets.md)
+
+If an orbit escapes to infinity, there is a starting number near which smaller visitors become rare, uniformly over how far we follow the orbit. A cycle eventually gives the opposite outcome. We derive a two-sided estimate and leave open whether the escape condition can hold.
+
+[Read the proof](collatz/notes/131-offsets.md) · [Run the checks](collatz/checks/offsets.js)
+
+### Earlier results
+
 [**Counting smaller visitors without counting overlaps twice**](collatz/notes/130-arrival-mass.md)
 
 Many different routes can describe the same meeting. We bound how often that happens and give an exact rational calculation for a two-sided estimate, allowing the visitor unlimited time.
 
 [Read the proof](collatz/notes/130-arrival-mass.md) · [Run the checks](collatz/checks/arrival-mass.js)
-
-### Earlier results
 
 [**Two tripling tests and the cost of leaving four crests**](collatz/notes/129-four-crests.md)
 
