@@ -625,3 +625,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Ran the V8 script on 6,560 binary suffixes, 26,240 lifted inputs, 120 residue restrictions, 58,560 affine states and 16,383 ordered partitions.
 
 **Gap.** The uniform critical comparison and the density reduction are external inputs. No independent rank deficiency or sufficiently small reader is known from this work. The next target is an exact restriction on the possible columns.
+
+## 2027-01-01 · 04:45 Toronto · Triangular columns and a single contact state
+
+[Conditional proof](notes/058-triangular.md) · [Checks](checks/triangular.js)
+
+**Result.** Two strings of halvings separated by one odd step distinguish a target from both its pure multiples by powers of three and later rows with additive offsets. The finite argument gives at most one distinct state per first-contact date. Assuming the uniform critical comparison, the table of distinct affine formulas in the stated range has a triangular minor with determinant one for any invariant binary label of mean strictly between zero and one.
+
+**Checks.** Verified the three-row obstruction on 4,096 inputs and tested 267,264 nonzero offsets and 9,216 pure multiples in V8. The 2,023 first contacts passed the strict interval and common-state tests. In 793 instances two or more rows first arrived together.
+
+**Gap.** The three-row obstruction excludes two patterns but is compatible with full rank. A proof by linear dependence must use more than duplicated formulas.

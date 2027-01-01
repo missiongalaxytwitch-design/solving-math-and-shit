@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which rows can satisfy a linear relation?**](collatz/notes/058-triangular.md)
+
+Look at the outcomes of multiplying a common input by powers of three and adding different offsets. Some patterns are impossible. Still, under the cited comparison, the rows for distinct formulas would all be independent if Collatz fails. A finite part of the proof shows that, after the prescribed start, all paths first reaching a count threshold at the same step occupy a single state.
+
+[Read the argument](collatz/notes/058-triangular.md) · [Run the checks](collatz/checks/triangular.js)
+
+### Earlier results
+
 [**A rank test for the basin of 1**](collatz/notes/057-columns.md)
 
 Arrange the answers to “does this number reach 1?” in columns of consecutive starts. If Collatz fails, the cited manuscript results imply that large tables at the scales studied here must contain a column with a single yes in any chosen row, and also its opposite. An exact dependence among the rows along a suitable sequence would settle the problem. Finding one remains open.
 
 [Read the conditional proof](collatz/notes/057-columns.md) · [Check the arithmetic](collatz/checks/columns.js)
-
-### Earlier results
 
 [**How far away is the nearest matching outcome?**](collatz/notes/056-isolation.md)
 
