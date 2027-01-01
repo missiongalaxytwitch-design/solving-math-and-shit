@@ -15,7 +15,7 @@ The first research checkpoint is **31 March 2027**.
 
 | Question | What we can show | What would move us forward |
 |---|---|---|
-| Can a path get stuck in another loop? | [At least 262 runs](collatz/notes/150-six-runs.md) would be needed, assuming the earlier computations. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path get stuck in another loop? | [At least 263 runs](collatz/notes/152-seven-runs.md) would be needed under the stated computational assumptions. The [262-run bound](collatz/notes/150-six-runs.md) uses fewer inputs. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
 | Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [The scores of all such starts](collatz/notes/141-thin-scores.md) would form a set of zero length even after including limit points. | Rule out this pattern of rare meetings, or turn the [fixed-level distinction](collatz/notes/143-score-levels.md) into a contradiction. |
 | Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
 
@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**A conditional lower bound of 263 runs**](collatz/notes/152-seven-runs.md)
+
+A run is a stretch of odd steps with the same number of halvings after each one. Allowing rising steps on both sides of the split lets the search check seven intervening runs. None of the 1,186 preliminary matches survived the full test. This extension uses two reported maximum step counts in addition to the earlier assumptions.
+
+[Argument](collatz/notes/152-seven-runs.md) · [Search](collatz/checks/seven-runs.cpp) · [Separate checks](collatz/checks/seven-runs.js)
+
+### Earlier results
+
 [**Counting integers at a moving odd level**](collatz/notes/151-level-mass.md)
 
 If two paths meet, count the extra odd steps one took to get there. How many starts below a cutoff can have the same difference? We derive a conditional growth law even when that difference changes with the cutoff. A separate bound relates the sum of reciprocals to the smallest starts still available. No escaping path is known here.
 
 [Argument and dependencies](collatz/notes/151-level-mass.md) · [Reproduce the finite checks](collatz/checks/level-mass.js)
-
-### Earlier results
 
 [**A conditional lower bound of 262 runs**](collatz/notes/150-six-runs.md)
 

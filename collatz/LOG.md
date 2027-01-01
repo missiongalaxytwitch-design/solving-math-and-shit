@@ -1597,3 +1597,13 @@ The new height-154 calculation keeps the 262-run comparison without using the re
 [Full trajectories in Note 150](notes/150-six-runs.md) · [Replay](checks/six-runs.js)
 
 We continued the two paths beyond the boundary needed for the proof. Both reach 1 after 602 odd departures. Using the original step count gives 1,707 and 1,708 steps. This supplies a separate check on the last two inputs of that search. The 262-run bound retains its earlier assumptions.
+
+## 2027-01-01 · 15:48 Toronto · A conditional lower bound of 263 runs
+
+[Argument](notes/152-seven-runs.md) · [C++17 search](checks/seven-runs.cpp) · [Independent counts and inequalities](checks/seven-runs.js)
+
+**Working deduction.** An internal rise can occur on the left of the modular split. Seven intervening runs can be covered by lists with at most three runs on the left and four on the right, allowing a separating rise. For one of the lists we reverse the lookup order, store only high bits and replay to recover the full values.
+
+**Checks.** In the largest row we generated 240,395,885 right entries before replay. Of the five rows, two had positive gaps, with 1,184 and two respectively. None gave a candidate. Both directions detected the artificial internal-rise control. A separate program reproduced the enumeration counts.
+
+**Limits.** The 263 comparison uses the opening maxima 105 and 102 alongside Note 149’s inputs. The [262 comparison](notes/150-six-runs.md) remains available without the two maxima. The new search needs independent residue verification. Larger cycles and escape remain open.
