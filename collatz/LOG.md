@@ -1667,3 +1667,9 @@ The 30 candidates have 120 to 165 exponent-one steps through the first eligible 
 [Proof and limitations](notes/157-mixtures.md) · [Exact checks](checks/mixtures.js)
 
 An auxiliary path between two odd counts bounds the loss from each competing path by a constant. The random-bit argument isolates a coefficient even for an infinite absolutely summable list, giving strict separation in the limiting distance between formulas. Using the fixed-pair law of paper 355 and the density reduction, any counterexample would force observable disagreement between any two distinct fixed mixtures of success tests. The finite checks covered 1,476 forced pairs, 32,768 continuations and 1,024 merger gaps. The required identity for the success label is missing.
+
+## 2027-01-01 · 16:41 Toronto · A common endpoint on an arithmetic progression
+
+[Argument](notes/158-shifted-blocks.md) · [Counts](checks/shifted-blocks.js) · [Passing certificate](checks/shifted-certificate.js)
+
+The one-sided test converts agreement after a fixed number of steps high above the original interval into a guarantee that its starts reach 1. The proof of the sharp miss scale uses the local times of the odd-count difference from Note 157 and a chain of neighboring exponents. In a separate exact replay 262,144 shifted starts merged by step 21,168. This recovers a known range. The missing result is existence for arbitrarily wide blocks with the required low bits.

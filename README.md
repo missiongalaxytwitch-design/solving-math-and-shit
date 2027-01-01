@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**One common endpoint far above the original starts**](collatz/notes/158-shifted-blocks.md)
+
+Shift a whole block by the same carefully chosen number and stop all the new paths at a fixed date. A common endpoint certifies that every original start visits 1. The scale at which half the shifts pass is comparable to the square of the longest original stopping time. The proof covers arbitrary widths. We still lack passing shifts for unbounded widths.
+
+[Translated block of 262,144 starts](collatz/checks/shifted-certificate.js) · [Exact counts](collatz/checks/shifted-blocks.js)
+
+### Earlier results
+
 [**Can two infinite mixtures of starting rules hide a difference?**](collatz/notes/157-mixtures.md)
 
 Suppose two people each choose a random formula of the form $3^p n+b$ and ask whether the result reaches 1. Can different choices give identical success probabilities for every $n$? A working argument separates every pair of distinct mixtures in a random-bit experiment. For actual success probabilities the conclusion depends on a counterexample existing and on recent manuscript estimates. We have no cancellation that would settle the conjecture.
 
 [Exact checks](collatz/checks/mixtures.js) · [How the finite question arose](collatz/notes/058-triangular.md)
-
-### Earlier results
 
 [**The shape of a path conditioned on a large drop**](collatz/notes/156-drop-shape.md)
 
