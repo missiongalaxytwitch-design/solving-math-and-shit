@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many distinct endpoints survive a finite test?**](collatz/notes/047-strips.md)
+
+We have matching upper and lower bounds for a finite version of the minimum test, even after removing duplicate endpoint classes. A different integer can pass each longer observation window. The proof explains why that freedom matters.
+
+[Read the argument](collatz/notes/047-strips.md) · [Run the checks](collatz/checks/strips.js)
+
+### Earlier results
+
 [**A bound that allows arbitrarily long falls**](collatz/notes/046-falls.md)
 
 After 100 moves between selected minima, fewer than one in a trillion eligible endpoint residues can pass the test if the path finishes at least as high as it began and stays above the small verified range. One exceptional path could still pass every test.
 
 [Read the argument](collatz/notes/046-falls.md) · [Run the checks](collatz/checks/falls.js)
-
-### Earlier results
 
 [**Only two patterns can lead to a larger tilted minimum**](collatz/notes/045-rises.md)
 

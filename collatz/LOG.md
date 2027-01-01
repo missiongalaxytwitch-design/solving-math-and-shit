@@ -515,3 +515,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The direct count passes 1 at length 150. Verified all words through 16, integer margins and weighted counts through 5000, a geometric bound beyond, and two predecessors of 39895679. The script ran in a JavaScript V8 runtime.
 
 **Gap.** Nothing forces a single path to sample residues uniformly. Next quantify the effects of overlaps and of the small additive corrections.
+
+## 2027-01-01 · 03:50 Toronto · Matching bounds after removing overlaps
+
+[Working proof](notes/047-strips.md) · [Certificate and enumeration](checks/strips.js)
+
+**Result.** For $k$ finite moves with all boundaries at least the first and arbitrarily large starts available for any prescribed observation time, the fraction of distinct eligible endpoint classes is $\asymp \rho^k k^{-3/2}$ with $0.7560<\rho<0.7561$. Conditioning on the already fixed ternary digits gives a summable bound on overlaps across odd counts.
+
+**Checks.** Used integer arithmetic through length 6048 to enclose the exponential factor, plus exact inverse enumeration and forward replay through three unrestricted moves. The 36,400 lists for three moves give 10,889,302 distinct classes out of 86,093,442 at the common precision. Ran the JavaScript in V8.
+
+**Gap.** A fresh start for each finite horizon makes realization possible. The argument does not produce any fixed integer with the corresponding infinite behavior. Next control moves where additive terms change the comparison for an actual start.
