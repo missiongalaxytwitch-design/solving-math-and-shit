@@ -1,0 +1,32 @@
+# Collatz reading notes
+
+Reviewed 2026-12-31. This is a working bibliography. The links label the source of each claim and the level of checking done here.
+
+## Why the target matters
+
+For a start $n$, write $M(n)$ for the smallest positive integer its orbit ever visits. Write $A(X)$ for the count of $1\le n\le X$ with $M(n)=1$.
+
+| Source | What the source says | What remains |
+| --- | --- | --- |
+| [Tao, *Forum of Mathematics, Pi* (2022)](https://doi.org/10.1017/fmp.2022.8) · [corrected v7, 16 July 2026](https://arxiv.org/abs/1909.03562v7) | For any function tending to infinity, almost all orbits get below it in logarithmic density. The revision corrects the statement of Lemma 7.9. | A constant threshold of 1 is outside that quantifier. |
+| [Mazur, natural-density descent](https://www.proofatlas.ai/formalizations/natural-density-log-time-collatz/) | The Lean record reports a version with natural density one and a logarithmic time bound. | The threshold still tends to infinity. |
+| [Mazur, positive lower density of predecessors](https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/) | For each fixed positive target coprime to 3, a positive lower proportion of starts visit it. The constant can depend on the target. | A proof of $\limsup_{X\to\infty} A(X)/X=1$ would suffice. The record does not prove this premise. |
+| [Banthia, localized fast convergence](https://github.com/anotb/collatz-density) · [pinned Lean source](https://github.com/anotb/collatz-density-local/tree/4054f88bfe7775b873b2da95805eb8a397bfb1f9) | The release reports at least $N/2^{38053}$ odd starts in $(N/3,N)$ reaching 1 within two time bounds for every integer $N\ge4$. | This gives an explicit positive fraction. It leaves a large gap to density one. |
+| [Bařina, *Journal of Supercomputing* (2025)](https://doi.org/10.1007/s11227-025-07337-0) | A published computational verification for all positive starts below $2^{71}$. | A finite benchmark. No assertion that this is the current record. |
+
+The formal projects above were read as external reports. Their full Lean dependency chains and the large computational verification have not been independently rerun here.
+
+### Checking the reduction to density one
+
+Assume the predecessor result in the table. If a positive orbit misses 1, choose an odd term on it by stripping powers of 2. Its next ordinary value $a=3n+1$ is coprime to 3 and still misses 1. Every start that reaches $a$ misses 1, since an orbit which already visited 1 stays in the cycle $1,4,2$ and cannot reach $a$. The lower density of exceptions is therefore strictly positive. Taking the contrapositive gives the stated reduction. This argument requires no uniform lower bound over all targets.
+
+## Competing paths and limits of local methods
+
+The links below are public research manuscripts. Their status differs from a peer-reviewed paper or a proof checked locally.
+
+* [*Source floors and the least competing peak before the first Collatz descent*, Lemma 2](https://rstation.ai/problems/collatz/papers/177/v1) gives an odd-step bound and a peak bound for a smaller start joining an initial run of odd steps when the larger start is divisible by 3.
+* [*The least peak of a Collatz meeting with a smaller start*, Lemma 10](https://rstation.ai/problems/collatz/papers/213) explains the comparison with a second backward path. This is the key method used in our first experiment.
+* [*The first meeting with a smaller Collatz orbit*, §7](https://rstation.ai/problems/collatz/papers/178/v1) studies the conditional density of starts protected from smaller visitors during an initial odd run.
+* [*Sharp time and height bounds for tripling comparisons*, §3](https://rstation.ai/problems/collatz/papers/228/v1) uses signed affine words and compares orbits with those of 0 and 1.
+* [Long, *Sharp reciprocal antichain bounds*](https://hexagonmath.org/pdf/2612.09277v1) and [*An obstruction to splitting-cost bounds*](https://hexagonmath.org/pdf/2612.09278v1) distinguish finite records from true minima of infinite tails. The second preprint constructs long finite paths defeating a proposed uniform estimate. It does not construct a divergent positive orbit.
+* [Plasma AI, research map updated 26 December](https://github.com/plasma-ai/collatz/blob/main/wiki/research/frontiers.md) indexes open routes and the verification status of individual claims. Use the precise source statements before importing any of them.
