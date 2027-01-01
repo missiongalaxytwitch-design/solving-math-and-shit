@@ -1679,3 +1679,9 @@ The one-sided test converts agreement after a fixed number of steps high above t
 [Conditional argument](notes/159-visit-five.md) · [Finite controls](checks/visit-five.js)
 
 With 5 made absorbing, compare visits before a common deadline at three nearby points of a translated block. Subject to the varying-parameter pair law and the delayed residue estimates, a ratio of disagreements recovers the original reach-one label of every fixed offset as the scale tends to infinity. An exhaustive scale-four test incorrectly flags 2 if the threshold is applied early. No effective onset or proof of convergence for all starts follows.
+
+## 2027-01-01 · 16:58 Toronto · Steering a whole family of paths together
+
+[Proof](notes/160-steering.md) · [Construction and replay](checks/steer.js)
+
+The working linear-length construction merges all formulas $3^j u+b$ with $0\le j\le R$ and $|b|\le2^R$ by choosing $O(R)$ low bits. It gives exponential growth in the fixed odd-step block capacity and turns the quadratic typical scale in Note 158 into a linear scale for the first passing shift. The finite implementation uses greedy choices. A replay for the same 262,144 starts passed with 416 free bits. No bound on the longest stopping time for arbitrary widths follows.

@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Choosing a shift that merges a whole block**](collatz/notes/160-steering.md)
+
+A working proof gives a placement for any block of $D$ consecutive starts so that they meet with equal odd counts in $O(\log D)$ steps. For the special shifts that certify convergence, the first passing scale is comparable to the longest original stopping time. The construction still needs a time budget to guarantee that a given start is caught.
+
+[Constructor and direct replay](collatz/checks/steer.js) · [The one-sided test](collatz/notes/158-shifted-blocks.md)
+
+### Earlier results
+
 [**Can visits to 5 tell us which starts reach 1?**](collatz/notes/159-visit-five.md)
 
 One change at 5 creates two known outcomes even if the conjecture holds. Comparing nearby, very large starts under that change gives a conditional way to recover the original success sequence in a limit. A small-scale test gives a false alarm even on 2.
 
 [Checks](collatz/checks/visit-five.js) · [An unconditional one-sided test](collatz/notes/158-shifted-blocks.md)
-
-### Earlier results
 
 [**One common endpoint far above the original starts**](collatz/notes/158-shifted-blocks.md)
 
