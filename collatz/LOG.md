@@ -1815,3 +1815,9 @@ For any finite family of the arrival counts, changing the sign of the added one 
 **Checks.** 177,120 comparisons of shifted counts, 7,200 direct candidate checks and 8,978 ordered target comparisons passed.
 
 **Gap.** The obstruction applies to translation-invariant statistics of this family. The absolute phases distinguish the signs but do not force any target to reach 1.
+
+### 2027-01-01 · 18:49 Toronto · One loss budget across all failing components
+
+[Collective packing proof](notes/170c-collection-packing.md) · [Exact certificate](checks/collection-packing.py)
+
+One escaping ray per component together with every extra cycle forms an injective collection; one arbitrary representative per component instead has controlled multiplicity only at the cyclic targets. The revised grid and analytic infinite tail bound the combined logarithmic losses of all extra cycles and selected unit escaping rays by 1/12, and the sum over components of their supremal distinct-visit losses (arbitrary starts) by 11/40. In particular the sum of every hypothetical cycle's shortcut defect is below 0.121, not merely each defect individually. A finite family whose observed reciprocal products multiply to at most 3/4 cannot consist of disjoint failing components. The checker verifies short odd cycle counts through 1024 at the verified minimum, 17,136 synthetic tail/cycle multiplicity cases and the exact rational grid. This uses the published verification and Note 170b, not density assumptions, and does not establish that there are no failures.
