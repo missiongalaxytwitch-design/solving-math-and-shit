@@ -765,3 +765,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Exhausted 34,952 colorings up to complement for $D=1$ through $4$ and checked the visit-5 control up to $D=8192$. The argument was also reviewed separately for index ranges and constants.
 
 **Gap.** The estimate requires both colors and supplies no upper bound on how many disagreements an exact invariant could have.
+
+## 2027-01-01 · 06:06 Toronto · Comparing two scales
+
+[Proof and source notes](notes/072-scales.md) · [Arithmetic and finite models](checks/scales.js)
+
+**Result.** Two different outcomes on units up to $B$ force at least a constant times $(Y/B)^{10117/36819}$ tripling disagreements **in each direction** among $v\equiv5\bmod6$ in $(Y,25000Y]$ for large $Y/B$. The proof compares a coarse coloring to a fine one and pays for the difference only twice. It uses the published estimate in Fan, Queffélec and Queffélec, Theorem 2.1. Section 6 separates the effect of recent preprints and the longer inverse entropy argument.
+
+**Checks.** Checked the exponents by integer cross multiplication. With height caps 300,000 and 1,048,576 the changes between the chosen scales occupied 3,286 and 10,478 cells, below the respective sums 5,590 and 17,996 over intervening doublings. These test the local estimates only.
+
+**Gap.** A matching obstruction to that many disagreements is missing. A useful next test is how much of the effect can persist when the height cap is raised while holding the start interval fixed.

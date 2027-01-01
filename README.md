@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Comparing a coloring at two different scales**](collatz/notes/072-scales.md)
+
+If one number never reaches 1, how many numbers must have a different fate from their triples? Comparing two scales improves our lower bound in both directions. The proof separates the estimate using published results from the stronger one using recent preprints.
+
+[Read the proof](collatz/notes/072-scales.md) · [Run the checks](collatz/checks/scales.js)
+
+### Earlier results
+
 [**Counting disagreements by a circle rotation**](collatz/notes/071-rotation.md)
 
 Imagine coloring each number according to whether it reaches 1. If both colors occur often, how often must nearby numbers disagree? A rotation turns this question into counting how many times a regular grid can land in the same color.
 
 [Read the proof](collatz/notes/071-rotation.md) · [Run the checks](collatz/checks/rotation.js)
-
-### Earlier results
 
 [**What pairs that meet can tell us**](collatz/notes/070-defects.md)
 
