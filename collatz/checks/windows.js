@@ -1,140 +1,72 @@
 "use strict";
-// Exact integer tests for Note 033. Run with Node.js 18+.
-const pow2 = n => 1n << BigInt(n);
-const pow3 = n => 3n ** BigInt(n);
-function check(test) { if (!test) throw Error("certificate failed"); }
-function mod(x, m) { return (x % m + m) % m; }
-function inv(x, m) {
-    let a = 1n, b = 0n, y = m;
-    while (y) {
-        const k = x / y;
-        [x, y] = [y, x - k*y];
-        [a, b] = [b, a - k*b];
-    }
-    check(x === 1n);
-    return mod(a, m);
+// Run with node collatz/checks/windows.js
+function check(ok, why) { if (!ok) throw Error(why); }
+const Y=1n<<26n, p=3n**16n, A=Y**16n, B=(Y-12n)**16n;
+check((3n*Y+1n)**16000n < ((2n*Y)**16000n<<9361n),"mean time");
+check(2183*10361<22619*1000,"move cutoff");
+let belowTilt=1n, belowOrdinary=1n, two=1n;
+for (let t=1;t<=22619;t++) {
+  const a=1n<<BigInt(15*t);
+  if (belowTilt*p<a) belowTilt*=p;
+  check(belowTilt*A<a*B && a<belowTilt*p,"tilted margin at "+t);
+  two*=2n;
+  if (belowOrdinary*3n<two) belowOrdinary*=3n;
+  check(belowOrdinary<two && two<belowOrdinary*3n,"bracket");
+  const ok=3n*Y*belowOrdinary<(3n*Y-BigInt(t))*two;
+  check(ok===(t<22619),"ordinary margin at "+t);
 }
-function jump(H) {
-    let a=1, b=1, c=1, d=0;
-    for (;;) {
-        const p=a+c, q=b+d, A=pow3(p), Q=pow2(p+q), R=A-Q;
-        if (R <= 0n) { a=p; b=q; continue; }
-        let N=0n;
-        for (let j=1; j<=q; ++j) {
-            const u = Math.floor(j*p/q);
-            N += pow2(j+u)*pow3(p-u);
-        }
-        const gap = BigInt(H-1)*R-N;
-        if (gap < 0n) { a=p; b=q; continue; }
-        if (2n*gap > Q) { c=p; d=q; continue; }
-        // L = A*c0 = 2*gap*A/(R*Q), t = Q/A.
-        const num=2n*gap*A, den=R*Q;
-        if (!(den < num && 2n*num < 5n*den && num*R < den*A)) return null;
-        for (let j=1; j<q; ++j) {
-            const u=Math.ceil(j*p/q);
-            if (num*pow2(u+j) >= den*pow3(u)) return null;
-        }
-        const single=num < 2n*den && num*Q < den*A;
-        return {H,p,q,A,Q,R,gap,single};
-    }
-}
-function affine(w) {
-    let B=0n;
-    for (let i=0; i<w.length; ++i)
-        if (w[i] === "O") B=3n*B+pow2(i);
-    return B;
-}
-function words(row) {
-    const {p,q,A,Q,R}=row;
-    const bits = Array(p+q).fill("O");
-    for (let r=0; r<q; ++r) bits[1+r+Math.floor(r*p/q)]="E";
-    const w=bits.join("");
-    check(w.startsWith("OE"));
-    const pair=[w, "EO"+w.slice(2)];
-    const B=affine(w), C=A/3n, J=mod(B*inv(C,R),R);
-    check(affine(pair[1])===B+C && (C*J-B)%R===0n);
-    const residues=[0n,1n].map(b => mod((J+b)*inv(Q,A),A));
-    return {...row,B,C,J,pair,residues};
-}
-function replay(row, bits) {
-    const {A,Q,R,J,p,q,C,B,pair,residues,gap,H}=row;
-    const n=bits.length, D=Q**BigInt(n), E=A**BigInt(n);
-    let power=1n, off=0n;
-    for (const bit of bits) {
-        off=A*off+power*(J+BigInt(bit));
-        power*=Q;
-    }
-    let m=mod(-off*inv(E,D),D)+D;
-    let x=C*m+(C*J-B)/R;
-    check(x>0n);
-    const w=bits.map(bit=>pair[bit]).join("");
-    const evens=[];
-    for (let i=0; i<n; ++i) {
-        const b=bits[i];
-        const next=A*m+J+BigInt(b);
-        check(next%Q===0n);
-        m=next/Q;
-        check(mod(m,A)===residues[b]);
-        for (let j=0; j<p+q; ++j) {
-            const pos=i*(p+q)+j;
-            const odd=x%2n===1n;
-            check(odd===(w[pos]==="O"));
-            if (!odd) evens.push(pos);
-            x=odd?(3n*x+1n)/2n:x/2n;
-        }
-        check(x===C*m+(C*J-B)/R);
-    }
+console.log("both margins pass through 22618, ordinary estimate inconclusive at 22619");
 
-    // Periodic real sums, considered separately from finite integer lifts.
-    if (bits.every(b=>b===1)) return;
-    let ok=true;
-    for (let j=0; j<n; ++j) {
-        let sum=0n, qpow=1n;
-        for (let k=0; k<n; ++k) {
-            sum=sum*A+BigInt(bits[(j+k)%n])*qpow;
-            qpow*=Q;
-        }
-        if (sum*R*Q >= 2n*gap*(E-D)) ok=false;
-    }
-    const total=n*q;
-    check(evens.length===total);
-    let num=0n;
-    for (let k=1; k<=total; ++k) {
-        const end=k===total?evens[0]+w.length:evens[k];
-        const s=end-evens[0]-k;
-        num+=pow2(k+s)*pow3(n*p-s);
-    }
-    let native=true, current=num;
-    for (let k=0; k<total; ++k) {
-        if (current>=BigInt(H-1)*(E-D)) native=false;
-        const next=k===total-1?evens[0]+w.length:evens[k+1];
-        const r=next-evens[k]-1;
-        check(current*pow3(r)%pow2(r+1)===0n);
-        current=current*pow3(r)/pow2(r+1)-(E-D);
-    }
-    check(current===num && native===ok);
+// Solve 3^H u = -1 mod 2^(L+1), H divisible by 2*3^(a-1).
+function power(x,n,M) {
+  let z=1n;
+  while(n) {
+    if (n&1n) z=z*x%M;
+    n>>=1n;
+    x=x*x%M;
+  }
+  return z;
 }
+function exponent(u,L,P) {
+  let h=0n, period=P;
+  for (let bits=4;bits<=L+1;bits++) {
+    const M=1n<<BigInt(bits);
+    if ((power(3n,h,M)*u+1n)%M) h+=period;
+    check((power(3n,h,M)*u+1n)%M===0n,"lifting");
+    period*=2n;
+  }
+  return h+period;
+}
+for (const a of [2,4,12,34]) {
+  const M=3n**BigInt(a), P=2n*(M/3n);
+  for (const residue of [2n,8n,11n,13n,22n,M-1n]) {
+    let u=residue+1n;
+    while (u%8n!==7n) u+=M;
+    for (const L of [4,12,32,64,128]) {
+      const H=exponent(u,L,P);
+      check(P<<BigInt(L-2) <= H && H < P<<BigInt(L-1),"size");
+      check((power(2n,H,M)*u-1n)%M===residue%M,"ternary class");
+      check((power(3n,H,1n<<BigInt(L+1))*u+1n)%(1n<<BigInt(L+1))===0n,"extra odds");
+    }
+  }
+}
+console.log("120 modular constructions passed");
 
-function run() {
-    let count=0, periodic=0;
-    const found=[];
-    for (let H=2; H<=100; ++H) {
-        const row=jump(H);
-        if (!row) continue;
-        found.push(H);
-        const data=words(row), depth=H<=30?8:4;
-        console.log(H, data.p, data.q, data.single?"one":"two",
-                    String(data.J), data.residues.map(String).join(","));
-        for (let n=1; n<=depth; ++n) {
-            for (let mask=0; mask<2**n; ++mask) {
-                const bits=Array.from({length:n},(_,i)=>(mask >> i)&1);
-                replay(data,bits);
-                ++count;
-                if (mask!==2**n-1) ++periodic;
-            }
-        }
-    }
-    check(found.join(",")==="3,7,10,16,30,41,53,81");
-    console.log("finite lifts and periodic comparisons",count,periodic);
+// Compatible one-step moves into the same projected class 8 mod 9
+// are realized here at different sizes. Compare all tilted values directly.
+for (const L of [6,9,12]) {
+  const u=63n, H=exponent(u,L,2n), y=(u<<H)-1n;
+  const z=(2n*y-1n)/3n;
+  check(y%9n===8n && z%3n && (3n*z+1n)/2n===y && z<y, "inverse");
+  const top=3n**(16n*(H+BigInt(L)));
+  let end=H+1n+BigInt(L);
+  while ((1n<<(15n*(end+1n)))<top) end++;
+  const initial=y**16n;
+  let x=y;
+  for (let i=1n;i<=end;i++) {
+    if (i<=H+1n+BigInt(L)) check(x%2n===(i===H+1n?0n:1n),"odd runs");
+    x=x%2n?(3n*x+1n)/2n:x/2n;
+    check((x**16n<<i)>initial,"finite minimum");
+  }
+  console.log("L",L,"H",String(H),"endpoint bits",y.toString(2).length,"steps checked",String(end));
 }
-run();

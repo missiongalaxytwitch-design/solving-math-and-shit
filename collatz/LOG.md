@@ -525,3 +525,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Used integer arithmetic through length 6048 to enclose the exponential factor, plus exact inverse enumeration and forward replay through three unrestricted moves. The 36,400 lists for three moves give 10,889,302 distinct classes out of 86,093,442 at the common precision. Ran the JavaScript in V8.
 
 **Gap.** A fresh start for each finite horizon makes realization possible. The argument does not produce any fixed integer with the corresponding infinite behavior. Next control moves where additive terms change the comparison for an actual start.
+
+## 2027-01-01 · 03:55 Toronto · Observation time growing with the endpoint
+
+[Working proof](notes/048-windows.md) · [Integer checks](checks/windows.js)
+
+**Result.** With every boundary at least the start and the start at least $2^{26}$, allowing all starts adds at most $O(k^{15.3})$ endpoint classes to the test from Note 047, out of $2\cdot3^{11k}$ eligible classes. The argument uses a cited bound on linear forms in logarithms. The lower construction keeps every earlier class available for windows up to $(\log_2 y+\delta\log_2\log_2 y)/q$ at fixed $\delta<1$, with $1/q=16\log_2(3)/15$.
+
+**Checks.** Separate elementary margins through 22,618 shortcuts show equality of the two sets for those windows through 2,183 moves. Tested 120 modular constructions and replayed three examples, including 4,916 future comparisons at a 2,902-bit endpoint. Ran the script in V8.
+
+**Gap.** This window still falls short of the $16\log_2 y$ sufficient to check forever. The construction changes the integer as the requested observation time grows.

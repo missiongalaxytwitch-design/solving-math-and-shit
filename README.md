@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How long can a finite minimum imitate a permanent one?**](collatz/notes/048-windows.md)
+
+We can make the observation time grow with the size of the endpoint and still realize every class from Note 047. The proof also bounds how many extra classes the addition in the odd step can introduce. Through 2,183 moves, above the stated starting threshold, there are no extra classes.
+
+[Read the argument](collatz/notes/048-windows.md) · [Run the checks](collatz/checks/windows.js)
+
+### Earlier results
+
 [**How many distinct endpoints survive a finite test?**](collatz/notes/047-strips.md)
 
 We have matching upper and lower bounds for a finite version of the minimum test, even after removing duplicate endpoint classes. A different integer can pass each longer observation window. The proof explains why that freedom matters.
 
 [Read the argument](collatz/notes/047-strips.md) · [Run the checks](collatz/checks/strips.js)
-
-### Earlier results
 
 [**A bound that allows arbitrarily long falls**](collatz/notes/046-falls.md)
 
