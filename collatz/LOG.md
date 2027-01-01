@@ -1321,3 +1321,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Verified 32,768 integer vector inequalities and 1,270 direct parity recursions. A separate review checked the early endpoint argument including the factor $2^{m/4}$. The proof uses the finite-place Subspace Theorem. The constants are ineffective and there is no machine verification of the entire proof.
 
 **Gap.** Sparse records can include a permanent failure. Next, transfer the count to a bound on missing weight, including the contribution of paths that finish outside the ceiling.
+
+## 2027-01-01 · 12:15 Toronto · From a stopped climb to the full ceiling test
+
+[Proof](notes/127-first-wall.md) · [Checks](checks/first-wall.js)
+
+**Result.** Counting a first exit at its own date controls the short score through the full bit length to order $X^{-\kappa}(1+\log X)^{-3/2}$. For the full score we get $1-B(X)\ll n_X^{-0.091}+X^{-0.0346}$ using the stopped test of Note 126. The lower bound is $c/n_X$ up to the short score error. We also bound the limiting head mass at a finite ceiling.
+
+**Checks.** Two methods agree at every early exit date across eleven ceilings up to 262,144. Integer bounds verify the entropy margins. An independent review checked the transfer at the minimum and the effect of changing the split. The arguments depend on earlier notebook proofs and have no formal verification.
+
+**Gap.** A fixed least failure remains possible. Can one count the drop and the late climb jointly?

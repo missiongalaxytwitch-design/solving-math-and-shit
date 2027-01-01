@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What a finite ceiling says about the success count**](collatz/notes/127-first-wall.md)
+
+Raising the ceiling from 4,615 to 4,616 cuts the number of starts that pass a short test but fail the full test from 410 to 17. Counting the first exit at each step gives a sharper estimate of the gap. A single permanent failure still fits the bound.
+
+[Read the proof](collatz/notes/127-first-wall.md) · [Run the checks](collatz/checks/first-wall.js)
+
+### Earlier results
+
 [**How often can a start set a new peak record?**](collatz/notes/126-climbs.md)
 
 A path can stay high for a long time or climb out of a search early. Counting both cases gives a bound on the number of possible record setters in any interval, even one far from zero. The bound allows a single permanent failure.
 
 [Read the proof](collatz/notes/126-climbs.md) · [Run the checks](collatz/checks/climbs.js)
-
-### Earlier results
 
 [**What the smallest unresolved start tells us**](collatz/notes/125-barriers.md)
 
