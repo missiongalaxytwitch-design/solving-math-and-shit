@@ -1491,3 +1491,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** At depth through five and total cost through 46, the script verifies 7,836 inverse edges. A separate forward count on 87,386 pairs of starts and times agrees on all 90 exact counts tested. Independent reviews identified the single-value counting argument and checked the level and covering distinctions.
 
 **Gap.** No escape is known. The distinction uses a marked set of scores. Can we sharpen the upper estimate in the case of exponentially growing minimum heights?
+
+## 2027-01-01 · 14:22 Toronto · An exact gauge for the score set
+
+[Argument](notes/144-gauge.md) · [Checks](checks/gauge.js)
+
+**Working result.** With $m=\log_2(1/r)$, the closed first-1 score set has positive finite Hausdorff measure for $r\sqrt{m\ln(2+\log_2 m)}$, and zero measure for $r\sqrt m$. The argument would apply to any escaping component and to the closed union of all escape scores if nonempty. It combines the lower estimate in Note 139 with a localized upper cover, tests on low binary digits, and simultaneous meetings of rescaled paths.
+
+**Checks.** The script verifies 126,976 exact outputs with negative translates and the score relation for 21,043 synchronized pairs. Separate review of the argument focused on the waiting times for count ties, the divisibility needed after conditioning, and the boundary error in the cover. Finite tests do not verify the asymptotic estimates.
+
+**Gap.** This resolves the gauge question of Note 141 within the working argument. The resulting measure still allows escape. The relative odd-count information in Note 143 makes a distinction that the full score set's size misses.

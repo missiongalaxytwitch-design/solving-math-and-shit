@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**What changes when we use intervals of different sizes?**](collatz/notes/144-gauge.md)
+
+The score set has zero length, but that leaves room for very different sizes of thin sets. This working proof finds a scale of measurement where the set has positive, finite size. A small correction involving three logarithms matters. The known paths to 1 and any hypothetical escape would still have this property in common.
+
+[Read the argument](collatz/notes/144-gauge.md) · [Run the checks](collatz/checks/gauge.js)
+
+### Earlier results
+
 [**What counting the extra odd steps reveals**](collatz/notes/143-score-levels.md)
 
 When two paths meet, count the difference in the number of odd steps each took to get there. Hold that difference fixed. As we double the precision again and again, the number of intervals needed to cover the resulting scores grows at most polynomially for arrivals at 1. For a hypothetical escape it would grow exponentially. The distinction depends on retaining the step information.
 
 [Read the argument](collatz/notes/143-score-levels.md) · [Run the checks](collatz/checks/score-levels.js)
-
-### Earlier results
 
 [**One enormous climb would not be enough**](collatz/notes/142-marked-runs.md)
 
