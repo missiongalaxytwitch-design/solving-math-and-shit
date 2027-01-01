@@ -1581,3 +1581,13 @@ A C++17 implementation using complete integer residues matched every query count
 [Calculation and explicit trajectories](notes/150-six-runs.md) · [Full checker](checks/six-runs.cpp) · [Odd-label replay](checks/six-runs.js)
 
 The new height-154 calculation keeps the 262-run comparison without using the recorded maximum step counts. Of 8,937,888,370 queries, 1,207 gaps passed the outer test and two possible integer starts survived division. The paths merge after 44 odd steps and reach a permissible cut after 153. A second program using the original odd labels reproduced the merger and endpoint. The original opening exclusions and other external inputs of Note 149 remain necessary in this proof.
+
+## 2027-01-01 · 15:41 Toronto · Counting actual sites at changing levels
+
+[Argument](notes/151-level-mass.md) · [Checks](checks/level-mass.js)
+
+**Working deduction.** For a hypothetical escaping component, the lower exponential rate of decay of the reciprocal sums at negative levels equals the lower growth rate of the minima. The sharper upper bound for positive growth uses integer spacing at the smallest forward values. With Note 145’s additional inputs we get a formula for how many integers share a prescribed difference in odd counts, including differences proportional to the logarithm of the cutoff.
+
+**Checks.** The two cuts differ on 1,492 of 10,923 finite paths. The duration and endpoint tests covered 1,706,512 strict words. Separate numerical tests checked the optimizer.
+
+**Limits.** The fractional-power argument uses the L14301 manuscript bound. This approach has yet to determine the concentration at the second power needed by the visitor test. No escaping component has been produced or ruled out.

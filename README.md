@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Counting integers at a moving odd level**](collatz/notes/151-level-mass.md)
+
+If two paths meet, count the extra odd steps one took to get there. How many starts below a cutoff can have the same difference? We derive a conditional growth law even when that difference changes with the cutoff. A separate bound relates the sum of reciprocals to the smallest starts still available. No escaping path is known here.
+
+[Argument and dependencies](collatz/notes/151-level-mass.md) · [Reproduce the finite checks](collatz/checks/level-mass.js)
+
+### Earlier results
+
 [**A conditional lower bound of 262 runs**](collatz/notes/150-six-runs.md)
 
 Count the halvings from each odd number to the next. Combine consecutive equal counts into runs, joining both ends of the cycle. A new check covering six intervening runs raises the lower bound from 261 to 262 under the earlier verification and search assumptions. The two remaining candidates in the larger search merge after 44 odd steps. Their exact paths let us keep the original opening tests.
 
 [Read the argument](collatz/notes/150-six-runs.md) · [Search](collatz/checks/six-runs.cpp) · [Check list sizes](collatz/checks/six-runs.js)
-
-### Earlier results
 
 [**A conditional lower bound of 261 runs**](collatz/notes/149-longer-cuts.md)
 
