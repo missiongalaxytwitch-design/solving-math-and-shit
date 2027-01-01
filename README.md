@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Recovering inverse-tree totals from a shorter forward search**](collatz/notes/111-transfer.md)
+
+Two forward calculations estimate the accumulated first-arrival shortfall. One uses only positive weights between two cutoffs. We give error bounds and show why holding the starting range fixed can produce a misleading plateau.
+
+[Read the argument](collatz/notes/111-transfer.md) · [Run the checks](collatz/checks/transfer.js)
+
+### Earlier results
+
 [**The mean time with a five-step-per-bit cap**](collatz/notes/110-clock.md)
 
 Take every start through a power of two, stop each count at five times the exponent, and average. The limiting growth rate detects any failure. We derive the correction term and show how far finite measurements can be from it.
 
 [Read the proof](collatz/notes/110-clock.md) · [Run the checks](collatz/checks/clock_mean.js)
-
-### Earlier results
 
 [**When can the shortfalls cancel?**](collatz/notes/109-deficit.md)
 

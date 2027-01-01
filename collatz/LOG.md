@@ -1155,3 +1155,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Computed the capped times for 4,194,304 starts with two caps at each of six scales. Replayed every start through 65,536 and a subsample thereafter. At the largest scale the two terms in the asymptotic comparison still differ by about 13 steps for the smaller cap.
 
 **Gap.** The limiting slope has not been evaluated. No uniform upper bound on the centered mean along an unbounded sequence is known here.
+
+## 2027-01-01 · 10:29 Toronto · Forward reconstruction of the reciprocal deficit
+
+[Proof](notes/111-transfer.md) · [Checks](checks/transfer.js)
+
+**Result.** One ternary digit controls a signed sum over all arrival times at once. Starts of bit length $N^{o(1)}$ suffice asymptotically for any prescribed inverse-power precision in the deficit through date $N$. A weighted average confined to $[X,3X]$ gives a second version with a correction for paths at the cap.
+
+**Checks.** Compared 24 finite signed sums with their interval rearrangements. Computed the independent inverse totals through horizon 48. Every start through 786,432 reached 1 by date 319, explaining the fixed-range plateau at caps 512 and 1,024.
+
+**Gap.** The search is still superpolynomial, and the error constants have not been evaluated for the displayed samples. We still need an upper bound as both parameters increase.
