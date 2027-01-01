@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many arrival times can we rule out and still reach a chosen target?**](collatz/notes/041-landings.md)
+
+Pick a small odd target coprime to six. Even after excluding a list of arrival times, many starting numbers first cross the chosen odd threshold at that target. Under additional size conditions, whole blocks of consecutive numbers arrive together.
+
+This is a conditional deduction from two research manuscripts. The examples include six cases where blocks survive deletion of the three most frequent times.
+
+[Read the argument](collatz/notes/041-landings.md) · [Check the examples](collatz/checks/landings.js)
+
+### Earlier results
+
 [**A sharp limit on a proposed shortcut**](collatz/notes/040-centered.md)
 
 The three patterns from Note 038 cannot all be brought into the narrow window of Note 034 by taking a fixed integer combination of shifts. The best possible uniform distance is about 0.08379. The earlier argument requires at most 0.0625.
@@ -18,8 +28,6 @@ The three patterns from Note 038 cannot all be brought into the narrow window of
 A short argument explains why the shortcut fails. A separate exact calculation finds the best possible formula. The result leaves open what happens if the integer requirement rules out some of the patterns.
 
 [Read the argument](collatz/notes/040-centered.md) · [Run the classification](collatz/checks/centered.js)
-
-### Earlier results
 
 [**How widespread would a single counterexample have to be?**](collatz/notes/039-meetings.md)
 

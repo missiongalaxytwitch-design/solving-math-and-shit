@@ -455,3 +455,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The reduction from arbitrary degree was reviewed separately. The integer search found 17 normalized binary codes in 851 search nodes. The final comparison uses rational endpoints over 735 finite segments.
 
 **Gap.** Symbolic admissibility does not imply infinite positive integer realization. The other direction to pursue is the local criterion in Note 039. In particular, any attempt to force a unique common outcome should be tested against labels that can genuinely differ.
+
+## 2027-01-01 · 03:14 Toronto · First odd landings with excluded times
+
+[Conditional deductions](notes/041-landings.md) · [Finite examples](checks/landings.js)
+
+**Result.** Using the retained inverse paths of paper 12, we spread first odd landings over many times for each eligible target in short intervals. With the synchronization input of Note 039 one collection of disjoint blocks works across all specified intervals and three independent lists of excluded counts.
+
+**Checks.** Two stepping conventions agree across 262,144 starts at each of two thresholds. Replayed 426 integral inverse paths. A separate review checked the counting, the bridge to the chosen target and the interval transfer. The analytic dependencies remain conditional here.
+
+**Gap.** How many distinct ordinary times are actually possible near the center of the time window? The multiplicative part of the trajectory suggests a limitation, but the accumulated contributions of the added ones might allow many more times.
