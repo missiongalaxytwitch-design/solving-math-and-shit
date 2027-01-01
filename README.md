@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often does the delay occur?**](collatz/notes/063-mersenne.md)
+
+For $2^K-1$ with $K\equiv4\bmod6$, over 99.07% of the exponent classes in each specified period force a long wait for any smaller start to join the initial climb. The bound counts odd steps and allows unlimited even steps. Later meetings remain possible.
+
+[Read the counting argument](collatz/notes/063-mersenne.md) · [Reproduce the bound](collatz/checks/mersenne.js)
+
+### Earlier results
+
 [**How far away is the next usable triple?**](collatz/notes/062-anchor.md)
 
 For some numbers we can prove convergence in one step to a power of two. For their triples, any fixed number of ordinary moves can fail to reach a smaller start. The first different tripling test available in that search can require an argument exactly nine times the original plus two.
 
 [Read the proof](collatz/notes/062-anchor.md) · [Run the checks](collatz/checks/anchor.js)
-
-### Earlier results
 
 [**A zero-density test for tripling**](collatz/notes/061-sieve.md)
 

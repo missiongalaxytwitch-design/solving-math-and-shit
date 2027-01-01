@@ -675,3 +675,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified two finite orbit exclusions, the nine progression rows and all possible sources for the example at exponent 166. Added related tripling work to Note 060.
 
 **Gap.** The example at 166 fails the stricter Note 061 filter. Larger arguments, longer walks and methods specific to the filtered set remain possible.
+
+## 2027-01-01 · 05:16 Toronto · Delayed meetings across a family of exponents
+
+[Argument](notes/063-mersenne.md) · [Exact calculation](checks/mersenne.js)
+
+**Result.** For every $R\ge2$, over 99.07% of the classes $K\equiv4\bmod6$ modulo $2\cdot3^{R-1}$ force the odd count of a smaller visitor to $T^t(2^K-1)$ above $t+R$, simultaneously for $0\le t\le K$ and for all representatives $K\ge3R+1$.
+
+**Checks.** A 36-step calculation on conditional ternary residues, an explicit tail bound and integer arithmetic give an excluded fraction below 0.0093. A second implementation using recursion agreed with the numerical sum.
+
+**Gap.** The visitor's odd count is bounded in the exclusion. The result says nothing about whether every orbit eventually merges.
