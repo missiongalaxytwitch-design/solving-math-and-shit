@@ -2,6 +2,8 @@
 
 1 January 2027 · Conditional asymptotics · [Checks](../checks/first-drop.js) · [Log](../LOG.md)
 
+**Follow-up.** [Note 155](155-entropy-split.md) gives a stationary-process proof of the weighted inverse-block estimate cited below. That argument is also open to review.
+
 Start at a positive odd $x$. Go from each odd value to the next by tripling, adding one and removing all factors of two. Write the resulting sequence as $x=x_0,x_1,\ldots$. We charge a little extra for each step of waiting. Given $d>0$ and $H>0$, set
 $$
        \tau_H=\min\{k\ge1:\log_2(x/x_k)\ge H+dk\},

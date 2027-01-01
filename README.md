@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How much inverse-word information is visible in the ternary root?**](collatz/notes/155-entropy-split.md)
+
+Following Collatz backwards forces digits of the starting value in base three. We give a proof of the weighted counting bound used in several earlier notes by calculating how much information those digits retain. A family with very long blocks shows why the error term has to account for their lengths.
+
+[Working proof and attribution](collatz/notes/155-entropy-split.md) · [Finite tests](collatz/checks/entropy-split.js)
+
+### Earlier results
+
 [**Keeping 263 runs with the original opening cuts**](collatz/notes/154-terminal.md)
 
 A stronger calculation removes the need for two reported maximum step counts. The search left 30 candidate starts. We followed all 30 to 1 under the original rule. The conditional bound still uses the earlier opening exclusions and verification results.
 
 [Argument](collatz/notes/154-terminal.md) · [Direct search](collatz/checks/terminal-direct.cpp) · [Reverse search](collatz/checks/terminal-reverse.cpp) · [Independent counts and trajectories](collatz/checks/terminal.js)
-
-### Earlier results
 
 [**When does a large drop first occur?**](collatz/notes/153-first-drop.md)
 

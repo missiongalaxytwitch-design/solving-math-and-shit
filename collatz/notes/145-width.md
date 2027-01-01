@@ -2,6 +2,8 @@
 
 1 January 2027 · Conditional on a manuscript estimate · [Checks](../checks/width.js) · [Log](../LOG.md)
 
+**Follow-up.** [Note 155](155-entropy-split.md) gives a stationary-process proof of the weighted inverse-block estimate cited below. That argument is also open to review.
+
 Suppose there is an orbit that escapes. Group the paths that eventually meet it by how many extra odd steps they take before meeting. [Note 143](143-score-levels.md) found a difference between these groups and the corresponding groups for paths to 1. This note asks a more quantitative question.
 
 **Can the shape of just one group tell us how fast the smallest sites further along the component grow?** On the assumptions below the answer is yes for the lower exponential rate. In particular the box dimension of a single level exists exactly when the normalized logarithms of those minima converge. The rate concerns minima taken across the component. A particular path could grow faster.

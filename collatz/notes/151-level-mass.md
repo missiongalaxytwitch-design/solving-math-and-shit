@@ -2,6 +2,8 @@
 
 1 January 2027 · Working deductions for a hypothetical escape · [Checks](../checks/level-mass.js) · [Log](../LOG.md)
 
+**Follow-up.** [Note 155](155-entropy-split.md) gives a stationary-process proof of the weighted inverse-block estimate cited below. That argument is also open to review.
+
 If a path escapes, how many other starts can join it after taking a specified number of extra odd steps? [Note 145](145-width.md) counted intervals needed to cover a set of real scores. Here we count **actual odd integers**, even when the prescribed difference in steps grows with the size cutoff.
 
 Two quantities control the answer. One is the growth rate of the smallest available integers. The other is the cost of growing an inverse tree. We also find a direct test for positive exponential growth of the minima using sums of reciprocals. That test does not need the manuscript estimate for fractional powers.

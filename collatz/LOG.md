@@ -1627,3 +1627,13 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Checks.** The two passes generated 4,031,138,087 right entries before replay and found 1,325,334 positive gaps inside the outer interval. All 30 candidate inputs passed the height test. A separate program counted the lists, confirmed the 30 boundaries and followed all 30 inputs to 1. The longest path took 2,523 ordinary steps.
 
 **Limits.** We have independently replayed the candidates, not the full residue search. The earlier external inputs in Note 149 remain necessary. Neither longer cycles nor escape have been ruled out.
+
+## 2027-01-01 · 16:08 Toronto · A stationary proof of the inverse-block bound
+
+[Working proof](notes/155-entropy-split.md) · [Checks](checks/entropy-split.js)
+
+**Argument.** We derive the weighted inverse-block estimate used in Notes 145, 151 and 153 via a conditional entropy formula for dependent sequences. It uses the translation and digit-window ideas from the Plasma manuscript. A fixed amount of residual uncertainty per block would force the visible ternary information rate to attain full capacity.
+
+**Checks.** The program compared 47,992 legality tests, checked 1,022 shift injections and 4,088 carry identities, and tested a finite change of law on 24 menus. A long-block example disproves uniform subexponential loss measured in block count alone.
+
+**Limits.** This is an alternative mathematical argument for a cited estimate, subject to review. Finite identities do not verify the limiting entropy argument or rule out a counterexample to Collatz.
