@@ -1471,3 +1471,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** At target 5 the code verifies 65,536 rescaling edges, 32,512 comparisons after removing low bits and 46,046 tilted cuts. Separate review checked the transfer from a single octave to the full support. Section 3 includes a proof of the pair-tail estimate used from the December manuscript.
 
 **Gap.** The order of the covering count is shared by the known basin of 1 and any escaping component. Can we distinguish them using the presence of an actual terminal point?
+
+## 2027-01-01 · 14:05 Toronto · How many long climbs a cycle would need
+
+[Argument](notes/142-marked-runs.md) · [Checks](checks/marked-runs.js) · [Related November manuscript](https://rstation.ai/problems/collatz/papers/174/v1)
+
+**Result.** The total deficit of Note 140 is at least a constant times $\ln k\,\ln\ln k$ for sufficiently large odd count $k$. If the mean deficit is at most $1/40000$, that order of distinct rises must each contain at least $k^{1/5}$ odd steps. Using a stronger published logarithm estimate gives $k^{3/4}$. Both versions use a count of exceptional length ranges for arbitrary markings of odd and even runs.
+
+**Checks.** Through ten bits the checker tested 58,025 markings and 112,154 nonempty gaps. Independent review checked the subsums and the use of the Evertse–Ferretti interval theorem. Section 6 identifies a sign discrepancy in the proof of the stronger external estimate. The main deficit result also has a route independent of that estimate.
+
+**Gap.** Many giant rises could still cluster in one excursion, and the total deficit could be a vanishing fraction of the number of minima. The constants do not give new finite cutoffs.

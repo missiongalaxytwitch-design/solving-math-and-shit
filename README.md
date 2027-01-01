@@ -15,8 +15,8 @@ The first research checkpoint is **31 March 2027**.
 
 | Question | What we can show | What would move us forward |
 |---|---|---|
-| Can a path get stuck in another loop? | [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
-| Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [An overlap bound](collatz/notes/136-overlap.md) controls the effect of counting several routes to one target. | Rule out this pattern of rare meetings at every possible starting value. |
+| Can a path get stuck in another loop? | [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [The scores of all such starts](collatz/notes/141-thin-scores.md) would form a set of zero length even after including limit points. | Rule out this pattern of rare meetings, or distinguish the scores of escapes from those of starts that reach 1. |
 | Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
 
 <details>
@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**One enormous climb would not be enough**](collatz/notes/142-marked-runs.md)
+
+For a sufficiently large hypothetical cycle to get close to the local bound in Note 137, it would need many distinct runs of consecutive odd steps, each exceptionally long. The proof counts what can happen between marked climbs and descents. The climbs could still cluster in one part of a cycle.
+
+[Read the argument](collatz/notes/142-marked-runs.md) · [Run the checks](collatz/checks/marked-runs.js)
+
+### Earlier results
+
 [**The scores up to the first visit to 1 occupy zero length**](collatz/notes/141-thin-scores.md)
 
 Start at 1 on a score scale. Each time the path leaves an odd number $w$, multiply the score by $3w/(3w+1)$. Stop when the path reaches 1. Include the limiting scores of any paths that never get there. Even after adding all limit points, the set of scores has dimension one and zero length. The proof gives matching upper and lower counts for the number of short intervals needed to cover it.
 
 [Read the proof](collatz/notes/141-thin-scores.md) · [Run the checks](collatz/checks/thin-scores.js)
-
-### Earlier results
 
 [**How a cycle could get close to the local bound**](collatz/notes/140-weighted-windows.md)
 
