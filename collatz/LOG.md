@@ -159,3 +159,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Verification.** The full traversal examined 44,197,434 states. A repeat matched all 48 rows. A separate search by run length checked 36 rows, a direct positive test checked 24 with a cap, and every maximizing example and all intermediate odd truncations were replayed with four multipliers. The last maximum is 234 at a final run of 48 odd steps. Two optional asymptotic comparisons relying on research manuscripts are isolated in §5.
 
 **Open.** Records can have few factors of 3. The bound alone excludes neither an escaping orbit nor another cycle. Next, examine whether repeated small cofactors can occur away from records if a limiting growth rate exists.
+
+## 2026-12-31 · 23:31 Toronto · When a fixed factor cannot recur
+
+[Working argument](notes/013-growth.md) · [First returns and signed replays](checks/growth.py)
+
+**Finding.** Suppose an escape has a limiting logarithmic growth rate strictly between zero and $\ln(3/2)$. Then after removing every 2 and 3 from $x+1$, the leftover retains asymptotically the entire logarithm. No fixed leftover can recur infinitely often. When the upper and lower rates differ we give a necessary amount of fluctuation for such recurrence.
+
+**Failed extension.** Replacing the final consecutive odd steps with a general segment loses an equality. A growth upper bound gives the wrong direction for the needed estimate. The note instead proves a separate ternary remainder bound with an exception for cycles of matching rate. The path following repeated OOE blocks from $2^{3d}-5$ illustrates the distinction.
+
+**Checks.** The code excludes every odd candidate minimum through one million for the minus rule except 1, 5 and 17. It checks 371,285 signed replays and seven repeated-block examples. This is separate from the open positive-cycle problem.
+
+**Next.** The recurrence condition is not forced. Examine what restrictions are shared by all possible record highs as their histories grow, and which restrictions can be realized on arbitrarily long finite paths by changing the starting integer. The missing link is keeping the same start.

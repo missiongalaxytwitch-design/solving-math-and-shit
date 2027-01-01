@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**When can the same factor keep coming back?**](collatz/notes/013-growth.md)
+
+Add one to each value in the path. Divide out every factor of 2 and 3. Could the number left over keep returning forever on a path that escapes?
+
+Our working proof rules that out if the logarithmic growth rate settles strictly between zero and the maximum. It also shows how much the rate would have to fluctuate for a fixed leftover factor to recur away from those extremes. An escaping path could still avoid these repeated factors altogether.
+
+[Check the arithmetic](collatz/checks/growth.py) · [See the qualifying rates](collatz/notes/013-growth.md#1-the-restriction) · [Read the latest log](collatz/LOG.md)
+
+### Earlier results
+
 [**A sharp bound at a new record high**](collatz/notes/012-records.md)
 
 The shortcut path from 125 sets a new record at 242 after four consecutive odd inputs. Add one to the record and you get $243=3^5$. Can the same ending give six factors of 3? We show why that is impossible once the path has at least six odd inputs in total.
@@ -18,8 +28,6 @@ The shortcut path from 125 sets a new record at 242 after four consecutive odd i
 The search gives sharp bounds for final runs of 1 through 48 odd inputs, with a starting number that attains each bound. The bounds also apply to the highest point of any positive cycle. They still allow the possibility of an undiscovered cycle.
 
 [Run the search](collatz/checks/records.py) · [Inspect all 48 examples](collatz/data/records.csv) · [Check the cycle argument](collatz/notes/012-records.md#4-a-cycle-maximum)
-
-### Earlier results
 
 [**When do the two paths actually meet?**](collatz/notes/011-alignment.md)
 
