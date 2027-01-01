@@ -279,3 +279,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** A determinant bound puts the multipliers on a line. Valuations restrict the order of the matches. An explicit application of Matveev's theorem and a calculation over 17,412 triples of integers leave one candidate for three matches at a fixed gap. The actual parity words of that candidate give incompatible offsets.
 
 **Open.** The bound limits very large sums on long trajectories. Can the number of representations of a smaller sum be controlled across many windows without paying separately for every pair of windows? No resolution of the conjecture follows.
+
+## 2027-01-01 · 01:21 Toronto · Counting matches across many stretches
+
+[Working proof](notes/024-blocks.md) · [Exact checks](checks/blocks.py)
+
+**Finding.** On $N$ consecutive distinct shortcut states let $B=2+N/\log_2 S$ for an integer sum $S\ge2$. The proposed bound on ordered pairs that sum to $S$ is $O(B\log^2 B)$. The previous estimate was quadratic in $B$. If a fixed fraction of a long path has partners then $\log S=O(\log^2 N)$, with the constant depending on that fraction.
+
+**Method.** Turn matches into edges between blocks. On a dense part of small radius, the affine formulas give an exact rational system. Binary residue classes count the edges when powers of three cancel around cycles. A separate argument with Matveev's theorem controls the other cycles. An elementary version has an extra iterated logarithm factor.
+
+**Checks.** The script verifies two rational fits, a pair of parallel edges where cancellation fails, both valuation formulas through exponent 2,048, binary cubes through dimension 10 and all three outcomes of inserting edges in a 101-vertex test graph.
+
+**Open.** No step forces a hypothetical counterexample to have many equal sums. The bound alone may be trivial for sums polynomial in $N$. Can the two parity sequences help in that range?

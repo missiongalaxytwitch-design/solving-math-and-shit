@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often can one sum occur along a Collatz path?**](collatz/notes/024-blocks.md)
+
+Choose a total and mark every value whose partner appears somewhere on the path. Counting the matches between every two short stretches gave a quadratic bound in the number of stretches. The working proof now counts all the matches together, bringing that bound down to near-linear.
+
+For example, if a path has $N$ distinct states and the total is at least $2^{\sqrt N}$, at most $O(\sqrt N\,\log^2(2N))$ values can have partners. This still allows a path to avoid 1.
+
+[Read the proof](collatz/notes/024-blocks.md#1-result) · [Run the exact checks](collatz/checks/blocks.py)
+
+### Earlier results
+
 [**One sum, two windows, at most three matches**](collatz/notes/023-multiplicity.md)
 
 Starting from 373,075, three pairs of values add up to 479,670. Each pair takes one number from the first seven values and another from steps 108 through 115.
@@ -18,8 +28,6 @@ Starting from 373,075, three pairs of values add up to 479,670. Each pair takes 
 We give a proof that three is the most possible once the sum exceeds a threshold set by the two stretches. Their distance apart is unrestricted. Only two matches are possible if the distance between the paired dates stays fixed. The same example reaches both limits.
 
 [See the arithmetic certificate](collatz/checks/multiplicity.py) · [Read the conditions](collatz/notes/023-multiplicity.md#1-statement-and-consequences)
-
-### Earlier results
 
 [**Equal sums force a low point**](collatz/notes/022-sidon.md)
 
