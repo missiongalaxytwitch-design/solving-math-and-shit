@@ -795,3 +795,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified merger identities, crossing times and collision bounds in six samples. The largest progression sample had 23,846 distinct exits, with odd-count gaps up to eight among paths sharing an exit.
 
 **Gap.** These are all loops in the comparison graph. Even the correct order of magnitude for the number of exits can be attained without a single disagreement. We still need to isolate the contribution of late returns from small numbers.
+
+## 2027-01-01 · 06:20 Toronto · New disagreements after a cap increase
+
+[Conditional proof and sources](notes/075-transitions.md) · [Exact model calculation](checks/transitions.js)
+
+**Result.** Assuming the cited strict-arrival, density and synchronization estimates, the two peaks divided by $Y$ have a joint limiting law. In the Note 073 band, at least 0.9831% in the limit among pairs that both eventually reach 1 change from two apparent failures at height $132000Y$ to exactly one at twice that height.
+
+**Checks.** Enumerated 524,288 odd residue classes at depth 20. The lower bounds in the binary model are 2,648 and 7,183 parts per million for the two directions, each rounded down. We checked the input statements against the cited manuscripts. The code does not verify those manuscripts.
+
+**Gap.** The error after passage to the limit can dominate the permanent disagreements. Resolving that smaller population requires a rate or a statistic that cancels the temporary effect.
