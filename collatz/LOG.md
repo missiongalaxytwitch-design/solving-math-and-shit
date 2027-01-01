@@ -825,3 +825,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** A path of 593 shortcuts from 127,456,255 gives 18 successive heads through 25,143,901,343. Their combined reciprocal weight exceeds 611.951 times the weight of the last head before 1. Recomputed all tilted minima and transitions using integers.
 
 **Gap.** There is no proof yet that a small total weight of changed edges forces small disagreement. The example rules out one linear strategy, while leaving the weaker criterion open.
+
+## 2027-01-01 · 06:35 Toronto · Keeping the order of unequal representatives
+
+[Argument and assumptions](notes/078-ordered.md) · [Finite comparisons](checks/ordered.js)
+
+**Result.** Under the inputs of Note 076 and the grid and clock arguments in paper 355, the scaled off-diagonal frequencies for ordered representative pairs converge in total variation to $C\pi_i\pi_j$. The binary cut formula alone leaves an ambiguity already visible on three colors.
+
+**Checks.** Tested all eight directed cuts of an asymmetric example and a symmetric one. Checked the transition bound in both directions on 3,609,369 nontrivial intervals of 88,572 short strings.
+
+**Gap.** The proof uses manuscript arguments not independently verified here. Even positive mass on every ordered pair of unit heads would only place the two arms in the two prescribed classes separately.

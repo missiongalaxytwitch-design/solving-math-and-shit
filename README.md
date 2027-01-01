@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which representative comes from which arm?**](collatz/notes/078-ordered.md)
+
+Simple counts can hide a difference between the two directions of a comparison. A conditional extension of the recent synchronization argument gives separate limiting counts for the two orders of each unequal pair.
+
+[Read the argument](collatz/notes/078-ordered.md) · [Run the checks](collatz/checks/ordered.js)
+
+### Earlier results
+
 [**A large disagreement count can come from a single changed edge**](collatz/notes/077-bottleneck.md)
 
 A path from 127,456,255 reaches 1 in 593 shortcut steps. Eighteen of its representatives pass through one edge with unusually little weight. We used this example to check a family of obstructions and worked out how strong a bound would be enough for convergence.
 
 [Read the argument](collatz/notes/077-bottleneck.md) · [Verify the example](collatz/checks/bottleneck.js)
-
-### Earlier results
 
 [**A finite tripling test using a representative of each path**](collatz/notes/076-representatives.md)
 
