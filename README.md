@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Whole blocks arriving at a specified site on the same two clocks**](collatz/notes/089-strict-blocks.md)
+
+One failure would force entire blocks of failures even on arithmetic progressions chosen after seeing the results. The conditional proof fixes both the arrival time and the number of odd steps. This gives a test requiring only one successful member per block, with a vanishing fraction of exceptions allowed.
+
+[Read the proof](collatz/notes/089-strict-blocks.md) · [Run the checks](collatz/checks/strict-blocks.js)
+
+### Earlier results
+
 [**Are popular entry sites more likely to reach 1?**](collatz/notes/088-popularity.md)
 
 Rank entry sites by how many paths arrive there. Under the cited estimates, every range containing a fixed share of the eligible sites has the same limiting success rate, even if chosen after testing. The proof also gives a formula for how much the distribution changes when we keep only successes.
 
 [Read the argument](collatz/notes/088-popularity.md) · [Run the checks](collatz/checks/popularity.js)
-
-### Earlier results
 
 [**How many different entries do the switch tests see?**](collatz/notes/087-coverage.md)
 

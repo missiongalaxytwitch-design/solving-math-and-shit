@@ -935,3 +935,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** At $R=512$, all 262,144 starts passed both standard deadlines. Shortening the second one left 159,998 passes. Exhaustive scans of popularity intervals agreed with prefix sums for the visit-5 control. We set aside our weaker small-set approach after locating the December 27 estimates.
 
 **Gap.** These conclusions are conditional. We have not shown that the entropy gap tends to zero or that even one substantial rank interval has vanishing rejection fraction along arbitrarily large cutoffs.
+
+## 2027-01-01 · 07:43 Toronto · Whole blocks on two prescribed clocks
+
+[Conditional proof](notes/089-strict-blocks.md) · [Checks](checks/strict-blocks.js)
+
+**Result.** Combined the synchronization estimate of paper 374 with the small-modulus version of Plasma T4. For targets $z$ prime to three we get matching bounds of order $1/(z\sqrt L)$ for blocks sharing a strict visit on a prescribed pair of central clocks, in an interior location range. Here $L=\log_2(X/z)$. Summing over disjoint first visits gives order $1/z$. The chosen stride and block size may grow as $2^{C\sqrt L}$.
+
+**Checks.** Tested targets 1 and 5 on four strides and three scales. Of 4,096 blocks of eight consecutive starts at the largest scale, 82 reached 1 strictly at matching times and odd counts. With stride three and offset one the count fell to three. Independent reviews checked the phase margins and the requirement on the auxiliary odd modulus.
+
+**Gap.** We need one success per block with a vanishing fraction of uncovered blocks in at least one progression along an unbounded sequence of scales. A fixed positive fraction of covered blocks does not suffice.
