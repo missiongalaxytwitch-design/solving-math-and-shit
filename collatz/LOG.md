@@ -1647,3 +1647,11 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 **Checks.** We enumerated all strict strings of length 17, including 199,575 tests of the error at pattern boundaries. The finite trajectory checks covered 14,166 first crossings.
 
 **Limits.** This relies on the earlier inverse estimates. The conditioned statistics could hold inside an escaping component as well. They do not describe every path.
+
+## 2027-01-01 · 16:12 Toronto · Full residue replay of Note 154
+
+[Forward calculation and error bound](notes/154-forward-audit.md) · [GMP checker](checks/terminal-forward.cpp)
+
+**Audit.** A second implementation of row 237 uses rounded individual terms for lookup and an exact forward expansion of the concatenated word for verification. Both passes together reproduced 4,031,138,087 right entries including empty-left queries, 1,325,334 positive outer gaps and exactly the 30 previously listed inputs. All reached 1 within 2,523 ordinary steps. A separate test recovered 65,528 small quotients across four ways of exhausting precision.
+
+**Scope.** This checks the residues beyond the earlier trajectory replay. It shares the split and pruning argument. Earlier rows and the two imported opening searches remain dependencies. The conditional 263-run bound is unchanged.
