@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Two tripling tests and the cost of leaving four crests**](collatz/notes/129-four-crests.md)
+
+If the smallest counterexample belonged to a particular family, one of two explicit numbers would reach 1 while its triple did not. We can also tell when a cheaper comparison stays inside the same set of paths, even allowing unlimited time for a meeting.
+
+[Read the argument](collatz/notes/129-four-crests.md) · [Run the checks](collatz/checks/four-crests.js)
+
+### Earlier results
+
 [**Counting a drop and a late climb together**](collatz/notes/128-two-observations.md)
 
 How much of a trajectory can be left out while still identifying the start? Two strings of parities and a few counts can suffice even with a gap in between. This improves the ceiling required for our estimate of the success count. The argument still allows a permanent failure.
 
 [Read the proof](collatz/notes/128-two-observations.md) · [Run the checks](collatz/checks/two-observations.js)
-
-### Earlier results
 
 [**What a finite ceiling says about the success count**](collatz/notes/127-first-wall.md)
 

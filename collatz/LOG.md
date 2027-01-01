@@ -1341,3 +1341,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Integer bounds verify the entropy margins. A finite illustration found 1,330 short suffixes in ten shells, 937 with a nonempty omitted segment, and no repeated keys. A separate review checked the two-string separation and the width argument. The proof is ineffective and has no formal verification.
 
 **Gap.** The endpoint $q=\kappa$ is open here. More centrally, what forces a first unresolved start to change as the ceiling grows?
+
+## 2027-01-01 · 12:30 Toronto · Two tripling tests at four crests
+
+[Argument](notes/129-four-crests.md) · [Verifier](checks/four-crests.js)
+
+**Result.** On a progression with a long odd run, if $m$ were the first failure, $6m+5$ or $512m/81+5$ would give a directed tripling witness. In relative density greater than 99.9941% on this progression exactly 111 starts through $19m$ visit one of two fixed endpoints. We determine the cheapest tripling test leaving the two ancestor sets even with unrestricted visitor clocks.
+
+**Checks.** Two signed and positive orbit searches generate the finite list. An integer histogram on 2,097,152 odd starts bounds the loss from longer inverse paths together with a reciprocal-square tail.
+
+**Gap.** A witness can still exist, and the argument applies to a special family. What remains in this visitor count if we prescribe more and more ternary digits?
