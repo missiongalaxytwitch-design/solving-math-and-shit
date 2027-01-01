@@ -975,3 +975,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** All 4,500 finite coalescing-walk comparisons passed. Direct runs for targets 1 and 5 show both exclusive events can occur. The finite differences are too large to substitute for the limiting values.
 
 **Gap.** Need an opposite inequality up to vanishing absolute error on a subsequence for target 1. Any proof must distinguish the positive excess for target 5.
+
+## 2027-01-01 · 08:13 Toronto · Runs of successful starts
+
+[Conditional profile and exact identities](notes/093-run-profile.md) · [Checks](checks/run-profile.js)
+
+**Result.** Plasma L16115 gives the neighboring-clock law needed to replace the block comparison by a count on adjacent integers. The predicted peak is at the central date exactly when Collatz holds. Comparing two symmetric deadlines cancels the effect of a pair of eventual visitors arriving at different times. Two elementary identities count newly isolated stretches versus gaps filled, and the effect of inserting the odd numbers when doubling a row.
+
+**Checks.** Verified both identities for targets 1 and 5 at five heights through 18. Independent direct iteration matched the three deadline counts at heights 10, 12 and 14.
+
+**Gap.** The required estimate on isolated stretches versus bridges for target 1 remains open. The same local doubling rule holds above target 5, where a positive limiting excess is necessary. Test how the exact cycle condition enters the recurrence.

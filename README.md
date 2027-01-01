@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When does the number of runs peak?**](collatz/notes/093-run-profile.md)
+
+Mark each start that has reached 1 by a deadline. Count changes between neighboring marks. Under the cited results, any counterexample would move the peak of this count later. We derive a test using just two deadlines and an exact count of how new successes join earlier runs.
+
+[Read the proof](collatz/notes/093-run-profile.md) · [Run the checks](collatz/checks/run-profile.js)
+
+### Earlier results
+
 [**Two deadlines with the same predicted pass rate**](collatz/notes/092-paired-deadlines.md)
 
 One test gives the starts less time to reach 1 but requires fewer hits. Under the research assumptions, proving the second test passes no more often in the limit would settle Collatz. We bound how large the difference would be if any orbit failed, and check a comparison target where a positive difference is required.
 
 [Read the argument](collatz/notes/092-paired-deadlines.md) · [Run the checks](collatz/checks/paired-deadlines.js)
-
-### Earlier results
 
 [**How many first visits fit a time window?**](collatz/notes/091-clock-windows.md)
 
