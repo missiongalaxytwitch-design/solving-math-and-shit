@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Can two infinite mixtures of starting rules hide a difference?**](collatz/notes/157-mixtures.md)
+
+Suppose two people each choose a random formula of the form $3^p n+b$ and ask whether the result reaches 1. Can different choices give identical success probabilities for every $n$? A working argument separates every pair of distinct mixtures in a random-bit experiment. For actual success probabilities the conclusion depends on a counterexample existing and on recent manuscript estimates. We have no cancellation that would settle the conjecture.
+
+[Exact checks](collatz/checks/mixtures.js) · [How the finite question arose](collatz/notes/058-triangular.md)
+
+### Earlier results
+
 [**The shape of a path conditioned on a large drop**](collatz/notes/156-drop-shape.md)
 
 For a weighted sample of paths making a large drop, we derive a straight-line profile for the logarithm of the size. Every fixed pattern of odd and even steps also has a predicted frequency on long sections. The result relies on the counting estimates below and cannot be applied to a single specified starting integer.
 
 [Argument](collatz/notes/156-drop-shape.md) · [Finite checks](collatz/checks/drop-shape.js)
-
-### Earlier results
 
 [**How much inverse-word information is visible in the ternary root?**](collatz/notes/155-entropy-split.md)
 

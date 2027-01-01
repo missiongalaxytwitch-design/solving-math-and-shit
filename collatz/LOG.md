@@ -1661,3 +1661,9 @@ We continued the two paths beyond the boundary needed for the proof. Both reach 
 [Note 154](notes/154-terminal.md) · [Updated replay](checks/terminal.js) · [Forward audit](notes/154-forward-audit.md)
 
 The 30 candidates have 120 to 165 exponent-one steps through the first eligible boundary. A violation would need at least 187. The modular screen can therefore be closed directly by counting those steps. This conclusion concerns only the surviving inputs under the stated pruning assumptions.
+
+## 2027-01-01 · 16:28 Toronto · Separating infinite mixtures of affine starting rules
+
+[Proof and limitations](notes/157-mixtures.md) · [Exact checks](checks/mixtures.js)
+
+An auxiliary path between two odd counts bounds the loss from each competing path by a constant. The random-bit argument isolates a coefficient even for an infinite absolutely summable list, giving strict separation in the limiting distance between formulas. Using the fixed-pair law of paper 355 and the density reduction, any counterexample would force observable disagreement between any two distinct fixed mixtures of success tests. The finite checks covered 1,476 forced pairs, 32,768 continuations and 1,024 merger gaps. The required identity for the success label is missing.
