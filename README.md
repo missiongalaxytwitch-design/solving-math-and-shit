@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**An exact test for one starting number**](collatz/notes/008-individual.md)
+
+Two starts, 1,816,254,975 and 1,343,856,639, meet at 19,637,702,651. It takes them 14 and 31 shortcut steps. We can certify when the first meeting happens if the smaller start gets up to eleven extra odd steps. A route with more odd steps could still reach an earlier point.
+
+The new test applies to a family of patterns beginning with a long run of odd inputs. It agreed with 868 direct searches. The [companion proof](collatz/notes/007-surplus.md) finds the exact cost at which a different type of visitor can first appear. We also show [why these tests alone cannot settle Collatz](collatz/notes/008-individual.md#6-what-still-fails).
+
+[Run the individual tests](collatz/checks/visitors.py) · [Replay the sharp examples](collatz/checks/surplus.py)
+
+### Earlier results
+
 [**Which patterns force a meeting after the first even step?**](collatz/notes/005-patterns.md)
 
 After an opening run of odd inputs, we can test which patterns guarantee a meeting with a smaller orbit. Our working argument applies when the run is at least three times the number of subsequent even inputs in the pattern. If the pattern passes without forcing a meeting, **more than 36.7%** of its starts avoid smaller visitors through the end of that pattern. The smaller starts get unlimited time.
@@ -20,8 +30,6 @@ After an opening run of odd inputs, we can test which patterns guarantee a meeti
 [**A shorter opening run still suffices**](collatz/notes/006-cycle.md)
 
 The two starts that break a naive extension are just four apart. Their paths point to a constraint on the competing pattern. Using that constraint, we can shorten the required opening run by an amount that grows with the number of even inputs. [Check the threshold](collatz/checks/threshold.py).
-
-### Earlier results
 
 [**How often is the first meeting at step three?**](collatz/notes/004-third.md)
 

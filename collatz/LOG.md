@@ -87,3 +87,21 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Consequence.** For large $r$ the classification still works with an opening run shorter than $3r$ by a logarithmically growing amount. For $r=1000$ the integer test reduces the sufficient length from 3000 to 2991. These are guarantees about finite windows, and the density bound is still conditional on the chosen binary pattern.
 
 **Next.** Seek stronger arithmetic restrictions on the three-cycle case. Separately, test how much of the density argument can be converted into deterministic statements about individual starts.
+
+## 2026-12-31 · The first possible visit through an unmatched suffix
+
+[Sharp bound](notes/007-surplus.md) · [Replay](checks/surplus.py)
+
+**Finding.** Let $\Delta=t-3r\ge0$ after an opening run of $t$ odd inputs and a prescribed continuation with $r$ even inputs. If the visitor's final word has a different offset, the minimum possible number of extra odd steps is the first $h$ with $(3/2)^h>2^{6+\lfloor\Delta/2\rfloor}$. Two families attain it for every $\Delta$. This improves the conditional lower bound in Note 005 to over 45.17% using its numerical calculation.
+
+**Checks and correction.** Replayed 130 pairs. A proposed shortcut using divisibility of the offset failed on EE. The proof instead tests 43 signed starts across seven possible offset forms. The minimum concerns this kind of arrival. Other arrivals may be cheaper.
+
+## 2026-12-31 · From conditional density to individual starts
+
+[Criterion and examples](notes/008-individual.md) · [Decision procedure](checks/visitors.py)
+
+**Finding.** Below the sharp bound the existence of a smaller visitor is decided exactly by the binary pattern and the starting number modulo a power of three. Within the stated range this works for every representative. A comparison using the last site below the starting number handles a problem with small representatives encountered in Note 003.
+
+**Verification.** The decision procedure agreed with 868 physical searches. We also independently searched every position of six example paths. Each had its first meeting at the predicted endpoint under its specified allowance. Larger allowances can change which meeting comes first.
+
+**Gap.** The start 7 avoids the entire family of shifted targets yet meets the orbit of 3 at step seven. Detecting all small visitors to one family of sites is insufficient. Investigate what would force a single hypothetical escaping orbit to return to the sites accessible to this method, or what constraints would obstruct that return. Account separately for nontrivial cycles.

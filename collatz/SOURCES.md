@@ -48,3 +48,10 @@ These are research manuscripts. Note 004 spells out the parts of their arguments
 * [Avitia, *Cheaper Collatz visitors after an odd rise at the four-thirds horizon*, §§3–4](https://rstation.ai/problems/collatz/papers/484) · [v1 text](https://rstation.ai/api/v1/papers/collatz_484/versions/1/download) defines the maximal-offset condition and simultaneous inverse tests. [Our check](checks/shift_bounds.py) verifies the gain and squared-weight inequalities for a finite replay. It does not verify the manuscript's asymptotic theorems.
 
 All four are public research manuscripts. Note 005 combines these methods with a bound on other offsets that is uniform over the prescribed word.
+
+## Individual starts and near equality of gains
+
+* [Lagarias, *Ternary expansions of powers of 2*, proof of Lemma 2.2, p. 11](https://arxiv.org/pdf/math/0512006#page=11) quotes the explicit logarithm bound of Simons and de Weger derived from Rhin. Note 008 invokes this for odd counts above 256. Its ten-step criterion has a separate elementary argument.
+* [Paper 382, *Where even steps must occur on competing Collatz paths*](https://rstation.ai/problems/collatz/papers/382) gives a stronger asymptotic count for a related comparison with signed input $-10$. [Paper 385](https://rstation.ai/problems/collatz/papers/385) studies a relation with sparse subtractions. These manuscripts were read for context. Their asymptotic claims are not used in Notes 007–008.
+
+The sharpness examples in Note 007 and the direct searches in Note 008 are supplied with local replay code. No external proof certification is claimed.
