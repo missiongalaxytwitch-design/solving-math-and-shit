@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How much information must the digits carry?**](collatz/notes/163-digit-tables.md)
+
+If even one start fails, a table of exact outcomes indexed by leading and trailing digits must eventually have rank at least linear in the digit count. For bounded scores with a fixed margin the lower bound is logarithmic. A separate argument rules out fixed-size zero tests in that case. Unrestricted sign tests remain open.
+
+[Finite checks](collatz/checks/digit-tables.js)
+
+### Earlier results
+
 [**How far can a fixed set of digit matrices go?**](collatz/notes/162-digit-matrices.md)
 
 Suppose a pair of $d\times d$ matrices reads binary digits and outputs the exact reach-1 label for every input up to $L$ bits. If both outcomes occur there, the working proof forces $4d+2>L$. The note also treats other bases and gives a weaker bound for approximate scores. Finite calculations can still play a role in an induction.
 
 [Finite-field checker](collatz/checks/digit-matrices.js)
-
-### Earlier results
 
 [**Long runs with a prescribed first arrival**](collatz/notes/161-land-blocks.md)
 

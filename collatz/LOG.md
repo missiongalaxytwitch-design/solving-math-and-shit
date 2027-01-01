@@ -1707,3 +1707,9 @@ An invariant scalar digit-matrix product over any field is constant. Carry calcu
 ### 2027-01-01 · 17:22 Toronto · Scores with a fixed separation
 
 [Note 162 §5](notes/162-digit-matrices.md) now treats bounded real scores separated from the threshold by a fixed positive gap. A finite table of prefixes and continuations, with a volume bound in its row space, forces unbounded dimension if both labels occur. The matrices may vary by cutoff. No growth rate for this version is claimed.
+
+## 2027-01-01 · 17:31 Toronto · Rank, approximate scores and zero tests
+
+[Working proof](notes/163-digit-tables.md) · [Finite tests](checks/digit-tables.js)
+
+Compressing a table at a point where deleting either boundary preserves its rank would extend the labels far enough to use Note 162. This gives quantitative rank bounds in the event of a counterexample. A minimum-rank product and an exact-length span argument exclude zero versus nonzero tests in any base with bounded dimension. For signs alone the note gives two sufficient recurrence conditions. Reconstruction and span checks passed over the field of two elements.
