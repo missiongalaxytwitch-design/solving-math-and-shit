@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How much can smaller visitors overlap?**](collatz/notes/136-overlap.md)
+
+Several starting numbers can join the same trajectory. We bound how much counting their routes separately can overstate the chance of finding a smaller start. The improvement applies even when the meeting is very early.
+
+[Read the argument](collatz/notes/136-overlap.md) · [Run the checks](collatz/checks/overlap.js)
+
+### Earlier results
+
 [**How many times must a cycle turn uphill?**](collatz/notes/135-minima.md)
 
 Assuming the published verification below $2^{71}$, any extra loop of at most a quintillion ordinary steps would have to turn uphill at least **8,469 times**. At shorter lengths the restrictions can be much stronger. The calculation does not rule out such loops.
 
 [Read the argument](collatz/notes/135-minima.md) · [See all 52 cutoffs](collatz/data/minima.csv) · [Run the calculation](collatz/checks/minima.js)
-
-### Earlier results
 
 [**Recognizing repeated visits at every site of a cycle**](collatz/notes/134-reverse-laps.md)
 

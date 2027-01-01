@@ -1411,3 +1411,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Two implementations agreed on all 1,480,593 search nodes by depth. Integer bounds on the logarithms certify the 52 rows, with both strict cutoffs and the four integers needed for each argument. We did not recompute the underlying verification range.
 
 **Gap.** These bounds weaken for longer periods. Next, examine whether alternative ancestors can force a larger deficit across several successive minima.
+
+## 2027-01-01 · 13:16 Toronto · Overlap in short intervals
+
+[Argument](notes/136-overlap.md) · [Checker](checks/overlap.js)
+
+**Result.** For any interval $I$ of normalized cut heights in Note 130, $S(I)\ll (1+|I|)^{0.909}p_{R,t}$ when the preliminary test fails. This gives $S\ll b^{0.826281}p_{R,t}$ at nonperiodic targets. The proof chooses a representative with a long odd continuation after the target. A collective bound applies to all hypothetical escapes.
+
+**Checks.** The maximum correction passed 1,092 recurrence comparisons. The interval and continuation tests passed on 2,277 prefixes. Separate review checked the representative choice and periodic correction.
+
+**Gap.** The constants are ineffective. The bound still permits escape. Separately, an attempt to replace the coefficient $1/2$ in Note 135 by $7/15$ using ancestor gains through 12 odd inverses stopped after 2,200,000 visits to the search tree. The full search was not exhausted and no improvement is inferred. Next, examine what bounded ancestor tests can miss.
