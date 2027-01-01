@@ -15,7 +15,7 @@ The first research checkpoint is **31 March 2027**.
 
 | Question | What we can show | What would move us forward |
 |---|---|---|
-| Can a path get stuck in another loop? | [52 length cutoffs](collatz/notes/135-minima.md) restrict how often it would have to turn uphill, given an external verification range. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path get stuck in another loop? | [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
 | Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [An overlap bound](collatz/notes/136-overlap.md) controls the effect of counting several routes to one target. | Rule out this pattern of rare meetings at every possible starting value. |
 | Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
 
@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**A stronger bound on the number of uphill turns**](collatz/notes/138-affine-minima.md)
+
+Assuming the published verification below $2^{71}$, any extra cycle of at most a quintillion ordinary steps needs **at least 9,074 local minima**, up from 8,469 in Note 135. A new calculation finishes the search left open in the entry for Note 136. The table gives stronger restrictions at shorter lengths.
+
+[Read the argument](collatz/notes/138-affine-minima.md) · [All 52 cutoffs](collatz/data/affine-minima.csv) · [Run the calculation](collatz/checks/affine-minima.js)
+
+### Earlier results
+
 [**A limit of tests for small predecessors**](collatz/notes/137-local-barrier.md)
 
 After 105,064 shortcut steps, one whole-number path returns to its starting remainder modulo 455. It ends at a different number. A separate family closes exactly on fractions. Together they show where a strategy for excluding loops needs more information.
 
 [Read the proof](collatz/notes/137-local-barrier.md) · [Run the examples](collatz/checks/local-barrier.js)
-
-### Earlier results
 
 [**How much can smaller visitors overlap?**](collatz/notes/136-overlap.md)
 

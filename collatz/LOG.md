@@ -1431,3 +1431,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Six single-pair and one mixed rational cycle, plus two integer segments. Direct inverse searches used an algebraic cutoff for the infinite tails. Separate review checked the modulus and primitive-period construction. A five-pair trial exceeded the allowed drop.
 
 **Gap.** No integer cycle was found. The examples point to a joint test of integer size and exact closure that retains constraints from earlier pairs. On the escape side, the interval estimate in Note 136 leaves open how concentrated normalized arrivals can be.
+
+## 2027-01-01 · 13:33 Toronto · Completing the seven-fifteenths search
+
+[Proof](notes/138-affine-minima.md) · [Checker](checks/affine-minima.js) · [Table](data/affine-minima.csv)
+
+**Conditional result.** With the published verification below $F=2^{71}$, the logarithmic correction per local minimum in an extra cycle averages less than $7/(15F)$. The earlier bound was $1/(2F)$. A prefix test on 18 consecutive runs also bounds the contribution from a finite segment. The search tracks the additive part of the affine formula without carrying all previous minima.
+
+**Checks.** Direct parity splitting exhausted 37,038,720 nodes at a slightly stricter threshold. A search using extra predecessor tests also finished at $7/15$. Separate logarithm bounds verified all 52 cutoffs. We did not recompute the external verification range.
+
+**Gap.** This does not exclude an arbitrarily long cycle. Next, examine the concentration of near-extremal pairs of rises using the scarcity of possible parity words. The separate problem of escape remains open.
