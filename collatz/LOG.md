@@ -1301,3 +1301,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Verified all 59,049 ternary classes for the depth-15 inverse calculation in two ways. Bounded the survival constant by a 1,024-step exact walk. A separate review checked the error estimates in the moment split.
 
 **Gap.** The shape of the nonzero part alone does not identify failures. Next, bound how much a first failure could depress the frequency using restrictions on the smallest unresolved start.
+
+## 2027-01-01 · 11:57 Toronto · Two minima before the first exit
+
+[Proof](notes/125-barriers.md) · [Checks](checks/barriers.js)
+
+**Result.** If every start below $R$ succeeds within ceiling $X\ge R^5$, the missing head mass is $O(R^{-\kappa}(1+\log_2 R)^{0.26})$, with $\kappa=0.050044\ldots$. At the earlier of two tilted minima, count nearby arrivals together and distant arrivals in separate parity blocks. A path that never leaves and never succeeds is included.
+
+**Checks.** Independently reviewed both cuts. Certified the two logarithmic exponents with integer intervals. Tested the order of the minima and strict cell identities at seven finite ceilings using larger comparison tilts.
+
+**Gap.** Even this bound allows a positive density if a first failure exists. Next, look for additional restrictions on a start that stays first across every larger ceiling.

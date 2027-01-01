@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What the smallest unresolved start tells us**](collatz/notes/125-barriers.md)
+
+Suppose all starts below a given number reach 1 without leaving the search range. Two checkpoints on the remaining paths give a stronger upper bound on the missing weight. A permanent failure would still fit between the upper and lower bounds.
+
+[Read the proof](collatz/notes/125-barriers.md) · [Run the checks](collatz/checks/barriers.js)
+
+### Earlier results
+
 [**Why the score falls twice as often as it rises**](collatz/notes/124-jump-law.md)
 
 The ratio of decreases to increases tends to two even if there are failed orbits. The frequency of changes is more revealing. We calculate an upper bound on its limit from an independent walk and identify exactly where the unknown success density enters.
 
 [Read the proof](collatz/notes/124-jump-law.md) · [Run the checks](collatz/checks/jump-law.js)
-
-### Earlier results
 
 [**Which jumps count delayed arrivals?**](collatz/notes/123-jumps.md)
 
