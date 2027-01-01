@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Exact sign tests without the separated-scales assumption**](collatz/notes/167-scale-ladder.md)
+
+If even one start fails, no fixed finite set of real digit matrices can classify all starts correctly by the sign of the output. The working proof covers every integer base. It also gives a size bound when the matrices change with input length. We still lack a small classifier or a counterexample.
+
+[Checks](collatz/checks/scale-ladder.js) · [Earlier conditional result allowing errors](collatz/notes/166-separated-columns.md)
+
+### Earlier results
+
 [**A sign test that can make mistakes**](collatz/notes/166-separated-columns.md)
 
 If Collatz has a counterexample, a conditional argument forces the matrix dimension to grow at least linearly in the number of digits, even with a small fixed error allowance. The proof uses a manuscript estimate about pairs of paths starting at different scales. The estimate has not been independently established here.
 
 [Checks using visits to 5](collatz/checks/separated-columns.js) · [Two-dimensional proof without that estimate](collatz/notes/165-two-coordinates.md)
-
-### Earlier results
 
 [**Two coordinates and a sign test**](collatz/notes/165-two-coordinates.md)
 

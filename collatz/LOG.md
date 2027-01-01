@@ -1737,3 +1737,9 @@ For a binary orbit label with intermediate density, the separated-scales input l
 [Sharper bound and exact recurrence](notes/164a-pair-deadlines.md) · [Integer checks](checks/pair-delay.py)
 
 Telescoping the signed difference gives a new deterministic upper bound for first counted mergers, with a quadratic coefficient of half the base-two logarithm of three. A genuinely quadratic delay requires a count gap of order the odd budget. The complete recurrence on signed differences obtains exact maxima up to budget 18, reaching 112 shortcuts there. The uncompressed low-bit search independently agreed through 11, and all 18 maximizing positive pairs were replayed on both clocks. The upper and lower asymptotic bounds remain separated. No result about universal convergence follows.
+
+## 2027-01-01 · 17:50 Toronto · Removing the external two-path estimate for exact signs
+
+[Working proof](notes/167-scale-ladder.md) · [Checks](checks/scale-ladder.js)
+
+For nonconstant invariant labels, a compression of all sufficiently large digit tables would force column agreement precise enough to compare labels across scales. Summable errors give a binary limiting profile. Rotation by the logarithm of three forces that profile to be constant, contradicting the lower supply of both labels in Note 106. The proof uses Notes 106, 157 and 158. Compared with Note 166 it loses a logarithmic factor, a guarantee at each individual length and the fixed error allowance. The same obstruction applies to visits to 5 regardless of universal convergence.
