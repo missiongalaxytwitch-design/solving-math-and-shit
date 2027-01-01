@@ -291,3 +291,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The script verifies two rational fits, a pair of parallel edges where cancellation fails, both valuation formulas through exponent 2,048, binary cubes through dimension 10 and all three outcomes of inserting edges in a 101-vertex test graph.
 
 **Open.** No step forces a hypothetical counterexample to have many equal sums. The bound alone may be trivial for sums polynomial in $N$. Can the two parity sequences help in that range?
+
+## 2027-01-01 · 01:26 Toronto · Two parity sequences with a fixed sum
+
+[Working proofs](notes/025-parity.md) · [Integer certificate](checks/parity.cs)
+
+**Finding.** Take $D$ consecutive integers and a prescribed total $S$. At most $9D^{0.9038}$ positive pairs $(x,S-x)$ with $x$ in that interval can both stay at or above their own starting values throughout the first $\lceil\log_2 D\rceil$ shortcut steps.
+
+**Orbit pairs.** For two specified simple trajectories the count of pairs in the same interval is $O(D^{0.9261})$ without a survival condition. Assuming the visit estimate of Plasma L15440 gives $O(D^{0.90487})$. The latter dependency is a research manuscript whose full proof has not been audited here.
+
+**Checks.** The integer program constructs a positive vector and independently evaluates both possible lifts for each of 8,388,608 states. The largest weighted ratio is at most 3.452463. The program checks the exponent inequalities without floating point.
+
+**Open.** Even one start that never drops could matter. Can we use the relation between both outputs after several steps to limit the remaining pairs?

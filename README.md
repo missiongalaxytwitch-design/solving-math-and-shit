@@ -11,6 +11,18 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Two starting numbers that add to the same total**](collatz/notes/025-parity.md)
+
+Pick a total and pair each positive integer with the number needed to reach it. How often can both numbers avoid dropping below their respective starting values for many steps?
+
+For example, in any interval of $2^{100}$ consecutive integers, fewer than 1.2% of the entries can form such a pair of positive numbers for the first 100 shortcut steps. The code checks 8,388,608 cases in the arithmetic behind the general bound.
+
+A second estimate counts pairs of values on two trajectories. The note separates the self-contained argument from a sharper estimate that relies on a recent manuscript.
+
+[Read the bounds and assumptions](collatz/notes/025-parity.md#1-two-questions-about-the-same-pairs) · [Run the certificate](collatz/checks/parity.cs)
+
+### Earlier results
+
 [**How often can one sum occur along a Collatz path?**](collatz/notes/024-blocks.md)
 
 Choose a total and mark every value whose partner appears somewhere on the path. Counting the matches between every two short stretches gave a quadratic bound in the number of stretches. The working proof now counts all the matches together, bringing that bound down to near-linear.
@@ -18,8 +30,6 @@ Choose a total and mark every value whose partner appears somewhere on the path.
 For example, if a path has $N$ distinct states and the total is at least $2^{\sqrt N}$, at most $O(\sqrt N\,\log^2(2N))$ values can have partners. This still allows a path to avoid 1.
 
 [Read the proof](collatz/notes/024-blocks.md#1-result) · [Run the exact checks](collatz/checks/blocks.py)
-
-### Earlier results
 
 [**One sum, two windows, at most three matches**](collatz/notes/023-multiplicity.md)
 
