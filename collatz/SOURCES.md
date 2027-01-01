@@ -31,3 +31,11 @@ The links below are public research manuscripts. Their status differs from a pee
 * [*Sharp time and height bounds for tripling comparisons*, §3](https://rstation.ai/problems/collatz/papers/228/v1) uses signed affine words and compares orbits with those of 0 and 1.
 * [Long, *Sharp reciprocal antichain bounds*](https://hexagonmath.org/pdf/2612.09277v1) and [*An obstruction to splitting-cost bounds*](https://hexagonmath.org/pdf/2612.09278v1) distinguish finite records from true minima of infinite tails. The second preprint constructs long finite paths defeating a proposed uniform estimate. It does not construct a divergent positive orbit.
 * [Plasma AI, research map updated 26 December](https://github.com/plasma-ai/collatz/blob/main/wiki/research/frontiers.md) indexes open routes and the verification status of individual claims. Use the precise source statements before importing any of them.
+
+## Unlimited visitor time
+
+* [Paper 178, Proposition 1 and Theorem 4](https://rstation.ai/problems/collatz/papers/178/v1) supplies the reference interval for first meetings at time three, the inverse-word bound and the negative reference paths used in Note 004.
+* [Paper 229, §5](https://rstation.ai/problems/collatz/papers/229) bounds the number of sites reachable late from a bounded interval. This justifies taking the limit over visitor clocks.
+* [Paper 337, §§2–3](https://rstation.ai/problems/collatz/papers/337) gives the simple-path reciprocal sum and weighted summability technique for another pattern. We apply it to an uninterrupted odd ascent.
+
+These are research manuscripts. Note 004 spells out the parts of their arguments used in our calculation.

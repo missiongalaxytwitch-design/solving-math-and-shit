@@ -11,6 +11,12 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**How often is the first meeting at step three?**](collatz/notes/004-third.md)
+
+We get a working bound of **1.051 to 6.837 per million starts** for the first meeting with any smaller orbit to occur at the third shortcut step. The smaller orbit may take arbitrarily many steps. The note gives the argument and [a reproducible arithmetic check](collatz/checks/third.py). It also bounds contributions from later positions on an uninterrupted odd run. The bounds await external review.
+
+### Earlier results
+
 [**How soon can a smaller orbit join an initial odd run?**](collatz/notes/001-ascent.md)
 
 95 and 121 both land at 182. The path from 95 uses five odd inputs, the path from 121 only one. We show why a difference of four is the minimum for this kind of entry, and how the bound depends on divisibility by 3. We also give a finite test for an infinite family of possible starts. The limitation is that it proves a meeting exists for **some** starts in a class.

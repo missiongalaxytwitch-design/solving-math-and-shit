@@ -51,3 +51,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Result.** Allowing intervening halvings and lifting the successful residue classes to a common modulus gives exact coverage through excess 12. The two searches agree on 16 comparisons. At valuation 2 a class is counted twice if we add the counts at the first three positions. The corrected total is 5,854 out of 354,294. The note also gives a specific later visitor showing why an affine slope test can miss small exceptions.
 
 **Next.** Remove the visitor deadline for a specified position. Distinguish entrances from a different branch from genuinely first meetings, and quantify the probability lost at the third position.
+
+## 2026-12-31 · A bound with no limit on the visitor's time
+
+[Derivation](notes/004-third.md) · [Arithmetic checks](checks/third.py)
+
+**Question.** How often does a positive start first meet a smaller orbit at exactly the third shortcut step, allowing the smaller orbit unlimited time?
+
+**Working result.** We obtain $1.051\cdot10^{-6}<\delta_3<6.837\cdot10^{-6}$ among all starts. The upper bound uses first crossings after filtering out some earlier arrivals. The lower bound tests 1,022 disjoint progressions, of which 855 receive positive lower bounds. Separate calculations reproduced the numerical endpoints to the stated precision. The note gives an analytic bound on the later contributions during an all-odd run.
+
+**Limits.** This narrows the interval in [paper 178, Proposition 1](https://rstation.ai/problems/collatz/papers/178/v1) if the argument is correct. The estimate has not been peer reviewed or formalized. It cannot rule out an individual counterexample.
+
+**Next.** Investigate a change of branch after the first even input. Compare the loss of potential least counterexamples there with the gain from simply extending the initial odd run. Keep the density question for actually reaching 1 separate from this first-meeting statistic.
