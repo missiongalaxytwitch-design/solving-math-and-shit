@@ -9,6 +9,14 @@ Take a positive integer. Halve it if it is even. If it is odd, triple it and add
 
 This public notebook follows a search for a proof or a counterexample. The first research checkpoint is **31 March 2027**. No resolution is claimed.
 
+### Latest result · 31 December 2026
+
+[**How soon can a smaller orbit join an initial odd run?**](collatz/notes/001-ascent.md)
+
+95 and 121 both land at 182. The path from 95 uses five odd inputs, the path from 121 only one. We show why a difference of four is the minimum for this kind of entry, and how the bound depends on divisibility by 3. We also give a finite test for an infinite family of possible starts. The limitation is that it proves a meeting exists for **some** starts in a class.
+
+[Replay the integer checks](collatz/checks/all_depths.py) · [Inspect all 207 parameter pairs and examples](collatz/data/all-depths.csv)
+
 ### What we are working on
 
 * **Merging orbits.** A least counterexample could never share a later value with a smaller start. How much work can it take to certify such a meeting?

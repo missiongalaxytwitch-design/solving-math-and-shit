@@ -21,3 +21,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Prior work check.** The opening run of odd inputs is a particularly difficult part of a path to intercept. We independently obtained a count bound and found the corresponding earlier argument in [Lemma 2 of this manuscript](https://rstation.ai/problems/collatz/papers/177/v1). We make no priority claim for that bound.
 
 **Next question.** How many additional odd steps are unavoidable after the two backward paths in that argument cease to match? Test the inequality with exact integer arithmetic and search for equality examples. A bound during the opening run alone cannot establish universal convergence.
+
+## 2026-12-31 · Even entry into an odd run
+
+[Working proof](notes/001-ascent.md) · [Enumeration](checks/all_depths.py) · [Witness data](data/all-depths.csv)
+
+**Argument.** Fix step $k$ of an initial run of odd shortcut inputs. Require a smaller visitor to arrive at that step's output via an even input. With $b=\nu_3(n)$, the visitor needs at least $k+b+4$ odd departures, improved to $k+b+5$ when $b>0$. Both bounds are attained. The proof adapts prior work on competing paths, particularly [paper 230](https://rstation.ai/problems/collatz/papers/230).
+
+**Computation.** Through excess 20 we get 207 feasible pairs $(b,k)$ with no cap on either parameter. Two search orders agreed on their overlapping box. All 207 explicit visitors were checked by direct iteration.
+
+**Failed extrapolation.** For excess at most 9 the largest possible $b$ is 7. At 10 it jumps to 38. The 66-step segment from 27 to 5 explains the jump. A trend in small cases is unreliable here.
+
+**Next.** Retain the actual residue classes of starting values. Determine how often a minimum-cost visitor exists, and what happens when a visitor has even steps before its final string of odd steps.
