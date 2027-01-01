@@ -775,3 +775,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Checked the exponents by integer cross multiplication. With height caps 300,000 and 1,048,576 the changes between the chosen scales occupied 3,286 and 10,478 cells, below the respective sums 5,590 and 17,996 over intervening doublings. These test the local estimates only.
 
 **Gap.** A matching obstruction to that many disagreements is missing. A useful next test is how much of the effect can persist when the height cap is raised while holding the start interval fixed.
+
+## 2027-01-01 · 06:09 Toronto · First exits and shared peaks
+
+[Proof and tables](notes/073-ceilings.md) · [Checks](checks/ceilings.js)
+
+**Result.** Group starts by first exit from a height cap or by their eventual cycle inside it. Every cut separating two classes with small representatives has many directed comparisons in both directions by Note 072. This also forces many paths sharing no comparisons, separately for each direction. The same argument applies after merging classes by their eventual peaks.
+
+**Checks.** Replayed all 133,328 pairs in a fixed band with cached peaks and direct iteration. All reached 1. Among them 603 pairs crossed the starting cap at different values but ultimately reached the same high peak. Another 4,113 only showed a difference for some higher cap.
+
+**Gap.** The count of disagreements dropped in the sample as caps increased, yet individual pairs entered as well as left the set. We need an upper bound that accounts for newly appearing disagreements.

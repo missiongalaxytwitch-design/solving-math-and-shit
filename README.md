@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which high excursions are really distinct?**](collatz/notes/073-ceilings.md)
+
+49,151 and its triple both reach 1. Raise the height cap and the pair goes from two apparent failures to one, then to none. We tracked 133,328 pairs and proved a constraint on the exact first value at which an orbit crosses a cap.
+
+[Read the proof and experiment](collatz/notes/073-ceilings.md) · [Reproduce the counts](collatz/checks/ceilings.js)
+
+### Earlier results
+
 [**Comparing a coloring at two different scales**](collatz/notes/072-scales.md)
 
 If one number never reaches 1, how many numbers must have a different fate from their triples? Comparing two scales improves our lower bound in both directions. The proof separates the estimate using published results from the stronger one using recent preprints.
 
 [Read the proof](collatz/notes/072-scales.md) · [Run the checks](collatz/checks/scales.js)
-
-### Earlier results
 
 [**Counting disagreements by a circle rotation**](collatz/notes/071-rotation.md)
 
