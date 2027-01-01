@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Two coordinates and a sign test**](collatz/notes/165-two-coordinates.md)
+
+A fixed pair of real two-dimensional matrices reading binary digits cannot distinguish Collatz components by the sign of a nonzero score. The proof allows arbitrarily small scores. A classification in this form for visits to 1 would imply universal convergence.
+
+[Arithmetic checks](collatz/checks/two-coordinates.js)
+
+### Earlier results
+
 [**How long can neighbors stay apart?**](collatz/notes/164-slow-mergers.md)
 
 Even adjacent starts can take at least $J\log_2 J-J\log_2\log_2 J-O(J)$ shortcut steps to meet with equal counts of $J$ odd moves. A bound proportional to $J$ would miss some pairs. The known upper bound here is quadratic.
 
 [Certificate and direct replay](collatz/checks/slow-mergers.py) · [Upper bound](collatz/notes/161a-merger-census.md)
-
-### Earlier results
 
 [**How much information must the digits carry?**](collatz/notes/163-digit-tables.md)
 

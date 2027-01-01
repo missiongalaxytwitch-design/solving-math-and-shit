@@ -1719,3 +1719,9 @@ Compressing a table at a point where deleting either boundary preserves its rank
 [Construction](notes/164-slow-mergers.md) · [Integer certificate](checks/slow-mergers.py)
 
 A delay in the relative positions of two adjacent paths repeats for as many rounds as desired. At each sufficiently large exact odd count $J$ the first counted meeting can take order $J\log J$ steps or more. The certificate covers 19,683 differences. Three ordinary and shortcut replays agreed with the predicted dates.
+
+## 2027-01-01 · 17:38 Toronto · Strict signs in two dimensions
+
+[Working proof](notes/165-two-coordinates.md) · [Checks](checks/two-coordinates.js)
+
+The two-dimensional argument uses an invariant cone when there is no common invariant line and affine maps when there is one. It does not require uniform separation from zero. The proof concerns a single representation across all lengths.
