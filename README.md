@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Four windows can cancel without matching in pairs**](collatz/notes/021-four.md)
+
+On the path from 27, four stretches starting at steps 8, 23, 39 and 60 have different odd and even patterns. Their four additive terms cancel exactly when we subtract one pair of results from the other.
+
+We give a bound on how long this cancellation can persist under specified conditions. It works even when the path falls very low. Exact equalities of pair sums are one reason the argument can lose information.
+
+[See the example on one path](collatz/notes/021-four.md#3-four-windows-on-one-path) · [Reproduce the checks](collatz/checks/four.py)
+
+### Earlier results
+
 [**Deep drops must also resist repeated blocks**](collatz/notes/020-hybrid.md)
 
 Could all the deep drops from the previous result consist of the same few short patterns? Under the same assumptions we can now count gaps that pass two tests at once. They fall far below the old record, and even the best split of their middle into a fixed number of blocks needs many letters after duplicates are removed.
@@ -18,8 +28,6 @@ Could all the deep drops from the previous result consist of the same few short 
 A December 26 manuscript gives a sharper estimate while the path stays high. The new argument shows how to restart when the path falls too low for that estimate. We still have no reason that forces every possible escape to meet the growth and spacing assumptions.
 
 [Read the bounds](collatz/notes/020-hybrid.md#1-definitions-and-result) · [Check the 30 examples](collatz/data/hybrid.csv)
-
-### Earlier results
 
 [**When rare breaks force deep drops**](collatz/notes/019-drops.md)
 

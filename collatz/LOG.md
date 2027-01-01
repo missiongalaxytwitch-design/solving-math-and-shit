@@ -249,3 +249,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Method and checks.** The coefficient-one argument in Plasma L15351(b) improves the estimate in Note 018 on high intervals. We retain the endpoint valuation, and use two ways of restarting across a low trough. Of 14,927 sampled record pairs, we computed the exact dictionary lengths at caps one through four for all 30 with positive adjusted loss.
 
 **Open.** Can we charge each distinct piece just once across the entire low excursion? We have a bound for its recovery and still lack one accounting for the whole interval in the same way.
+
+## 2027-01-01 · 00:50 Toronto · Four-window cancellations
+
+[Working proof](notes/021-four.md) · [Code](checks/four.py)
+
+**Finding.** A two-window subtraction already appears in rStation 276 and Plasma L16099. We developed a signed version for several windows, retaining the endpoint divisibility terms and tracking the loss at exact intermediate zeros. The four-window version allows all four parity words to differ. For equal odd counts per block and boundedly many exceptions, cancellation with unequal pair sums at every boundary can occupy at most a limiting share $1-\log_3 2$ of elapsed time through the latest window end on one path, under the starting-date condition in §3.
+
+**Checks.** Four disjoint windows on the trajectory from 27 give the shortest example with unequal odd counts in some columns. A census through length ten finds 347,510 equalities at length ten alone. We also checked 4,096 six-block strings and repeated the four-letter example through 4,096 steps.
+
+**Open.** The comparison requires aligned odd counts and does not force enough cancelling intervals on a general escape. Exact equalities of pair sums remove part of the estimate. Determine when they can persist on a single orbit.
