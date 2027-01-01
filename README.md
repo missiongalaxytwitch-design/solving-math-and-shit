@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A limit of tests for small predecessors**](collatz/notes/137-local-barrier.md)
+
+We constructed a whole-number path that passes 105,064 shortcut steps and returns to the same remainder modulo 455. It ends at a different number. A separate family closes exactly on fractions. Together they show where a strategy for excluding loops needs more information.
+
+[Read the proof](collatz/notes/137-local-barrier.md) · [Run the examples](collatz/checks/local-barrier.js)
+
+### Earlier results
+
 [**How much can smaller visitors overlap?**](collatz/notes/136-overlap.md)
 
 Several starting numbers can join the same trajectory. We bound how much counting their routes separately can overstate the chance of finding a smaller start. The improvement applies even when the meeting is very early.
 
 [Read the argument](collatz/notes/136-overlap.md) · [Run the checks](collatz/checks/overlap.js)
-
-### Earlier results
 
 [**How many times must a cycle turn uphill?**](collatz/notes/135-minima.md)
 

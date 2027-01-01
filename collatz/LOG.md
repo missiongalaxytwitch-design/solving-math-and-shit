@@ -1421,3 +1421,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The maximum correction passed 1,092 recurrence comparisons. The interval and continuation tests passed on 2,277 prefixes. Separate review checked the representative choice and periodic correction.
 
 **Gap.** The constants are ineffective. The bound still permits escape. Separately, an attempt to replace the coefficient $1/2$ in Note 135 by $7/15$ using ancestor gains through 12 odd inverses stopped after 2,200,000 visits to the search tree. The full search was not exhausted and no improvement is inferred. Next, examine what bounded ancestor tests can miss.
+
+## 2027-01-01 · 13:22 Toronto · What bounded predecessor tests miss
+
+[Argument](notes/137-local-barrier.md) · [Checks](checks/local-barrier.js)
+
+**Result.** The $97/162$ coefficient is sharp for the two local hypotheses stated in the note, even with all predecessor tests of any fixed odd depth. The rational examples can have arbitrarily many local minima and denominators coprime to any prescribed modulus. Genuine integer segments of any fixed number of pairs can pass the same tests and close modulo the prescribed modulus while approaching the coefficient. The separate fixed-floor bound in Note 135 still stands.
+
+**Checks.** Six single-pair and one mixed rational cycle, plus two integer segments. Direct inverse searches used an algebraic cutoff for the infinite tails. Separate review checked the modulus and primitive-period construction. A five-pair trial exceeded the allowed drop.
+
+**Gap.** No integer cycle was found. The examples point to a joint test of integer size and exact closure that retains constraints from earlier pairs. On the escape side, the interval estimate in Note 136 leaves open how concentrated normalized arrivals can be.
