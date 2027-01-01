@@ -485,3 +485,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Separate review considered the strict-row error, late final segments, phase discrepancy and change of center. The finite script compared 24,576 paths and 245,760 image cases, and counted occupied dates in five windows. The analytic dependencies have not been independently certified here.
 
 **Gap.** Summation recovers the unnormalized mass $d(1)$. It gives no independent reason for this to equal one. How strong would an effective upper error estimate for the missing mass be?
+
+## 2027-01-01 · 03:33 Toronto · What density precision buys
+
+[Argument and assumptions](notes/044-heads.md) · [Finite sieve](checks/heads.js)
+
+**Result.** For an enumerable invariant set, membership and its total weight on tilted minima compute each other. The reciprocal-weight proof is elementary. The natural-density version uses Plasma's landing law. A component entropy similarly encodes the meeting relation, at a precision cost of $\log_2 N+O(1)$ bits to decide every pair through $N$.
+
+**Checks.** Enumerated 86 heads and 47 additional fixed labels divisible by three below $2^{26}$. All reach 1. Direct enumeration through $2^{20}-1$ agreed with the filtered head list. The precision bound for membership was separately reviewed. No numerical value of the analytic constants is asserted.
+
+**Gap.** We can enumerate positive visits. We cannot yet bound the remaining certifiable weight sharply enough. What does the directed graph on consecutive heads look like?

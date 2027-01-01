@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What a guaranteed density estimate would decide**](collatz/notes/044-heads.md)
+
+A conditional argument shows how one sufficiently accurate estimate of the fraction reaching 1 could settle membership for every start through a given bound. An elementary version uses a sum of reciprocal weights. A related result encodes which pairs of paths ever meet.
+
+The finite check reduces the starts below 67,108,864 to 133 fixed labels, all of which reach 1. This is a method check. There is still no upper estimate known here that settles the infinite problem.
+
+[Read the argument](collatz/notes/044-heads.md) · [Run the sieve](collatz/checks/heads.js)
+
+### Earlier results
+
 [**The fraction reaching 1 from a count of different arrival times**](collatz/notes/043-profile.md)
 
 Count the different times when starts in a short interval first reach 1. A conditional calculation gives an exact leading constant for this count in a central window. It also predicts how the group sizes vary and how to adjust for fixed binary digits.
@@ -18,8 +28,6 @@ Count the different times when starts in a short interval first reach 1. A condi
 The constant contains the unknown fraction of starts reaching 1. This gives a finite counting test in the limit. We still need to prove that its limiting value is the one required by Collatz.
 
 [Read the argument](collatz/notes/043-profile.md) · [Run the counting test](collatz/checks/profile.js)
-
-### Earlier results
 
 [**How many different times can a short interval take to reach 1?**](collatz/notes/042-times.md)
 
