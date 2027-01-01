@@ -315,3 +315,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** All 16,384 parity words of length 14, 255 equality examples and 954 terminal congruences with positive retained rise on the path from 27 through step 45.
 
 **Open.** Slow growth can make the asymptotic error dominate. Can the bound survive many scattered errors in a long repeating word?
+
+## 2027-01-01 · 01:41 Toronto · Following both outputs instead of one
+
+[Working proof](notes/027-projection.md) · [Exact comparisons](checks/projection.py) · [Parity certificate](checks/parity.cs)
+
+**Finding.** For an interval of $D$ consecutive integers the bound on pairs from Note 025 improves from $O(D^{0.9261})$ to $O(D^{0.91584})$. Assuming the visit estimate from Plasma L15440 improves the exponent to $0.90437$. If the totals can vary over $\lceil D^{1/50}\rceil$ integers, a matching in two intervals of length $D$ has size $O(D^{0.92609})$ without that external assumption.
+
+**Method and checks.** Preserve the relation between the two outputs as an interval of possible sums. A lower bound at every prefix keeps this interval narrow through repeated steps. Exact comparisons give contradictions in nine, five and eight rounds respectively for hypothetical sufficiently large matchings. The programs verify the parity vector and 18,507 small examples of the projection formulas.
+
+**Open.** No argument yet forces an escaping path to contain large matchings. Can the distribution of the sums inside the interval improve the count?

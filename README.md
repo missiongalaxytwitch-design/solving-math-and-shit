@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Following both partners through several stretches**](collatz/notes/027-projection.md)
+
+Two pairs of numbers can share a total and then have different totals after a single Collatz step. Keeping track of the range of new totals lets us follow both numbers much farther.
+
+For an interval of $D$ integers the working proof improves the bound on pairs from two simple trajectories from $O(D^{0.9261})$ to $O(D^{0.91584})$. There is also a result for pairs whose totals are only close together.
+
+[See the estimates](collatz/notes/027-projection.md#1-bounds) · [Check the calculations](collatz/checks/projection.py)
+
+### Earlier results
+
 [**How much of a climb survives the next drop?**](collatz/notes/026-retained.md)
 
 Starting from 27, five odd steps take the path from 31 to 242. After hitting 242 it drops to 91, the lowest it goes through step 45. Only part of the rise survived.
@@ -18,8 +28,6 @@ Starting from 27, five odd steps take the path from 31 to 242. After hitting 242
 What if a path escapes to infinity at a positive lower exponential rate? The working proof limits the share of permanent logarithmic growth that can come from long stretches of repeating parity to about 36.91%. The note gives precise length and period conditions, an equality example for finite paths, and a broader test using base-three digits.
 
 [Read the conditions](collatz/notes/026-retained.md#1-statement) · [Run the checks](collatz/checks/retained.py)
-
-### Earlier results
 
 [**Two starting numbers that add to the same total**](collatz/notes/025-parity.md)
 
