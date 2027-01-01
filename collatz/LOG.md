@@ -395,3 +395,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Exact integer tests verified all six parameter rows and the centered case. A second derivation checked the sign restriction, determinant constants and the four changes of starting phase. This is a working mathematical argument, with no claim of formal verification.
 
 **Gap.** Finite bounds leave the possibility of larger starts. The actual $H=3,10$ windows need separate treatment. How many possible block sequences survive their order constraints?
+
+## 2027-01-01 · 02:40 Toronto · Linear predictions on integer paths
+
+[Working proof](notes/035-filters.md) · [Checks](checks/filters.js)
+
+**Result.** Over an expanding rational recurrence with controlled digit size, the positions where a nonzero integer filter fails need at least order $\log^2(n/K)$ short intervals to cover them. The scale $K$ accounts for the starting height, digit size, filter length, coefficient size and interval length. A separate estimate gives near-full column rank for sufficiently tall matrices of successive windows. Both apply to the eight two-block families.
+
+**Checks.** Tested the scaled recurrence on 1,024 paths, the root-removal step on 5,536 zero runs and cancellation with divisibility on eight examples. The proof handles coefficients of either sign.
+
+**Gap.** The sequence could be complicated enough to satisfy both lower bounds. Next, combine these arithmetic constraints with the order restrictions at $H=3,10$.

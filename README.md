@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often must a linear prediction fail?**](collatz/notes/035-filters.md)
+
+For the two-pattern paths in Note 033, even a linear rule chosen after inspecting the data would need to fail in many separate stretches. We give a lower bound on the number of stretches and on the length of a recurrence that fits a whole prefix exactly.
+
+This is a necessary condition on a hypothetical path. The proof also applies to suitably weighted data from paths with more varied step patterns.
+
+[Read the proof](collatz/notes/035-filters.md) · [Run the checks](collatz/checks/filters.js)
+
+### Earlier results
+
 [**How large must a starting number be to sustain two possible patterns?**](collatz/notes/034-heights.md)
 
 In one of the families from Note 033, a run of $2^{37}$ blocks would have to begin above $2^{2^{31}}$. The argument covers six families, each with its own bound. It applies at the beginning of the run, which might be far into the orbit.
@@ -18,8 +28,6 @@ In one of the families from Note 033, a run of $2^{37}$ blocks would have to beg
 A related result for powers of $9/8$ rules out all positive real seeds through $2^{3750000}$ under a narrow distance condition. These bounds leave the question of arbitrarily large starts open.
 
 [Read the proof](collatz/notes/034-heights.md) · [Check the arithmetic](collatz/checks/heights.js)
-
-### Earlier results
 
 [**When only two step patterns remain possible**](collatz/notes/033-windows.md)
 
