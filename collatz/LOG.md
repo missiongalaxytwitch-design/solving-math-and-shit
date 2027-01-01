@@ -745,3 +745,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified 632 paths replacing a reversed test and 307 connecting the two unit classes, including stride, constant, guard and size checks. Separate integer replays passed for three adjacent pairs per row.
 
 **Gap.** A nonconstant label with defects only on a finite list of odd multiples of three can escape the test. The indicator of visiting 5 has one defect on a unit and still exhibits both orientations. The two outcomes alone cannot decide convergence.
+
+## 2027-01-01 · 05:52 Toronto · Separating finite defects by meetings
+
+[Proof](notes/070-defects.md) · [Block certificate and control experiment](checks/defects.js)
+
+**Result.** Stabilize a binary label along doubling rays. Among starts in $(Y,2Y]$, count opposite-label pairs that meet below height $2Y$ within $72\log_2 Y$ steps on each arm, without reusing starts. For finitely many defects the maximum is eventually zero, eventually a fixed positive integer, or at least a positive constant times $Y^{3/4}$, according to the location of the remaining defects.
+
+**Checks.** Evaluated 354,294 ternary classes and 2,467,584 block occurrences. An independent enumeration by exponent words agreed. At $Y=2^{27}$ the visit-5 example gave 220 distinct pairs meeting at 8, all within 69 steps on either arm.
+
+**Gap.** Every exact invariant gives zero such pairs, even a hypothetical nonconstant invariant. Connecting different components is still the obstacle.

@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What pairs that meet can tell us**](collatz/notes/070-defects.md)
+
+Two numbers can disagree on visiting 5 before they meet. They must agree on reaching 1. Counting such pairs gives three outcomes for labels with a finite number of defective edges. The proof includes a bound on how many starts reach a specified target within a given height and time.
+
+[Read the proof](collatz/notes/070-defects.md) · [Run the checks](collatz/checks/defects.js)
+
+### Earlier results
+
 [**Which differences can the tripling test detect?**](collatz/notes/069-annulus.md)
 
 If two large numbers coprime to three have different outcomes, a finite network of comparisons forces tripling disagreements in both directions. The proof also works when a few small edges are missing. We found exactly which exceptions escape this test.
 
 [Read the proof](collatz/notes/069-annulus.md) · [Verify both path tables](collatz/checks/annulus.js)
-
-### Earlier results
 
 [**A seventh-root lower bound on tripling failures**](collatz/notes/068-weights.md)
 
