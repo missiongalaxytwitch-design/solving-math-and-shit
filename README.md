@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often would a growing path have to take odd steps?**](collatz/notes/032-staircase.md)
+
+For the tightest finite cutoff in Note 029, a hypothetical minimizing escape would need at least 15 odd steps per 19 steps on average, up to a bounded error. Integer arithmetic forces an additional surplus that grows at least as fast as the square of the logarithm of the path length.
+
+Other cutoffs allow much more freedom. The new note gives an exact calculation for each finite cutoff and identifies where the extra argument works. Whether any positive integer has such an orbit remains open.
+
+[Read the table and proof](collatz/notes/032-staircase.md) · [Run the checks](collatz/checks/staircase.py)
+
+### Earlier results
+
 [**Two best inverse paths can stay tied for arbitrarily many steps**](collatz/notes/031-ties.md)
 
 Fix an odd target and compare all paths reaching it, allowing any starting value and any number of steps. Two distinct starts can tie for the greatest multiplier. The earliest possible tie is at 22 odd returns.
@@ -18,8 +28,6 @@ Fix an odd target and compare all paths reaching it, allowing any starting value
 A second family stays tied through arbitrarily many consecutive first hits of the same ranks. Each length can use different starts. A claim that one fixed pair can keep doing this forever would require a separate proof.
 
 [Read the construction](collatz/notes/031-ties.md) · [Check arbitrary lengths](collatz/checks/extensions.py) · [Check the first tie](collatz/checks/ties.py)
-
-### Earlier results
 
 [**Threshold increases sometimes beat the elementary estimate by arbitrarily large factors**](collatz/notes/030-increments.md)
 

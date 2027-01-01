@@ -365,3 +365,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The uniform certificate visits 324,900 negative reference nodes and 7,024,517 positive nodes. An independent rerun agreed on the two starts and the two contributions bounding later competitors. The proof uses a weighted tail bound to include unsearched branches. The separate fixed-depth checks verify all 12 boundary candidates at depth 21 and two explicit progressions of targets.
 
 **Limit.** These are ties at a fixed target. The starts can grow with the desired length. They do not furnish bounded-cost ties across all ranks or establish escape. We next examine which odd frequencies are forced by a finite endpoint in Note 029.
+
+## 2027-01-01 · 02:14 Toronto · Odd frequency at a finite endpoint
+
+[Working proof and table](notes/032-staircase.md) · [Rational checks](checks/staircase.py)
+
+**Result.** For any finite integer endpoint $H$ of Note 029, a rational slope determines the sharp odd frequency forced by the real correction inequality. At $H=2$ the fraction is $15/19$. For this and other specified endpoints an integer path would also need a surplus of at least order $(\ln n)^2$. A polynomial argument handles interruptions of any fixed expanding word.
+
+**Checks.** Exact comparisons for endpoints 2 through 40 agree with direct periodic sums. A first mediant search could miss a jump when it used an unreduced fraction. Correcting the starting pair fixes this. The translated trajectory identity passed 1,944 tests.
+
+**Gap.** Other endpoints allow independently chosen changes of phase with bounded discrepancy in the abstract parity sequence. Positive integer realization imposes further restrictions. Can those restrictions force rising surplus even in the flexible cases?
