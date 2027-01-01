@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A binary tree of distinct tripling failures**](collatz/notes/066-branching.md)
+
+If a number equal to 5 modulo 6 reaches 1 while its triple fails, it forces two more such numbers. Their branches can never merge. A finite certificate gives an explicit lower bound growing as the twelfth root of the scale ratio. We still need to rule out the whole tree.
+
+[Read the proof](collatz/notes/066-branching.md) · [Check the 104 paths](collatz/checks/branching.js)
+
+### Earlier results
+
 [**When the smallest first test leads to a costlier route**](collatz/notes/065-detour.md)
 
 On an infinite family, we can now prove the best possible bound on the largest test needed to replace a tripling comparison when ordinary runs have bounded length. A route with three tests attains it. Starting with the smallest available test always costs more.
 
 [Read the proof](collatz/notes/065-detour.md) · [Check both routes](collatz/checks/detour.js)
-
-### Earlier results
 
 [**A failed tripling test forces another one nearby**](collatz/notes/064-propagation.md)
 

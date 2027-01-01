@@ -705,3 +705,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified eight affine orbit equalities across two routes and excluded all but one formal meeting over two anchors and nine candidate starts. The optimal path includes a test below $x$.
 
 **Gap.** The family depends on $L$. The result does not exclude arbitrarily long ordinary routes at a fixed input. Next, look for a way to combine the small and large tests that prevents infinite chains of failures.
+
+## 2027-01-01 · 05:30 Toronto · A binary tree with no merging branches
+
+[Working proof](notes/066-branching.md) · [Complete finite certificate](checks/branching.js)
+
+**Result.** From any witness $u$ of Note 064, two children are forced between $2u$ and $25000u$. Across all parents and both branches, no two selected children can coincide. At every $Y\ge u$ this forces at least $(1000/2014)(Y/u)^{1/12}$ distinct witnesses in $(Y,25000Y]$.
+
+**Checks.** Two covers totaling 104 paths, 3,148 letters, 522 test occurrences and 135,981 pairwise exclusions. A separate implementation using consecutive lifts and common factors of two and three reproduced the exclusions. The 72 integer weights give a minimum margin of 3.
+
+**Gap.** This is a conditional lower bound on failures. It neither establishes that a witness exists nor contradicts the space available for descendants.
