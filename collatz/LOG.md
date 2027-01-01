@@ -615,3 +615,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Ran 8,184 directed inequalities, 92,988 affine substitutions, 13,298 sorted edge checks and 60,928 distance comparisons in V8. The last comparisons use artificial labels invariant under doubling only.
 
 **Gap.** The external pair law remains an assumption of this deduction. Even accepting it, we lack an upper bound that would exclude the predicted isolation rate for membership in the basin of 1.
+
+## 2027-01-01 · 04:38 Toronto · Isolation at the square-root scale and a rank criterion
+
+[Conditional proof](notes/057-columns.md) · [Checks](checks/columns.js)
+
+**Result under the cited comparison.** At the square-root scale the gap in Note 055 determines whether the chance of isolation stays positive or vanishes. Applying the singleton-column method of Plasma L15549 to exactly invariant labels gives full ternary row rank at every fixed positive multiple of the square root of the bit length. If Collatz fails, the product of the number of passes and bits of state for a deterministic exact reader of its basin label must grow faster than the square root of the input length in the specified model.
+
+**Checks.** Ran the V8 script on 6,560 binary suffixes, 26,240 lifted inputs, 120 residue restrictions, 58,560 affine states and 16,383 ordered partitions.
+
+**Gap.** The uniform critical comparison and the density reduction are external inputs. No independent rank deficiency or sufficiently small reader is known from this work. The next target is an exact restriction on the possible columns.
