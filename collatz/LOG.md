@@ -1205,3 +1205,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Compared 217 finite sums at eight heads, including cases which require excluding the last few dates from the record test. Used integer tests for both tilts.
 
 **Gap.** The bounds compare errors relative to the unknown success density. They do not rule out a failing component. A next question is whether one can constrain the combined weight of heads that avoid 1, using the record recurrence without assuming success.
+
+## 2027-01-01 · 10:53 Toronto · A probability law covering all components
+
+[Proof](notes/116-components.md) · [Checks](checks/components.js)
+
+**Result.** Assign the entire balance at a last record. The resulting computable law on odd units represents the natural density of every completely invariant set. Separating actual odd-step losses leaves a remainder comparable to the density of escape. Computing that remainder with two-sided accuracy is equivalent to deciding both eventual periodicity and uniform target visits.
+
+**Checks.** Tested 16,384 paths at six horizons through 512 shortcut steps. At date 256 every sampled path had visited 1 twice, yet all still had positive finite remainders.
+
+**Gap.** No proof that the limiting remainder is zero. Even zero would allow additional cycles. Next, look for a bound on the remainder from the strict recurrence that does not require deciding future visits.
