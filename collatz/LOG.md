@@ -1691,3 +1691,9 @@ The working linear-length construction merges all formulas $3^j u+b$ with $0\le 
 [Working proof](notes/161-land-blocks.md) · [Replay](checks/land-blocks.js)
 
 Extending the digit estimate in Note 106 to progressions and balancing the counts after Note 160 gives exponentially long first-arrival blocks at every sufficiently late ordinary time, uniformly over targets prime to three. The note bounds the number of disjoint blocks, gives matching exponential rates for individual starts with about one odd departure per three ordinary steps, and treats a prescribed starting interval separately. Direct replay checked all 24,576 starts in six examples. The same reasoning would direct blocks to a hypothetical counterexample, so this cannot establish universal convergence by itself.
+
+### 2027-01-01 · 17:20 Toronto · All first mergers at a fixed odd budget
+
+[Deadline and late-clock count](notes/161a-merger-census.md) · [Two searches and ordinary inverse checks](checks/merger-census.py)
+
+For adjacent starts, a nonzero integer difference after scaling by the two odd counts bounds every run of simultaneous halvings before counted merger. This gives a quadratic deadline in the odd budget, independent of width. Combining the resulting finite list with the fixed-merger method of paper 307 gives eventual polynomial counts on clock residue classes, including a disjoint packing version. At budgets 9, 10 and 11 the maximum widths are 25, 25 and 26. Two searches agreed through budget 11 and 16 ordinary inverse-tree tests matched the predicted second difference. The clock threshold depends on the budget. No prescribed start is forced to reach 1.
