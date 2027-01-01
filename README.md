@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How fast the search cutoff effect shrinks**](collatz/notes/120-reverse-bridges.md)
+
+Other paths sometimes supply a missing edge and resolve an apparent dead end. We counted paths for which no alternative can do that. The resulting lower bound matches the upper bound from Note 119 up to constant factors.
+
+[Read the proof](collatz/notes/120-reverse-bridges.md) · [Run the checks](collatz/checks/reverse-bridges.js)
+
+### Earlier results
+
 [**How much of a finite search is unresolved by design?**](collatz/notes/119-depth-bias.md)
 
 At depth one, even if every start reaches 1, about 50.4% of the weighted sample would remain unresolved in the large-range limit. We calculate this effect separately from any actual failures and give certified intervals for the first four depths.
 
 [Read the argument](collatz/notes/119-depth-bias.md) · [Run the checks](collatz/checks/depth-bias.js)
-
-### Earlier results
 
 [**Why a fixed search depth leaves a positive score**](collatz/notes/118-positive.md)
 

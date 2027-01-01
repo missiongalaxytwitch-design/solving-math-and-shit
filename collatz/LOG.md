@@ -1251,3 +1251,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Enclosed the first four constants using 224 walk steps, exact path counts and bounded integration errors. Corrected an inverted multiplier in the development calculation. The final program compared 319,962 edge predictions to directly built graphs outside the boundary strip.
 
 **Gap.** There is no demonstrated rate for the large-range limit in the presence of arbitrarily long delays. An upper bound matching $r_1$ for the limiting failure score would settle Collatz. Next, isolate exactly what the graph would have to do after the initial high excursions to violate that bound.
+
+## 2027-01-01 · 11:24 Toronto · Matching orders for the fixed-depth correction
+
+[Proof](notes/120-reverse-bridges.md) · [Checks](checks/reverse-bridges.js)
+
+**Result.** A single observation at $N+O(1)$ witnesses the lower order $2^{-\kappa N}N^{-3/2}$ even after every competing inverse path is allowed. This matches Note 119's upper order. Restricting the accumulated reciprocal correction controls how many candidate words can collide in one target residue.
+
+**Checks.** Enumerated the finite exclusions at twelve parameter pairs. Direct inverse enumeration confirmed the residue tests through depth 12. A separate review reproduced Note 119's four intervals and 319,962 graph checks.
+
+**Gap.** This controls the cutoff effect. A genuine failure would still add weight. Next, separate that weight from very high excursions of successful starts.
