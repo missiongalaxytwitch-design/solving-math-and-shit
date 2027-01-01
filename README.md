@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Deep drops must also resist repeated blocks**](collatz/notes/020-hybrid.md)
+
+Could all the deep drops from the previous result consist of the same few short patterns? Under the same assumptions we can now count gaps that pass two tests at once. They fall far below the old record, and even the best split of their middle into a fixed number of blocks needs many letters after duplicates are removed.
+
+A December 26 manuscript gives a sharper estimate while the path stays high. The new argument shows how to restart when the path falls too low for that estimate. We still have no reason that forces every possible escape to meet the growth and spacing assumptions.
+
+[Read the bounds](collatz/notes/020-hybrid.md#1-definitions-and-result) · [Check the 30 examples](collatz/data/hybrid.csv)
+
+### Earlier results
+
 [**When rare breaks force deep drops**](collatz/notes/019-drops.md)
 
 The shortcut path from 49,209 climbs to a record of 83,042, falls to 703 and then sets its next high at 83,501. How deep would those drops have to be if a path escaped?
@@ -18,8 +28,6 @@ The shortcut path from 49,209 climbs to a record of 83,042, falls to 703 and the
 Our new bound applies when the running maximum grows at least exponentially and runs of consecutive highs rarely break. It forces deep drops on individual excursions, even after discounting the first and last runs. We have no proof that every escape would meet those conditions.
 
 [Check the sample](collatz/checks/drops.py) · [See the rate bounds](collatz/notes/019-drops.md#5-passing-to-growth-rates)
-
-### Earlier results
 
 [**How big must the starting record be?**](collatz/notes/018-dictionary.md)
 

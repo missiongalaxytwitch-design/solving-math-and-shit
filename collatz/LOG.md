@@ -239,3 +239,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Of 14,927 distinct multi-step record gaps obtained from seeds through 50,000 in windows of at most 256 steps, 30 pass the positive adjusted-drop test. The path from 49,209 gives a concrete witness. No limiting frequency is inferred from the sample.
 
 **Open.** There is no argument forcing the sparseness or growth hypotheses. The repeated-block estimate in Note 018 and the excursion estimate here suggest checking whether the interior of a forced drop can have low complexity when its end runs are short.
+
+## 2027-01-01 · 00:38 Toronto · Counting deep gaps with large dictionaries
+
+[Working proof](notes/020-hybrid.md) · [Code](checks/hybrid.py) · [Exact minimum lengths](data/hybrid.csv)
+
+**Finding.** For an escape with a running maximum growing at least exponentially, we obtain a weighted lower bound on breaks between runs of record highs. If the number of breaks divided by $\ln R$ tends to 3 along a sequence of record counts $R$, more than $1.12\ln R$ gaps eventually have both an adjusted loss exceeding half the log height and a dictionary requiring more than $H_j/(2\log_2(3/2))$ letters. This applies for every fixed cap on the number of pieces. The 3 is a hypothetical parameter.
+
+**Method and checks.** The coefficient-one argument in Plasma L15351(b) improves the estimate in Note 018 on high intervals. We retain the endpoint valuation, and use two ways of restarting across a low trough. Of 14,927 sampled record pairs, we computed the exact dictionary lengths at caps one through four for all 30 with positive adjusted loss.
+
+**Open.** Can we charge each distinct piece just once across the entire low excursion? We have a bound for its recovery and still lack one accounting for the whole interval in the same way.
