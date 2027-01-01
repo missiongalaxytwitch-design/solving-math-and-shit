@@ -1281,3 +1281,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Independently reviewed the two cuts and the smallest exponent margin. Verified the rational inequalities and the exact walk identity through 16 steps. At eight ceilings all sampled late prefix exits fell in the long suffix case.
 
 **Gap.** The lower bound on actual success is missing. Can the graph of successful paths force sufficient weight in the upper half of an unbounded sequence of ranges?
+
+## 2027-01-01 · 11:47 Toronto · Large jumps and delayed successes
+
+[Proof](notes/123-jumps.md) · [Checks](checks/jumps.js)
+
+**Result.** Retain jumps of $2KB(N)$ larger than $N^{-3/4}$. After normalization their absolute differences from the masses of individual successful peaks have a tail bounded by $O_c(E_c(X)D^+(X)+X^{-1/128})$. The retained jumps are summable even to powers slightly below one. A power upper bound on individual jumps is equivalent to polynomial peaks for successful starts alone.
+
+**Checks.** Verified the exact jump identity and signs at 262,141 consecutive ceilings. At 4,616, 287 of 409 newly counted starts reached their peak at or after the tilted minimum. At 172,772, none of 174 did.
+
+**Gap.** Permanent failures never join the count. The individual jumps lose that mass. Next, measure what controls the small changes discarded by the cutoff.

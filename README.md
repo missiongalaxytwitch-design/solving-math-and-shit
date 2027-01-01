@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which jumps count delayed arrivals?**](collatz/notes/123-jumps.md)
+
+When the ceiling reaches 4,616, a group of 409 starts enters the count. The first start anywhere with this peak is 27. We show how to select a sparse set of jumps whose sum tracks delayed successes, and why those jumps alone cannot measure a permanent failure.
+
+[Read the proof](collatz/notes/123-jumps.md) · [Run the checks](collatz/checks/jumps.js)
+
+### Earlier results
+
 [**How the finite score relates to the tallest climbs**](collatz/notes/122-wall.md)
 
 The normalization error in the first stage falls at least as fast as a power of the ceiling. If any shortfall of the full success score below 1 is bounded by a negative power, every start must reach 1 with a polynomial bound on its peak. The missing step is proving the bound on the full score.
 
 [Read the proof](collatz/notes/122-wall.md) · [Run the checks](collatz/checks/wall.js)
-
-### Earlier results
 
 [**Counting paths that stay below a ceiling**](collatz/notes/121-octave.md)
 
