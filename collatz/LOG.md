@@ -1531,3 +1531,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Rational inequalities and 5,854,610 prefix checks passed. The stronger logarithm input is used as stated. Its reported Lean proof has not been rebuilt here.
 
 **Gap.** The rises may still cluster in one excursion. The new finite estimate has a large prefactor. Note 140 remains sharper at the current verification floor.
+
+## 2027-01-01 · 15:02 Toronto · Moving the cycle comparison to 258 runs
+
+[Argument](notes/148-shifted-cuts.md) · [New full check](checks/shifted-cuts.js) · [Levchenko manuscript](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/runs.tex) · [External results used](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/lift.txt)
+
+**Conditional result.** Under the verification below $2^{71}$ and the earlier calculations specified in §1, any nontrivial positive cycle has at least 258 maximal cyclic runs of equal halving counts. Splitting after two falling runs and sharing lists across opening blocks made it possible to strengthen the earlier height comparisons. Both completed opening tests can then be reused unchanged.
+
+**Checks.** The full replay of our 15 rows covered 668 blocks, 205,239,365 left entries and 3,851,402,192 queries. All 410 full-precision candidates were excluded. The positive control recovered the expected hit in a discarded row. A separate calculation using divisor counts matched the enumeration sizes row by row.
+
+**Limits.** The earlier opening searches and length tables have not been independently rebuilt here. The new calculation needs external review. The next questions are whether the modular exclusions reproduce with independently written code and whether the height induction can be extended again. This leaves both larger cycles and divergent trajectories open.

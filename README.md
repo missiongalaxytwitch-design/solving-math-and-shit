@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**A conditional lower bound of 258 runs in any extra cycle**](collatz/notes/148-shifted-cuts.md)
+
+Count how many times we halve between successive odd numbers. Each uninterrupted stretch of equal counts forms one run, joining the ends of the cycle. We extend the December manuscript's comparison from 256 to 258 by replacing 15 bounds on the heights of starting values. The new calculation passed. It uses the earlier verification range and external computations listed in the note. Larger cycles and unbounded orbits remain open.
+
+[Read the argument](collatz/notes/148-shifted-cuts.md) · [Run the new checks](collatz/checks/shifted-cuts.js) · [Earlier manuscript](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/runs.tex)
+
+### Earlier results
+
 [**How almost every odd step would have to fit into long climbs**](collatz/notes/147-marked-budget.md)
 
 A cycle very close to the local bound would have remarkably few minima for its size. With the older logarithm estimate, almost all of its $k$ odd steps would belong to climbs of at least $k^{0.998}$ steps once $k$ is sufficiently large. The note separates the stronger conclusion using an October preprint. The result depends on how close the cycle comes to the bound.
 
 [Read the argument](collatz/notes/147-marked-budget.md) · [Run the checks](collatz/checks/marked-budget.js)
-
-### Earlier results
 
 [**How quickly can the chance of a smaller visitor change?**](collatz/notes/146-visitor-rates.md)
 
