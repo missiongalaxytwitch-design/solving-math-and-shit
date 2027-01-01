@@ -1773,3 +1773,13 @@ Unused inverse branches of an escaping ray have disjoint basins. The uniform uni
 [Argument](notes/170-tilt-count.md) · [Exact checks](checks/tilt-count.py)
 
 Using Note 155's weighted inverse-word estimate in six successive inequalities bounds the original head count through $X$ by $O(X^{0.97181})$. The vertex cutoff in Note 169 drops from $k^{43}$ to $k^{36}$. A different tilt permits $k^{23}$ for its own heads. The bound on tilted minima, combined with inverse cost, gives a finite sum of visitor probabilities weighted by the minimum size at each level raised to 1.0375. This uses no exponential growth assumption. The integer checks reproduce 32,766 path counts and the numerical margins. The analytical inputs remain working proofs. We have no contradictory lower bound.
+
+### 2027-01-01 · 18:26 Toronto · Exact odd-budget merger mass
+
+[Independent audit and argument](notes/164b-budget-mass.md) · [Exact census](checks/pair-budget-mass.py)
+
+A forward event-layer census independently recovers Note 164a's 18 maximum clocks and extends them to 129 and 132 shortcuts at budgets 19 and 20. It counts every minimal fusion cylinder at each common odd count and weights it by its binary length; at count at most 20 the exact natural density is approximately 0.455135451. A finite-cut reflection-principle argument gives an independent lower bound on the complementary mass, and a binomial concentration comparison transfers a sharp time-tail law to the odd budget conditional on the cited external law.
+
+**Checks.** 4,050,613 compressed states, 7,945,755 non-rejected event edges, exact mass conservation, and 20,946,930 uncompressed nodes through budget 11. The original backwards routine agrees on the two new maxima and both positive witnesses replay. The 28-odd-event frontier passes exact mass conservation and its bound at budget 20 is below the calculated tail.
+
+**Gap.** This does not show that any specified pair fuses or that either path reaches 1. Leen's original sharp-tail paper was not directly accessible; no Lean build or universal convergence is claimed.
