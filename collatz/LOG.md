@@ -885,3 +885,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested the visit-5 label over three full octaves and four observation depths. In the largest sample the timed minus entrance at 17 explained an extra 4.65% of the variance with no digits revealed. At larger thresholds many groups are tiny.
 
 **Gap.** Conditional separation of the two signs would force any positive-density set of plus failures into known minus basins. It gives no exclusion of those failures yet.
+
+## 2027-01-01 · 07:07 Toronto · A directed boundary inside the minus basin of 5
+
+[Identity and conditional count](notes/084-adjacent.md) · [Replay and finite graph check](checks/adjacent.js)
+
+**Result.** On the minus basin of 5, absence of a plus success at $m$ followed by a plus failure at $m+1$, with $m\equiv1\bmod3$, is equivalent to plus success throughout that basin. Under the cited research inputs a counterexample would force order $Y/\sqrt{\log Y}$ such boundaries per large octave in the parameter. The proof controls a simultaneous change on two lower grids under a rare-event weight.
+
+**Checks.** The exact telescoping identity gave $17838-14315=3523$ rejections at the largest tested size. Separately, 4,360 apparent boundaries inside the specified basin at a finite cap all disappeared on direct replay.
+
+**Gap.** Neither the absence of these boundaries nor an incompatible upper bound for them is known here. Finite caps admit artificial boundaries.
