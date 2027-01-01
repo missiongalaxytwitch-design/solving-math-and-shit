@@ -11,6 +11,14 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**When do the two paths actually meet?**](collatz/notes/011-alignment.md)
+
+From 55 the path passes 125, then 188. Later it passes 251 and 566. Adding 1 to 188 and 566 leaves the same factor, 7, after stripping out powers of 2 and 3. The proof connects repeated factors like this to a specific family of meetings. It also gives a strict ordering of the gains at those visits.
+
+[Check the forward and reverse tests](collatz/checks/align.py) · [See the exact limitation](collatz/notes/011-alignment.md#4-what-infinitely-many-wins-would-mean)
+
+### Earlier results
+
 [**A test that would miss almost every visit**](collatz/notes/010-targets.md)
 
 Imagine a path that escapes to infinity. Choose a string of binary digits beginning with 1. Infinitely many odd numbers along that path would have to start with those digits. Can we catch it by checking those numbers for a meeting with a smaller path?
@@ -18,8 +26,6 @@ Imagine a path that escapes to infinity. Choose a string of binary digits beginn
 Our earlier test looks at the remaining digits too. The working proof shows that, among the first $N$ odd steps, fewer than $\sqrt{N}$ sites with the chosen prefix would pass a necessary condition once $N$ is sufficiently large. This rules out a shortcut in our reasoning. The harder question is what happens to the visits the test misses.
 
 [Replay the checks](collatz/checks/targets.py) · [See the unrestricted test](collatz/notes/010-targets.md#7-where-the-unrestricted-test-leads)
-
-### Earlier results
 
 [**How often could an escaping orbit come close to products of small primes?**](collatz/notes/009-affine.md)
 

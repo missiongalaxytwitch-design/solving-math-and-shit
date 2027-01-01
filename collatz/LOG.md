@@ -137,3 +137,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Verification.** Exact checks passed for 65,535 odd labels, 139,114 projections in 1,000 finite paths, two boundary cases and 417,342 first-entry tests. These counts include repeated values across paths. The proof is a working argument, separate from the external formal verification of one input.
 
 **Next.** Identify exactly which near-boundary visits lift to actual meetings after the signed paths agree. Investigate whether a return to one fixed cofactor is forced, and where that approach loses control. No counterexample or complete proof has been obtained.
+
+## 2026-12-31 · 23:22 Toronto · Which visits give meetings?
+
+[Proof and converse](notes/011-alignment.md) · [Exact replay](checks/align.py)
+
+**Result under review.** A later even value and the location of one earlier odd input determine each aligned visit exactly. The normalized gains decrease strictly for a fixed prefix and source. If the limiting coefficient equals the threshold, every finite aligned visit still passes the strict test.
+
+**Consequence.** Infinitely many winning targets for one prefix would mean that some escaping path returns infinitely often to the same factor of $x+1$ left after removing 2 and 3, with a bound on its limiting coefficient. The converse holds too. No argument yet forces such recurrence. The test in Note 008 has a further bound on the shift and does not cover this infinite family.
+
+**Checks.** Forward selection and backwards reconstruction agreed on 57,259 rows in 1,024 finite prefixes. There were 6,609 boundary cases, which would be missed by a strict inequality on the exponent. The finite checks do not establish existence of an escaping path.
+
+**Next.** At a new record high, all preceding values are smaller. This places a further restriction on the signed inverse words. Check how sharp it is and what happens at the maximum of a cycle.
