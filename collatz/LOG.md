@@ -345,3 +345,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The script compares 6,182 shifted congruence tests with direct stepping. A scan of 122,290 first hits gave no repeated scores. A separate construction gives two distinct starts meeting at step 34 and first reaching rank 13 together at step 50. Neither wins that rank globally.
 
 **Open.** The classification assumes a finite ceiling. We need restrictions that apply even to finite prefixes whose later behavior is unknown.
+
+## 2027-01-01 · 02:04 Toronto · How small can later increments stay?
+
+[Working proof](notes/030-increments.md) · [Checks](checks/increments.py)
+
+**Result.** The sequence $(3/2)^i(K_{i+1}-K_i)$ is unbounded. If the thresholds have a finite ceiling, the maximum over $\lceil\sqrt R\rceil\le i<R$ grows without bound. An elementary argument gives explicit orders of growth. Applying the December curve-period theorem strengthens the bound to a constant times $(\ln R)^{2-\epsilon}$ for any fixed $\epsilon>0$. The external Lean declaration was inspected, with no local rebuild.
+
+**Checks.** Recomputed all 25 thresholds at or below 100,000 and tested 325 choices of rank interval. Exact rational checks cover 2,925 blocks and 5,250 positions with multiplicity.
+
+**Gap.** Even an unbounded polynomial factor in front of $(2/3)^i$ is compatible with convergence. The next question is which patterns of nearly maximal blocks a positive start can realize.

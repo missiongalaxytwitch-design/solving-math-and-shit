@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Threshold increases sometimes beat the elementary estimate by arbitrarily large factors**](collatz/notes/030-increments.md)
+
+The proof works with finite winning paths. If the increases were all too small, the paths would contain too few blocks with even steps. A polynomial argument forces more of these blocks over successively larger ranges.
+
+The result narrows how a finite ceiling could be approached. It still allows the increases to have a finite sum. The note separates the elementary bounds from a stronger deduction using a December 2026 result.
+
+[Read the proof](collatz/notes/030-increments.md) · [Run the checks](collatz/checks/increments.py)
+
+### Earlier results
+
 [**What would a finite ceiling tell us?**](collatz/notes/029-ceiling.md)
 
 If the thresholds stay bounded, only finitely many starts can keep winning. When two starts tie at a first hit, they must meet at the same step. We constructed a pair that reaches rank 13 together to check that case.
@@ -18,8 +28,6 @@ If the thresholds stay bounded, only finitely many starts can keep winning. When
 At the limiting cutoff, the integers passing the test distinguish two kinds of growth on those paths. A finite upper endpoint forces sustained exponential growth on every interval, with a further restriction on the speed of convergence. The existence of any such path remains open.
 
 [Read the classification](collatz/notes/029-ceiling.md#3-exactly-which-integers-occur) · [Run the checks](collatz/checks/ceiling.py)
-
-### Earlier results
 
 [**A finite test for each level of the escape problem**](collatz/notes/028-ladders.md)
 
