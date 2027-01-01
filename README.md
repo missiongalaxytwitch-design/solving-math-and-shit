@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**When can the shortfalls cancel?**](collatz/notes/109-deficit.md)
+
+The weighted totals for first arrivals can overshoot their predicted value. We prove that if their accumulated shortfall stays bounded above along even one unbounded sequence of dates, every positive start must reach 1 within a polynomial time bound. We have yet to establish that boundedness.
+
+[Read the argument](collatz/notes/109-deficit.md) · [Run the checks](collatz/checks/deficit.js)
+
+### Earlier results
+
 [**A single arrival date tests both kinds of failure**](collatz/notes/108-slopes.md)
 
 We can test for escape and additional cycles together by looking at starts that first reach 1 on a single date. The error bound shows how much of the distribution we can resolve. We still have to determine the mass at zero.
 
 [Read the argument](collatz/notes/108-slopes.md) · [Run the checks](collatz/checks/slopes.js)
-
-### Earlier results
 
 [**The limiting peak and the density of escape**](collatz/notes/107-density.md)
 

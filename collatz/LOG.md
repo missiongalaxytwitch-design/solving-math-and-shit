@@ -1135,3 +1135,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two exact enumerations agree on the start and earliest minimizing site of all 181,902 slow arrivals at date 96, and on the smaller layers at 80 and 88.
 
 **Gap.** The bound measures a shrinking interval about zero. We do not know that the limiting mass there vanishes.
+
+## 2027-01-01 · 10:16 Toronto · Bounds on cancellation in the first-arrival sums
+
+[Proof](notes/109-deficit.md) · [Checks](checks/deficit.js)
+
+**Result.** For each positive exponent the signed series of weighted first-arrival shortfalls either converges absolutely or has partial sums tending to positive infinity. An upper bound along any unbounded subsequence for one exponent would force a polynomial time bound for every start. The proof relates the signed sums to moments of remaining time and quantifies the logarithmic factor in the slope criterion.
+
+**Checks.** Computed all first-arrival layers through shortcut date 47, including 500,106 starts in the last layer. Independently checked the first 19 layers by forward iteration and enclosed all printed decimals by integer arithmetic.
+
+**Gap.** No bounded subsequence or sufficient growth estimate is proved. Finite changes of sign do not decide either possibility.
