@@ -1755,3 +1755,9 @@ For every nonconstant invariant binary label, sum over positive $v\equiv5\pmod6$
 [Octave rotation and spectrum](notes/167a-octave-spectrum.md) · [Reproduction](checks/scale-spectrum.py)
 
 Without any matrix hypothesis, the working pair-merger estimate gives uniform coarse equidistribution of a binary orbit label in logarithmic octaves. Using the positive lower predecessor density result, a nonconstant label must retain variance while its low Fourier energy vanishes through a growing frequency cutoff. A single strongly convergent subsequence of the reach-1 profiles would therefore settle the conjecture. Synthetic resonant profiles show why rotation estimates by themselves cannot prove compactness. Exact integer partitions and numerical integrals passed on five octaves of the visit-5 control. No Lean verification or universal convergence is claimed.
+
+## 2027-01-01 · 18:10 Toronto · The lower bound survives arbitrary colors on heads
+
+[Working proof](notes/169-head-network.md) · [Checks](checks/head-network.js)
+
+The large window of Note 168 can be represented on at most $k^{43}$ vertices by stopping at the first tilted minimum and discarding pairs with a large endpoint. The capacities still require a much larger enumeration. The proof combines the progression estimate in Note 161 and the meeting estimate of Note 167 to remove those endpoints uniformly for every cut. A 2,621,440-pair experiment gave 47 retained nonloop edges even though all sample paths reached 1. The next target is an upper bound on capacity leaving the class of 1 after adding ordinary connections between heads.

@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**What the tripling test can see before paths reach 1**](collatz/notes/169-head-network.md)
+
+We stopped paths at selected low points and let those points carry arbitrary labels. The lower bound from Note 168 still holds between any two fixed eligible points. This shows why counting disagreements alone misses the decisive part of the orbit. The follow-up gives a concrete test using the steps after those points.
+
+[Exact experiment](collatz/checks/head-network.js) · [Independent work on rotation and compactness](collatz/notes/167a-octave-spectrum.md)
+
+### Earlier results
+
 [**What one exceptional orbit would force**](collatz/notes/168-tripling-series.md)
 
 If even one start misses 1, how often must a number and its triple have different outcomes? We get a threshold for a weighted count in both directions. The argument works without a finite matrix model. A finite version gives a lower bound on every cut separating two fixed starts in a growing graph. The missing step is a conflicting upper bound.
 
 [Integer checks](collatz/checks/tripling-series.js) · [Earlier pair estimates](collatz/notes/076-representatives.md)
-
-### Earlier results
 
 [**Exact sign tests without the separated-scales assumption**](collatz/notes/167-scale-ladder.md)
 
