@@ -865,3 +865,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** At $Y=262144$ both common rules retained 120,553 pairs through step six. The minus rule had 23,779 certified pairs where one arm reached 1 and the other reached the cycle through 5 or 17. A further 8,417 pairs had one capped success and one exit.
 
 **Gap.** A simultaneous change of sign preserves the joint parity law on binary residues. The contrast with mixed signs does not yet identify the ultimate labels.
+
+## 2027-01-01 · 06:55 Toronto · How often paired patterns occur
+
+[Proof](notes/082-paired.md) · [Integer checks](checks/paired.js)
+
+**Result.** Adapted the counting method of [paper 375](https://rstation.ai/problems/collatz/papers/375) for signed odd affine slopes whose ratio is outside $3^{\mathbb Z}$. For every fixed word length the expected maximum discrepancy is $O(N^{3/4}\sqrt{\log N})$. We give bounds for growing lengths, higher moments and the chance that the two odd counts finish close together. Applications include opposite rules on $x$ and the plus rule on $x,5x$.
+
+**Checks.** Tested 65,528 short prefixes and compared parity sums and overlapping pattern counts over all inputs through 18 bits at four lengths. The same-rule pair $x,3x$ is an excluded control with a positive fraction of early mergers.
+
+**Gap.** The result concerns random binary inputs and initial stretches of integer paths. It does not transfer to a statement about the final cycle of a particular positive integer.

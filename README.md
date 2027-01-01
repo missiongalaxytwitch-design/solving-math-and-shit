@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting paired parity patterns with blocks of variable length**](collatz/notes/082-paired.md)
+
+Two paths driven by the same input bits can display every short pair of odd/even patterns at the frequencies expected of independent bits. A proof for signed starting formulas improves the error bound by adapting the length of each block to the paths. The same-rule pair $x,3x$ shows why a restriction on the starting formulas matters.
+
+[Read the proof](collatz/notes/082-paired.md) · [Run the checks](collatz/checks/paired.js)
+
+### Earlier results
+
 [**When the two signs climb together**](collatz/notes/081-signs.md)
 
 Using the same rule on both paths gives frequent shared late climbs for either sign. Changing the sign on only one path makes those climbs exponentially rarer. A separate check with the minus rule found 23,779 pairs ending in different cycles, even though the early screen kept exactly as many pairs as it did for the plus rule.
 
 [Read the proof](collatz/notes/081-signs.md) · [Run the control](collatz/checks/signs.js)
-
-### Earlier results
 
 [**How long should the early exit test run?**](collatz/notes/080-late.md)
 
