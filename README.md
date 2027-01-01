@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How often can a start set a new peak record?**](collatz/notes/126-climbs.md)
+
+A path can stay high for a long time or climb out of a search early. Counting both cases gives a bound on the number of possible record setters in any interval, even one far from zero. The bound allows a single permanent failure.
+
+[Read the proof](collatz/notes/126-climbs.md) · [Run the checks](collatz/checks/climbs.js)
+
+### Earlier results
+
 [**What the smallest unresolved start tells us**](collatz/notes/125-barriers.md)
 
 Suppose all starts below a given number reach 1 without leaving the search range. Two checkpoints on the remaining paths give a stronger upper bound on the missing weight. A permanent failure would still fit between the upper and lower bounds.
 
 [Read the proof](collatz/notes/125-barriers.md) · [Run the checks](collatz/checks/barriers.js)
-
-### Earlier results
 
 [**Why the score falls twice as often as it rises**](collatz/notes/124-jump-law.md)
 

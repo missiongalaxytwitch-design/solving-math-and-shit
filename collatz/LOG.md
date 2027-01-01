@@ -1311,3 +1311,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Independently reviewed both cuts. Certified the two logarithmic exponents with integer intervals. Tested the order of the minima and strict cell identities at seven finite ceilings using larger comparison tilts.
 
 **Gap.** Even this bound allows a positive density if a first failure exists. Next, look for additional restrictions on a start that stays first across every larger ceiling.
+
+## 2027-01-01 · 12:07 Toronto · Stopping at a rapid climb
+
+[Proof](notes/126-climbs.md) · [Checks](checks/climbs.js)
+
+**Result.** On any interval of $2^m$ starts above or at $2^m$, at most $O(2^{0.909m})$ stay above $x2^{-\epsilon m}$ until the earlier of a gain by factor $2^{m/4}$ and $Cm$ steps, for some fixed $\epsilon,C>0$. This gives an $O(D^{0.909})$ count of strict peak records on every interval of length $D$. The proof adapts Plasma's parity projections, treating a terminal profile by two shorter observations and unrestricted residue padding.
+
+**Checks.** Verified 32,768 integer vector inequalities and 1,270 direct parity recursions. A separate review checked the early endpoint argument including the factor $2^{m/4}$. The proof uses the finite-place Subspace Theorem. The constants are ineffective and there is no machine verification of the entire proof.
+
+**Gap.** Sparse records can include a permanent failure. Next, transfer the count to a bound on missing weight, including the contribution of paths that finish outside the ceiling.
