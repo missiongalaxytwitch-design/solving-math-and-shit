@@ -1731,3 +1731,9 @@ The two-dimensional argument uses an invariant cone when there is no common inva
 [Conditional argument](notes/166-separated-columns.md) · [Checks](checks/separated-columns.js)
 
 For a binary orbit label with intermediate density, the separated-scales input leads to a linear lower bound on the real rank needed to classify by sign, even with errors. The argument works in any fixed base and allows varying digit matrices. Finite checks use visits to 5. The implication for visits to 1 assumes a counterexample and the cited density result.
+
+### 2027-01-01 · 17:49 Toronto · Exact adjacent-pair deadlines and the count gap
+
+[Sharper bound and exact recurrence](notes/164a-pair-deadlines.md) · [Integer checks](checks/pair-delay.py)
+
+Telescoping the signed difference gives a new deterministic upper bound for first counted mergers, with a quadratic coefficient of half the base-two logarithm of three. A genuinely quadratic delay requires a count gap of order the odd budget. The complete recurrence on signed differences obtains exact maxima up to budget 18, reaching 112 shortcuts there. The uncompressed low-bit search independently agreed through 11, and all 18 maximizing positive pairs were replayed on both clocks. The upper and lower asymptotic bounds remain separated. No result about universal convergence follows.
