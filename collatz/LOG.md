@@ -1231,3 +1231,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Compared the graph calculation with all 101 binary label choices across the small cases. The graph at 65,536 starts and 32 steps had 102,835 vertices and 96 unresolved sinks.
 
 **Gap.** The explicit source error is too large to infer a numerical density at these sizes. No proof that the optima tend to zero. Next, investigate which positive contributions are forced by the depth cutoff itself.
+
+## 2027-01-01 · 11:10 Toronto · Why fixed depth leaves positive weight
+
+[Proof](notes/118-positive.md) · [Checks](checks/positive.js)
+
+**Result.** A positive weighted count has the same limits as the signed graph tests. At any fixed depth $N$, sufficiently large starting ranges force a score of at least $(2/3)^N/2304$ even if the relevant starts eventually succeed. An earlier attempt to argue directly from isolated endpoints in the signed sum missed possible cancellations.
+
+**Checks.** Tested the positive graph computation on 12 ranges and depths. Independently counted crossing words using integer arithmetic for eight depths through 128.
+
+**Gap.** The lower bound decays as depth grows. We need an upper bound on long unresolved excursions, including paths returning to the starting range many times before a final climb.

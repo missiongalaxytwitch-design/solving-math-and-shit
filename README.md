@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Why a fixed search depth leaves a positive score**](collatz/notes/118-positive.md)
+
+A path can climb higher than every number in a finite search graph. We count a family of such paths and show that they force a positive score at every fixed depth, regardless of what happens later. As depth grows the positive and signed tests agree in the limit.
+
+[Read the proof](collatz/notes/118-positive.md) · [Run the checks](collatz/checks/positive.js)
+
+### Earlier results
+
 [**What can we learn before a path reaches 1?**](collatz/notes/117-sinks.md)
 
 When two paths meet they have the same future. One graph uses those meetings to bound three possible kinds of missing weight. We prove that the bounds become exact as the number of starts and the search depth grow, even if depth grows very slowly.
 
 [Read the proof](collatz/notes/117-sinks.md) · [Run the checks](collatz/checks/sinks.js)
-
-### Earlier results
 
 [**Counting paths even if they never reach 1**](collatz/notes/116-components.md)
 
