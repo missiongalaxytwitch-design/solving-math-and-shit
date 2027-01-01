@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**What the score set would reveal about the speed of escape**](collatz/notes/145-width.md)
+
+If a path escaped, could the scores of other paths joining it tell us how fast the smallest sites in that group grow? Under a recent inverse counting estimate, we can recover the lower growth rate even if the speed fluctuates. We still cannot exclude such a path.
+
+[Read the argument](collatz/notes/145-width.md) · [Run the checks](collatz/checks/width.js)
+
+### Earlier results
+
 [**What changes when we use intervals of different sizes?**](collatz/notes/144-gauge.md)
 
 The score set has zero length, but that leaves room for very different sizes of thin sets. This working proof finds a scale of measurement where the set has positive, finite size. A small correction involving three logarithms matters. The known paths to 1 and any hypothetical escape would still have this property in common.
 
 [Read the argument](collatz/notes/144-gauge.md) · [Run the checks](collatz/checks/gauge.js)
-
-### Earlier results
 
 [**What counting the extra odd steps reveals**](collatz/notes/143-score-levels.md)
 

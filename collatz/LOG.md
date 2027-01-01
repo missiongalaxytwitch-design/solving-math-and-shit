@@ -1501,3 +1501,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** The script verifies 126,976 exact outputs with negative translates and the score relation for 21,043 synchronized pairs. Separate review of the argument focused on the waiting times for count ties, the divisibility needed after conditioning, and the boundary error in the cover. Finite tests do not verify the asymptotic estimates.
 
 **Gap.** This resolves the gauge question of Note 141 within the working argument. The resulting measure still allows escape. The relative odd-count information in Note 143 makes a distinction that the full score set's size misses.
+
+## 2027-01-01 · 14:30 Toronto · Reading the growth rate from one level
+
+[Argument](notes/145-width.md) · [Checks](checks/width.js) · [External block estimate](https://github.com/plasma-ai/collatz/blob/71b53079bf1e9524b1e8b6272414136e5109a76c/wiki/theory/models_computation/tao_power_rate/L14301_weighted_inverse_blocks/_index.md)
+
+**Conditional result.** For a hypothetical escaping component we derive the covering exponent at each resolution from its remaining score changes. Under the stated manuscript input, the upper box dimension of a fixed arithmetic level determines the lower exponential rate of the minimum sites further along the component. The dimension exists exactly when the normalized log minima converge. The formula covers irregular growth as well.
+
+**Checks.** Independent reviews addressed the upper truncation and placing disjoint subtrees in the lower bound. In the test script two reversed comparisons involving reciprocal weights were corrected before the final run. It verifies 317,485 strict inequalities and 15,984 inverse endpoints with integer arithmetic. Numerical checks of the calculus are separate.
+
+**Gap.** This relates two features of a possible counterexample. It does not constrain the growth rate tightly enough to rule out any escaping component. Can the same paths meet the necessary first-visit conditions?
