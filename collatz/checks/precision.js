@@ -92,3 +92,18 @@ for(let x=1n;x<=65536n;x++){
 console.log("units tested",tested);
 for(let i=0;i<2;i++)console.log("maximum suffix, [start,target,date,peak,site]",
   largest[i],JSON.stringify(example[i]));
+// An incorrect digit prediction can change a residue discrepancy by three.
+{
+  const n=16n, width=1n<<n, start=32769n, x=start+width-1n;
+  let y=x, mult=1n;
+  for(let i=0n;i<n;i++){
+    if(y%2n){y=(3n*y+1n)/2n;mult*=3n;}else y/=2n;
+  }
+  const offset=y*width-mult*x, predicted=y-mult;
+  check(predicted*width>=mult*start && predicted*width<mult*(start+width),"prediction interval");
+  const guess=(width*predicted-offset)/mult;
+  check((width*predicted-offset)%mult===0n && guess===32768n && y===5n,"predicted source");
+  const score=a=>a%3n===0n?2:-1;
+  check(score(x)-score(guess)===3,"residue discrepancy");
+  console.log("exception [source, predicted source, change]",String(x),String(guess),3);
+}

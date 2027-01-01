@@ -1215,3 +1215,9 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested 16,384 paths at six horizons through 512 shortcut steps. At date 256 every sampled path had visited 1 twice, yet all still had positive finite remainders.
 
 **Gap.** No proof that the limiting remainder is zero. Even zero would allow additional cycles. Next, look for a bound on the remainder from the strict recurrence that does not require deciding future visits.
+
+## 2027-01-01 · 10:56 Toronto · Correction to the prediction error in Note 114
+
+[Corrected appendix](notes/114-precision.md) · [Regression check](checks/precision.js)
+
+An exceptional prediction can replace a score of 2 with $-1$. The per-start change bound is 3. The updated check exhibits this at 98,304. The block constant 10 still covers all the exceptional terms, leaving the error estimate and later results unchanged.

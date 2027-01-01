@@ -135,7 +135,9 @@ $$
            3\sqrt{I(n,1)}+10(n+1)2^{-n/16}.
 $$
 In fact the predicted discrepancy is bounded by the first term by Cauchy–Schwarz. The prediction exceptions in Note 106 §4 have total proportion at most
-$e^{-n/18}+(n/4)3^{-n/6}+3^{-n/6}+2^{-n}$ by Hoeffding, Markov and an endpoint count. Each changes the summand by at most 2.
+$e^{-n/18}+(n/4)3^{-n/6}+3^{-n/6}+2^{-n}$ by Hoeffding, Markov and an endpoint count. Each changes the summand by at most 3 since its possible values are $-1,0,2$. Thus the contribution is bounded by $3(3+n/4)2^{-n/16}\le10(n+1)2^{-n/16}$.
+
+**Correction, 1 January 2027.** An earlier version used 2 for this single change. With $n=16$ the block starting at 32,769 ends at $x=98{,}304$. The actual output is 5 with one odd step, but the prediction interval selects 2, giving inferred source 32,768. For residue zero and the full event the score changes from 2 to $-1$. The check script reproduces this example. The displayed block estimate and (1) are unchanged.
 
 In a cell with ratio $W=2^t3^{-j}>2^{t/16}\ge2^{4n}$, the input interval has at most $9W$ integers since $1/(3(2^{1/16}-1))<8$. For an allowed odd extension, dropping the early comparisons adds paths with more than the fraction $0.58$ of odd steps on one of at most $n$ intervals of length at least $n$. On complete blocks of $2^{2n}$ starts this costs a proportion at most $n e^{-2(0.08)^2 n}$. If the extension is forbidden then $J_n>((15/16)n-(\theta-15/16))/\theta>0.55n$ for $n\ge16$, costing at most $e^{-2(0.05)^2 n}$ on complete $2^n$ blocks. Each of the exponentials is at most $2^{-n/160}$. A leftover block costs at most $2\cdot 2^{2n}/W$ after normalization. With the factor $1/2$ for the extension error, both cases are bounded per cell by
 $$
