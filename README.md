@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A large disagreement count can come from a single changed edge**](collatz/notes/077-bottleneck.md)
+
+A path from 127,456,255 reaches 1 in 593 shortcut steps. Eighteen of its representatives pass through one edge with unusually little weight. We used this example to check a family of obstructions and worked out how strong a bound would be enough for convergence.
+
+[Read the argument](collatz/notes/077-bottleneck.md) · [Verify the example](collatz/checks/bottleneck.js)
+
+### Earlier results
+
 [**A finite tripling test using a representative of each path**](collatz/notes/076-representatives.md)
 
 Find one representative on each path, then give that representative a height limit. Under the cited research assumptions this finite test preserves the leading count of permanent disagreements between a number and its triple. The remaining obstacle is proving that the count grows slowly enough.
 
 [Read the reduction](collatz/notes/076-representatives.md) · [Check the examples](collatz/checks/representatives.js)
-
-### Earlier results
 
 [**When raising a height cap creates disagreements**](collatz/notes/075-transitions.md)
 

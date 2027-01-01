@@ -815,3 +815,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Replayed both arms in two small octaves and on the 54 selected heads of Note 049. The two small octaves gave only the representative 1. All selected pairs had different representatives. At cap 64, 43 of those pairs appeared to disagree even though every sampled orbit reached 1.
 
 **Gap.** No effective onset for the approximation is known here. The next target is an upper bound on the normalized finite count along an unbounded sequence. The stress cases show why extrapolating from a finite run cannot certify it.
+
+## 2027-01-01 · 06:33 Toronto · Local changes and the cost of peak control
+
+[Argument](notes/077-bottleneck.md) · [Integer replay](checks/bottleneck.js)
+
+**Result.** On the graph of consecutive unit heads, a uniform linear comparison between disagreement and changed-edge weight fails under the realization result in Note 049, even in the component of 1. Independently, a uniform positive power estimate is equivalent to convergence with a polynomial bound on peak heights. An estimate tending to zero at any rate is equivalent to convergence alone.
+
+**Checks.** A path of 593 shortcuts from 127,456,255 gives 18 successive heads through 25,143,901,343. Their combined reciprocal weight exceeds 611.951 times the weight of the last head before 1. Recomputed all tilted minima and transitions using integers.
+
+**Gap.** There is no proof yet that a small total weight of changed edges forces small disagreement. The example rules out one linear strategy, while leaving the weaker criterion open.
