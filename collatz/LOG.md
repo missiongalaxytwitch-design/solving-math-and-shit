@@ -1547,3 +1547,5 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 [Second implementation](checks/shifted-cuts-exact.js) · [Details in §8](notes/148-shifted-cuts.md)
 
 Without diagonal sharing or bit truncation, 202,903,530 queries in rows 232 through 238 produced eight positive gaps in the outer interval. All eight failed the exact size or divisibility test. The control flagged the discarded row. This is a separate implementation of the same reduction. The first eight rows and imported inputs remain outside this replay.
+
+**Additional checks.** Rows 227 and 228 passed a further 2,338,972 exact queries, bringing the second implementation to nine rows. All eight candidate gaps remain confined to row 232.

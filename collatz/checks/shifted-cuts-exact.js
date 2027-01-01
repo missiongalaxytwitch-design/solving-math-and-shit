@@ -88,4 +88,4 @@ catch (error) {
 if(!flagged)throw Error("missed positive control");
 console.log("control flagged");
 // Row number, queries, exact candidates in the fractional interval.
-for(const r of [[238,78,52,15,43],[237,82,43,20,40],[236,87,41,20,39],[235,93,42,18,39],[234,98,40,97,36],[233,103,35,88,35],[232,154,63,13,46]])audit(...r);
+for(const r of [[227,183,37,167,37],[228,178,39,176,38],[238,78,52,15,43],[237,82,43,20,40],[236,87,41,20,39],[235,93,42,18,39],[234,98,40,97,36],[233,103,35,88,35],[232,154,63,13,46]])audit(...r);
