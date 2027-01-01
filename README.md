@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How many tilted minima can reach a specified one?**](collatz/notes/050-abundance.md)
+
+Under the stated inverse-path estimates, each fixed ternary unit class contains many examples reaching any given head. An additional entropy estimate gives a power lower bound with every exponent below 0.6113265982. The constants can depend on the number of prescribed digits.
+
+[Read the conditional proof](collatz/notes/050-abundance.md) · [Run the checks](collatz/checks/abundance.js)
+
+### Earlier results
+
 [**Can a terminal remainder distinguish a path that misses 1?**](collatz/notes/049-reach.md)
 
 All 54 classes prime to three modulo 81 have verified examples that remain tilted minima forever and reach 1. Assuming two results from the cited inverse-path manuscript, every such class at every ternary precision contains arbitrarily large examples reaching any chosen head.
 
 [Read the conditional proof](collatz/notes/049-reach.md) · [Check the 54 witnesses](collatz/checks/reach.js)
-
-### Earlier results
 
 [**How long can a finite minimum imitate a permanent one?**](collatz/notes/048-windows.md)
 

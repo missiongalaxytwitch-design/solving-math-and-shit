@@ -545,3 +545,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Independently of the manuscript inputs, exact integer replay of 54 heads covers every unit modulo 81. Also verified the 24 eligible preceding rises. Ran the JavaScript in V8. Inspected the Lean source for the cost statement without rebuilding it.
 
 **Gap.** This test allows the starting integer to change. The same construction would work in any other component. Next quantify the cost in starting height.
+
+## 2027-01-01 · 04:06 Toronto · Counting heads reaching one specified value
+
+[Conditional proof](notes/050-abundance.md) · [Checks](checks/abundance.js)
+
+**Conditional result.** Given the inputs in Notes 049–050, for any fixed unit class and any head $z$ there are at least a constant times $(X/z)^\beta$ heads up to $X$ in that class reaching $z$, once the ratio is large. Every fixed $\beta<0.6113265982$ works. The bound persists under any fixed parity prefix with strictly positive tilted log gain on all its nonempty prefixes.
+
+**Checks.** Enclosed the limiting exponent by integer arithmetic. Inverse replay from 1 gives a strict score record for 44 of the 54 actual heads. The other ten show that the record condition is only sufficient. Script run in V8.
+
+**Gap.** The constants can depend on the prescribed digits. The result supplies no exclusion of a single exceptional component or estimate uniform in growing precision.
