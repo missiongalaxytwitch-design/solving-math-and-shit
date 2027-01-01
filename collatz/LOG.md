@@ -1261,3 +1261,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Enumerated the finite exclusions at twelve parameter pairs. Direct inverse enumeration confirmed the residue tests through depth 12. A separate review reproduced Note 119's four intervals and 319,962 graph checks.
 
 **Gap.** This controls the cutoff effect. A genuine failure would still add weight. Next, separate that weight from very high excursions of successful starts.
+
+## 2027-01-01 · 11:33 Toronto · A reciprocal count below a ceiling
+
+[Proof](notes/121-octave.md) · [Checks](checks/octave.js)
+
+**Result.** The weighted upper half of the range, restricted to paths staying inside through their tilted minimum, approximates each unit head's mass with relative error $O_{a,b}(E_a(X/y))$. Only doubling can take a strict inverse branch outside. Counting these crossings gives the exact identity (3). Restricting further to full success below the ceiling gives a positive statistic $B(X)$ tending to $p$.
+
+**Checks.** Verified inverse child totals by date and head at 13 ceilings through 262,144. Recomputed 2,893 tilted minima directly. A separate review of the argument suggested the shorter telescope in §2.
+
+**Gap.** Successful heads that climb above the ceiling have unknown total mass. Next, estimate the normalization error in the entire prefix count independently of the individual head estimates.

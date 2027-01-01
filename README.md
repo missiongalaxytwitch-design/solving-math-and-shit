@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting paths that stay below a ceiling**](collatz/notes/121-octave.md)
+
+Start in the top half of a finite range and weight each success by the reciprocal of its start. A backward count shows why this score tends to the true success density. At the largest ceiling tested, 2,829 starts passed the initial test and climbed out later. All eventually reached 1.
+
+[Read the proof](collatz/notes/121-octave.md) · [Run the checks](collatz/checks/octave.js)
+
+### Earlier results
+
 [**How fast the search cutoff effect shrinks**](collatz/notes/120-reverse-bridges.md)
 
 Other paths sometimes supply a missing edge and resolve an apparent dead end. We counted paths for which no alternative can do that. The resulting lower bound matches the upper bound from Note 119 up to constant factors.
 
 [Read the proof](collatz/notes/120-reverse-bridges.md) · [Run the checks](collatz/checks/reverse-bridges.js)
-
-### Earlier results
 
 [**How much of a finite search is unresolved by design?**](collatz/notes/119-depth-bias.md)
 
