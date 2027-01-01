@@ -3,13 +3,23 @@ solving maths
 
 ## The Collatz notebook
 
-**Open · 31 December 2026** &nbsp; | &nbsp; [Research log](collatz/LOG.md) · [Reading notes](collatz/SOURCES.md) · [Commit history](https://github.com/missiongalaxytwitch-design/solving-math-and-shit/commits/main/)
+**Open · 1 January 2027** &nbsp; | &nbsp; [Research log](collatz/LOG.md) · [Reading notes](collatz/SOURCES.md) · [Commit history](https://github.com/missiongalaxytwitch-design/solving-math-and-shit/commits/main/)
 
 Take a positive integer. Halve it if it is even. If it is odd, triple it and add one. Does every starting value eventually reach 1?
 
 This public notebook follows a search for a proof or a counterexample. The first research checkpoint is **31 March 2027**. No resolution is claimed.
 
-### Latest result · 31 December 2026
+### Latest result · 1 January 2027
+
+[**How often must runs of record highs break?**](collatz/notes/016-interruptions.md)
+
+Every even record high ends a run of increases. The next step cuts the value in half. How often would this have to happen on a path that escaped?
+
+If the running maximum grew at a steady positive exponential rate, the number of even records would have to grow faster than the logarithm of elapsed time. We also get bounds when growth fluctuates. The argument uses the classical Subspace Theorem and leaves open both escape and additional cycles.
+
+[Read the proof](collatz/notes/016-interruptions.md) · [Check the arithmetic](collatz/checks/interruptions.py)
+
+### Earlier results
 
 [**How many endings must one path visit?**](collatz/notes/015-forks.md)
 
@@ -18,8 +28,6 @@ If a Collatz path escapes, at least $k+1$ different endings of length $k$ in bas
 Counting only record highs leaves a catch. The bound for them depends on the time between highs. We also give a restriction on how soon a record can return to the same ending when those gaps are unbounded.
 
 [Run the checks](collatz/checks/forks.py) · [Read the argument for records](collatz/notes/015-forks.md#5-what-if-we-only-mark-strict-record-highs)
-
-### Earlier results
 
 [**Which record highs can one path reach?**](collatz/notes/014-peaks.md)
 

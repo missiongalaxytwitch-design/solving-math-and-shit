@@ -195,3 +195,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Verification and limit.** Checked 532,682 finite windows, 638,664 triples of words in the two-cycle calculation, and 65,534 offset ranges at the individual word level. A formal sequence with increasingly long odd runs attains the infinite lower bound at every depth. It need not come from an integer.
 
 **Next.** How often must a record deviate from its unique short return? Test whether a sparse collection of record endings forces long excursions often enough to limit growth on a positive orbit.
+
+## 2027-01-01 · 00:03 Toronto · Counting even records on one path
+
+[Working proof](notes/016-interruptions.md) · [Exact arithmetic](checks/interruptions.py)
+
+**Finding.** If the logarithm of the running maximum divided by time tends to a positive number on an escape, the number of even records must grow faster than logarithmically. The same conclusion follows if the proportion of steps setting new records tends to a positive number. We give quantitative restrictions for irregular growth too. No hypothesis on the number of recurring residues is needed to count even records.
+
+**Mechanism.** The finite-place Subspace Theorem bounds how long an escaping path can follow a bounded number of periodic stretches with a bounded number of arbitrary interruptions. The proof counts the part of each interruption's affine offset left after removing factors of 2 and 3. Applying the short-gap graph from Note 015 extends the result to longer gaps when few record residues recur.
+
+**Checks.** Tested 3,150 mixed partitions, 7,435 paths with records, and 298 examples showing why a long gap treated as one word can be costly. Those examples also split into just four simple runs, so the loss can disappear after repartitioning.
+
+**Next.** Can each long gap be partitioned into a bounded number of pieces with a lower total cost, even if its parity word has no obviously long repetitions? The present proof needs a fixed bound on the number of pieces.
