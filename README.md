@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How much longer can the neighbor take?**](collatz/notes/100-neighbor.md)
+
+Stop when one of two neighbors at or above 128 first reaches 1. If the other has taken at most twelve more odd steps, it either reaches 1 within 329 further shortcuts or has already repeated on a different cycle. Its current value distinguishes the cases. The test leaves larger gaps open.
+
+[Proof and examples](collatz/notes/100-neighbor.md) · [Run the census](collatz/checks/neighbor.js)
+
+### Earlier results
+
 [**A sharp gap between two routes to 1**](collatz/notes/099-branches.md)
 
 If neighboring starts at or above 128 both reach 1 and take different routes into 8, the one using 16 must arrive at least five shortcut steps earlier or at least three later. This general bound uses a published delay record. Both endpoints occur in small examples checked directly.
 
 [Proof and assumptions](collatz/notes/099-branches.md) · [Run the integer checks](collatz/checks/branches.js)
-
-### Earlier results
 
 [**What would a rate in the coin comparison prove?**](collatz/notes/098-delays.md)
 

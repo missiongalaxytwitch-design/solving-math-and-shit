@@ -1045,3 +1045,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the integer certificate and the census below $2^{20}$. All 67,725 eligible pairs in this range meet the restriction. Both endpoint gaps occur. The large external search was not replayed.
 
 **Gap.** The restriction concerns two successful paths. Can it constrain counts that include an unresolved neighbor?
+
+## 2027-01-01 · 09:07 Toronto · A finite test for an unfinished neighbor
+
+[Proof](notes/100-neighbor.md) · [Checks](checks/neighbor.js)
+
+**Result.** At one neighbor's first arrival, an excess of at most twelve odd departures on the other path forces a decision. It reaches 1 within 329 more steps or has already repeated on an extra cycle. A simple count bound excludes the second case on short observations. This uses the local part of Note 099. A separate exclusion of an excess of exactly one uses its external premise.
+
+**Checks.** Verified 2,096,894 ordered pairs in the local range. All 15,801 outside the decision range still reached 1.
+
+**Gap.** An escape forces a large excess, but large excesses also occur on ordinary late arrivals. Try ranking the pair earlier in the descent.
