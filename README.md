@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**Long runs with a prescribed first arrival**](collatz/notes/161-land-blocks.md)
+
+Choose a sufficiently late ordinary step. The working proof gives exponentially long runs of consecutive starts that first reach 1 on exactly that step. It works for any target prime to three. If any start fails, the argument forces runs of consecutive failures of length at least $X^\beta$ in every sufficiently large $[X,2X)$ for some $\beta>0$. Excluding such runs remains open.
+
+[Exact replay of six 4,096-member blocks](collatz/checks/land-blocks.js) · [How the paths merge](collatz/notes/160-steering.md)
+
+### Earlier results
+
 [**Choosing a shift that merges a whole block**](collatz/notes/160-steering.md)
 
 A working proof gives a placement for any block of $D$ consecutive starts so that they meet with equal odd counts in $O(\log D)$ steps. For the special shifts that certify convergence, the first passing scale is comparable to the longest original stopping time. The construction still needs a time budget to guarantee that a given start is caught.
 
 [Constructor and direct replay](collatz/checks/steer.js) · [The one-sided test](collatz/notes/158-shifted-blocks.md)
-
-### Earlier results
 
 [**Can visits to 5 tell us which starts reach 1?**](collatz/notes/159-visit-five.md)
 

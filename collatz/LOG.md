@@ -1685,3 +1685,9 @@ With 5 made absorbing, compare visits before a common deadline at three nearby p
 [Proof](notes/160-steering.md) · [Construction and replay](checks/steer.js)
 
 The working linear-length construction merges all formulas $3^j u+b$ with $0\le j\le R$ and $|b|\le2^R$ by choosing $O(R)$ low bits. It gives exponential growth in the fixed odd-step block capacity and turns the quadratic typical scale in Note 158 into a linear scale for the first passing shift. The finite implementation uses greedy choices. A replay for the same 262,144 starts passed with 416 free bits. No bound on the longest stopping time for arbitrary widths follows.
+
+## 2027-01-01 · 17:12 Toronto · Setting both the destination and the clock
+
+[Working proof](notes/161-land-blocks.md) · [Replay](checks/land-blocks.js)
+
+Extending the digit estimate in Note 106 to progressions and balancing the counts after Note 160 gives exponentially long first-arrival blocks at every sufficiently late ordinary time, uniformly over targets prime to three. The note bounds the number of disjoint blocks, gives matching exponential rates for individual starts with about one odd departure per three ordinary steps, and treats a prescribed starting interval separately. Direct replay checked all 24,576 starts in six examples. The same reasoning would direct blocks to a hypothetical counterexample, so this cannot establish universal convergence by itself.
