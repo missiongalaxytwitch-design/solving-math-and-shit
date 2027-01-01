@@ -605,3 +605,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The V8 run covered 1,014,272 offset histories and 4,221 nonempty groups at first contact. Exactly 319 groups attained two states.
 
 **Gap.** The result concerns counts over a finite number of steps. The next question is how often one center can differ from every neighbor in its eventual outcome.
+
+## 2027-01-01 · 04:36 Toronto · The isolation radius and repeated doubling
+
+[Conditional argument](notes/056-isolation.md) · [Checks](checks/isolation.js)
+
+**Result under the cited pair law.** For a nonconstant invariant binary label of mean strictly between zero and one, condition on a multiple of $2^m$ having both immediate neighbors labeled oppositely. For $m$ growing more slowly than the square root of the quotient's bit length, the logarithm base two of the nearest matching distance, divided by $m$, tends in law to a uniform variable on $[0,1]$. With high conditional probability isolation persists for every one of the next $O(m)$ doublings, through a radius that doubles at each step.
+
+**Checks.** Ran 8,184 directed inequalities, 92,988 affine substitutions, 13,298 sorted edge checks and 60,928 distance comparisons in V8. The last comparisons use artificial labels invariant under doubling only.
+
+**Gap.** The external pair law remains an assumption of this deduction. Even accepting it, we lack an upper bound that would exclude the predicted isolation rate for membership in the basin of 1.

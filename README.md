@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How far away is the nearest matching outcome?**](collatz/notes/056-isolation.md)
+
+If a counterexample exists, a multiple of a large power of two could have a different outcome from every close neighbor. Under the cited pair law we calculate the frequency of these isolated centers. We also find that isolation would usually persist over many successive doublings.
+
+[Read the conditional argument](collatz/notes/056-isolation.md) · [Check the finite steps](collatz/checks/isolation.js)
+
+### Earlier results
+
 [**At most two states at first contact**](collatz/notes/055-crossings.md)
 
 A multiple of a high power of two starts with a long run of halvings. How quickly can its neighbors catch up in odd-step count? Even in an exponentially wide window, at any given step the neighbors first reaching a particular threshold occupy at most two distinct states.
 
 [Read the finite proof](collatz/notes/055-crossings.md) · [Check the bound](collatz/checks/crossings.js)
-
-### Earlier results
 
 [**Constructing many short inverse paths**](collatz/notes/054-reserve.md)
 
