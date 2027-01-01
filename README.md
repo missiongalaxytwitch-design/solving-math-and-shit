@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How many paths are still distinct after a specified time?**](collatz/notes/173-image-times.md)
+
+Record both the current number and the count of odd steps. Equal records stay equal. An elementary bound limits the number of different records at a sequence of explicit times, for intervals starting anywhere. A reverse construction shows why many records must still be present at early times.
+
+[Reproduce the counts](collatz/checks/image-times.py) · [Combined bound for failing components](collatz/notes/170c-collection-packing.md) · [A control with a second cycle](collatz/notes/172-shifted-times.md)
+
+### Earlier results
+
 [**Every finite list agrees after a shift. The infinite list does not.**](collatz/notes/172-shifted-times.md)
 
 The rule that subtracts one has a loop through 5. Yet a single shift of the clock makes any finite list of our arrival tests agree with the usual rule. With the clock fixed, their width-one arrivals occur on disjoint dates. This identifies exactly what is lost by averaging over time.
 
 [Check both rules](collatz/checks/shifted-times.py) · [How the arrival windows work](collatz/notes/171-arrival-window.md)
-
-### Earlier results
 
 [**When does a narrow window contain a start for every arrival time?**](collatz/notes/171-arrival-window.md)
 

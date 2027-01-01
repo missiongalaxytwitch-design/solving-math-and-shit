@@ -1821,3 +1821,13 @@ For any finite family of the arrival counts, changing the sign of the added one 
 [Collective packing proof](notes/170c-collection-packing.md) · [Exact certificate](checks/collection-packing.py)
 
 One escaping ray per component together with every extra cycle forms an injective collection; one arbitrary representative per component instead has controlled multiplicity only at the cyclic targets. The revised grid and analytic infinite tail bound the combined logarithmic losses of all extra cycles and selected unit escaping rays by 1/12, and the sum over components of their supremal distinct-visit losses (arbitrary starts) by 11/40. In particular the sum of every hypothetical cycle's shortcut defect is below 0.121, not merely each defect individually. A finite family whose observed reciprocal products multiply to at most 3/4 cannot consist of disjoint failing components. The checker verifies short odd cycle counts through 1024 at the verified minimum, 17,136 synthetic tail/cycle multiplicity cases and the exact rational grid. This uses the published verification and Note 170b, not density assumptions, and does not establish that there are no failures.
+
+## 2027-01-01 · 18:48 Toronto · Counting distinct images at specified times
+
+[Forward comparison and inverse lower bound](notes/173-image-times.md) · [Rational and trajectory checks](checks/image-times.py)
+
+An elementary argument restarts groups of paths on shorter translated intervals. A walk estimate controls the paths that never restart. This gives explicit time coefficients for eight rounds and a uniform bound at all rounds, including a summable endpoint estimate over an infinite selection of distinct records. The inverse result of Note 171 gives an interval of unit targets in the image. At twice the input bit length the lower and upper exponential rates are at least 0.93076888 and at most 0.95504285 respectively.
+
+**Checks.** Rational enclosures for all eight parameter pairs, 98,298 starts, 162 restart groups and three translated intervals covering 34 complete unit windows each passed.
+
+**Gap.** The cited Plasma manuscript gives a better eventual exponent with an unspecified time multiplier. Our clock estimates do not force every path to meet the path from 1. Whether the lower rate at twice the bit length is sharp remains open.
