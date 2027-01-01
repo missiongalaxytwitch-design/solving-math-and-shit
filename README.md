@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How small a change can manufacture a cycle?**](collatz/notes/094-two-output.md)
+
+Swap the outputs at two large odd inputs. We find how little the outputs can change while creating a cycle of limited length, even with long forward and backward checks intact. All the examples reach 1 under the original Collatz rule. They show exactly where one possible proof strategy loses information.
+
+[Read the construction](collatz/notes/094-two-output.md) · [Run the checks](collatz/checks/two-output.js)
+
+### Earlier results
+
 [**When does the number of runs peak?**](collatz/notes/093-run-profile.md)
 
 Mark each start that has reached 1 by a deadline. Count changes between neighboring marks. Under the cited results, any counterexample would move the peak of this count later. We derive a test using just two deadlines and an exact count of how new successes join earlier runs.
 
 [Read the proof](collatz/notes/093-run-profile.md) · [Run the checks](collatz/checks/run-profile.js)
-
-### Earlier results
 
 [**Two deadlines with the same predicted pass rate**](collatz/notes/092-paired-deadlines.md)
 
