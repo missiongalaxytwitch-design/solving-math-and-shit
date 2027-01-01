@@ -105,3 +105,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Verification.** The decision procedure agreed with 868 physical searches. We also independently searched every position of six example paths. Each had its first meeting at the predicted endpoint under its specified allowance. Larger allowances can change which meeting comes first.
 
 **Gap.** The start 7 avoids the entire family of shifted targets yet meets the orbit of 3 at step seven. Detecting all small visitors to one family of sites is insufficient. Investigate what would force a single hypothetical escaping orbit to return to the sites accessible to this method, or what constraints would obstruct that return. Account separately for nontrivial cycles.
+
+## 2026-12-31 · 23:00 Toronto · Testing patterns on a single trajectory
+
+[Finite identity checks](checks/marks.py) · [Live commit history](https://github.com/missiongalaxytwitch-design/solving-math-and-shit/commits/main/)
+
+**Question under investigation.** On a hypothetical escaping trajectory, how often can a small change to a term produce a number made mostly of powers of a few fixed primes? This includes the shifted powers of two and three that occur in the earlier tests.
+
+**Experiment.** The script tries small affine expressions $ax+b$ using two orders of witness selection, then groups exact matches along the trajectory. On 1,000 finite prefixes it checked 27,472 selected sites with multiplicity and 12,923 exact links. It also checked 18 cases on the known cycle and five single runs up to 256 odd steps. All integer identities passed.
+
+**Status.** The proof in progress separates exact matches from gaps where the orbit must visit a relatively small value. No escaping trajectory was observed or assumed to exist in the experiment. The checks test finite identities only.
