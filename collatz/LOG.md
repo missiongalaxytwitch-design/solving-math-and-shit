@@ -1749,3 +1749,9 @@ For nonconstant invariant labels, a compression of all sufficiently large digit 
 [Working proof](notes/168-tripling-series.md) · [Checks](checks/tripling-series.js)
 
 For every nonconstant invariant binary label, sum over positive $v\equiv5\pmod6$ where $v$ and $3v$ differ in a specified direction. Weight $1/(v(\log_2 v)^p)$ gives divergence for $p\le1/2$ and convergence above it. The argument combines one-path averaging on small intervals with the directed paths of Notes 069–071. It avoids a two-path asymptotic assumption. A quantitative version gives a uniform lower bound on cuts of a finite graph over very large windows. The visit-5 control through 6,291,456 shows why this alone cannot detect escape. The reach-1 series at the threshold remains undecided.
+
+### 2027-01-01 · 18:04 Toronto · A spectral compactness obstruction
+
+[Octave rotation and spectrum](notes/167a-octave-spectrum.md) · [Reproduction](checks/scale-spectrum.py)
+
+Without any matrix hypothesis, the working pair-merger estimate gives uniform coarse equidistribution of a binary orbit label in logarithmic octaves. Using the positive lower predecessor density result, a nonconstant label must retain variance while its low Fourier energy vanishes through a growing frequency cutoff. A single strongly convergent subsequence of the reach-1 profiles would therefore settle the conjecture. Synthetic resonant profiles show why rotation estimates by themselves cannot prove compactness. Exact integer partitions and numerical integrals passed on five octaves of the visit-5 control. No Lean verification or universal convergence is claimed.
