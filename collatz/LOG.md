@@ -1713,3 +1713,9 @@ An invariant scalar digit-matrix product over any field is constant. Carry calcu
 [Working proof](notes/163-digit-tables.md) · [Finite tests](checks/digit-tables.js)
 
 Compressing a table at a point where deleting either boundary preserves its rank would extend the labels far enough to use Note 162. This gives quantitative rank bounds in the event of a counterexample. A minimum-rank product and an exact-length span argument exclude zero versus nonzero tests in any base with bounded dimension. For signs alone the note gives two sufficient recurrence conditions. Reconstruction and span checks passed over the field of two elements.
+
+## 2027-01-01 · 17:33 Toronto · Superlinear time to meet with equal counts
+
+[Construction](notes/164-slow-mergers.md) · [Integer certificate](checks/slow-mergers.py)
+
+A delay in the relative positions of two adjacent paths repeats for as many rounds as desired. At each sufficiently large exact odd count $J$ the first counted meeting can take order $J\log J$ steps or more. The certificate covers 19,683 differences. Three ordinary and shortcut replays agreed with the predicted dates.

@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How long can neighbors stay apart?**](collatz/notes/164-slow-mergers.md)
+
+Even adjacent starts can take at least $J\log_2 J-J\log_2\log_2 J-O(J)$ shortcut steps to meet with equal counts of $J$ odd moves. A bound proportional to $J$ would miss some pairs. The known upper bound here is quadratic.
+
+[Certificate and direct replay](collatz/checks/slow-mergers.py) · [Upper bound](collatz/notes/161a-merger-census.md)
+
+### Earlier results
+
 [**How much information must the digits carry?**](collatz/notes/163-digit-tables.md)
 
 If even one start fails, a table of exact outcomes indexed by leading and trailing digits must eventually have rank at least linear in the digit count. For bounded scores with a fixed margin the lower bound is logarithmic. A separate argument rules out fixed-size zero tests in that case. Unrestricted sign tests remain open.
 
 [Finite checks](collatz/checks/digit-tables.js)
-
-### Earlier results
 
 [**How far can a fixed set of digit matrices go?**](collatz/notes/162-digit-matrices.md)
 
