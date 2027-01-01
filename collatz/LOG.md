@@ -77,3 +77,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Failed relaxation.** Replacing $3r$ by $2r$ fails. The starts 125007036415 and 125007036411 meet at clock 40 despite the first pattern having maximal odd count at its offset. The example extends to an infinite progression.
 
 **Next.** Isolate the contribution of the negative cycle through $-5$ and test whether the gap below $3r$ can grow with $r$.
+
+## 2026-12-31 · The growing cost of a visit through the negative cycle
+
+[Proof and constants](notes/006-cycle.md) · [Integer test](checks/threshold.py)
+
+**Finding.** The failure at $t=24,r=12$ in Note 005 relies on the signed cycle through $-5$. A competing suffix using that cycle must have enough even inputs $e$ to satisfy $r<2(\log_{3/2}3)^e$. The reason is that the offset remains odd over an odd denominator through all nonempty partial sums. Bounding the size of the next significant term gives an explicit restriction.
+
+**Consequence.** For large $r$ the classification still works with an opening run shorter than $3r$ by a logarithmically growing amount. For $r=1000$ the integer test reduces the sufficient length from 3000 to 2991. These are guarantees about finite windows, and the density bound is still conditional on the chosen binary pattern.
+
+**Next.** Seek stronger arithmetic restrictions on the three-cycle case. Separately, test how much of the density argument can be converted into deterministic statements about individual starts.

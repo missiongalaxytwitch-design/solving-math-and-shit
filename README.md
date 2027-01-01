@@ -17,6 +17,10 @@ After an opening run of odd inputs, we can test which patterns guarantee a meeti
 
 [Replay the pattern test](collatz/checks/offsets.py) · [Check the density calculation](collatz/checks/shift_bounds.py) · [See where the test breaks](collatz/notes/005-patterns.md#7-a-failure-outside-the-range)
 
+[**A shorter opening run still suffices**](collatz/notes/006-cycle.md)
+
+The two starts that break a naive extension are just four apart. Their paths point to a constraint on the competing pattern. Using that constraint, we can shorten the required opening run by an amount that grows with the number of even inputs. [Check the threshold](collatz/checks/threshold.py).
+
 ### Earlier results
 
 [**How often is the first meeting at step three?**](collatz/notes/004-third.md)
