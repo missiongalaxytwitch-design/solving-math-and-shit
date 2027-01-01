@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A finite test for each level of the escape problem**](collatz/notes/028-ladders.md)
+
+Could one path keep growing without bound? The working proof turns that question into a sequence of increasing thresholds. Each threshold can be computed in finitely many steps. Ruling out escape requires proving that the sequence has no finite ceiling.
+
+The lowest cutoff comes from the start 27 for ranks 5 through 17. At rank 18 the minimizing start jumps to 4,255. Two calculations agree on the first 25 exact thresholds. The finite data cannot establish the long-term trend, and a separate argument would be needed to exclude another cycle.
+
+[See the table](collatz/data/thresholds.csv) · [Read the finite test](collatz/notes/028-ladders.md#3-a-finite-test-at-every-rank) · [Run the checks](collatz/checks/ladders.py)
+
+### Earlier results
+
 [**Following both partners through several stretches**](collatz/notes/027-projection.md)
 
 Two pairs of numbers can share a total and then have different totals after a single Collatz step. Keeping track of the range of new totals lets us follow both numbers much farther.
@@ -18,8 +28,6 @@ Two pairs of numbers can share a total and then have different totals after a si
 For an interval of $D$ integers the working proof improves the bound on pairs from two simple trajectories from $O(D^{0.9261})$ to $O(D^{0.91584})$. There is also a result for pairs whose totals are only close together.
 
 [See the estimates](collatz/notes/027-projection.md#1-bounds) · [Check the calculations](collatz/checks/projection.py)
-
-### Earlier results
 
 [**How much of a climb survives the next drop?**](collatz/notes/026-retained.md)
 

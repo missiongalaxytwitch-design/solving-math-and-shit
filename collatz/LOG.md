@@ -325,3 +325,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Method and checks.** Preserve the relation between the two outputs as an interval of possible sums. A lower bound at every prefix keeps this interval narrow through repeated steps. Exact comparisons give contradictions in nine, five and eight rounds respectively for hypothetical sufficiently large matchings. The programs verify the parity vector and 18,507 small examples of the projection formulas.
 
 **Open.** No argument yet forces an escaping path to contain large matchings. Can the distribution of the sums inside the interval improve the count?
+
+## 2027-01-01 · 01:48 Toronto · A finite threshold at each rank
+
+[Working proof](notes/028-ladders.md) · [Threshold table](data/thresholds.csv) · [Exact checks](checks/ladders.py)
+
+**Finding.** Split parity words at successive future minima of the multiplier $3^p/2^n$. For rank $R$, the least normalized endpoint $K_R$ over words made from $R$ blocks exists, is computable and increases strictly. An unbounded positive orbit exists exactly when these thresholds stay bounded. The proof also gives an equivalent test on intervals of integers inside a family of 3-adic residue covers.
+
+**Checks.** Two methods agree on all 25 thresholds at or below 100,000. Direct enumeration through word length 14 tests the factorization and the correspondence between residue hits and positive paths. Artificially limiting word length misses some hits, even at cutoff 32.
+
+**Limit.** The covers shrink exponentially in measure but have a limsup of positive Hausdorff dimension even when every ordinary integer is eventually absent. Neither consideration decides membership at zero. A proof must force unbounded threshold growth or produce a genuine escape. Positive cycles remain a separate issue.
