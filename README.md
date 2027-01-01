@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A single arrival date tests both kinds of failure**](collatz/notes/108-slopes.md)
+
+We can test for escape and additional cycles together by looking at starts that first reach 1 on a single date. The error bound shows how much of the distribution we can resolve. We still have to determine the mass at zero.
+
+[Read the argument](collatz/notes/108-slopes.md) · [Run the checks](collatz/checks/slopes.js)
+
+### Earlier results
+
 [**The limiting peak and the density of escape**](collatz/notes/107-density.md)
 
 The largest group in our finite experiment has a limiting share. It vanishes exactly when no orbit escapes. We give a direct proof and a formula for the limiting frequencies. Showing that the share vanishes and ruling out other cycles both remain open.
 
 [Read the proof](collatz/notes/107-density.md) · [Run the checks](collatz/checks/record_density.js)
-
-### Earlier results
 
 [**One inverse layer captures the accumulated record weight**](collatz/notes/106-layer.md)
 

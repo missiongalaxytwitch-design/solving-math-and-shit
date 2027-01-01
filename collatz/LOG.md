@@ -1125,3 +1125,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the small starting range through 128. Compared forward and backward counts through date 22 on four targets, with starts through 65,536. Checked the signed recurrence at eight cutoffs per transition.
 
 **Gap.** We have no proof of decay of the peak. Even decay would leave additional cycles to exclude. The stronger exponent and the neighboring-path law in earlier work retain their separate hypotheses.
+
+## 2027-01-01 · 10:12 Toronto · Critical slopes at one arrival date
+
+[Proof](notes/108-slopes.md) · [Checks](checks/slopes.js)
+
+**Result.** Weight first arrivals by the reciprocal of the start and mark the minimum ratio of log site to time remaining. On slopes above $c$ the total absolute error at date $n$ is $O_N(n^{-N}+2^{-gcn})$ for every fixed $g<0.05004447$. Taking $c=(\log_2 n)^2/n$ gives a full Collatz criterion that includes extra cycles.
+
+**Checks.** Two exact enumerations agree on the start and earliest minimizing site of all 181,902 slow arrivals at date 96, and on the smaller layers at 80 and 88.
+
+**Gap.** The bound measures a shrinking interval about zero. We do not know that the limiting mass there vanishes.
