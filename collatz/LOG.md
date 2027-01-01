@@ -735,3 +735,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified all 415 words, 1,593 disjoint output progressions and the stationary integer inequalities on 3,888 input classes. The minimum weight after stabilization is 36,508 out of 100,000.
 
 **Gap.** The control label for visiting 5 also has growing disagreement counts. An argument distinguishing global invariance at every edge from invariance with one missing edge would address a limitation of this method.
+
+## 2027-01-01 · 05:47 Toronto · Directed comparisons within a finite interval
+
+[Working proof](notes/069-annulus.md) · [Path tables and verifier](checks/annulus.js)
+
+**Result.** Ordinary edges together with directed comparisons at $5\bmod6$ arguments connect every pair of units in $[3D+1,6D+2]$ in both directions while staying within $[D/30000,2000000D]$. This forces both disagreement orientations at every sufficiently large scale for any eventually invariant label that remains nonconstant on large units.
+
+**Checks.** Verified 632 paths replacing a reversed test and 307 connecting the two unit classes, including stride, constant, guard and size checks. Separate integer replays passed for three adjacent pairs per row.
+
+**Gap.** A nonconstant label with defects only on a finite list of odd multiples of three can escape the test. The indicator of visiting 5 has one defect on a unit and still exhibits both orientations. The two outcomes alone cannot decide convergence.

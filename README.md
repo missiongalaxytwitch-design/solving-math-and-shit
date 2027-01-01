@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Which differences can the tripling test detect?**](collatz/notes/069-annulus.md)
+
+If two large numbers coprime to three have different outcomes, a finite network of comparisons forces tripling disagreements in both directions. The proof also works when a few small edges are missing. We found exactly which exceptions escape this test.
+
+[Read the proof](collatz/notes/069-annulus.md) · [Verify both path tables](collatz/checks/annulus.js)
+
+### Earlier results
+
 [**A seventh-root lower bound on tripling failures**](collatz/notes/068-weights.md)
 
 One hypothetical failure would force many more at every larger scale. The proof uses 415 paths and checks that distinct paths never claim the same child. It also strengthens the finite experiment for visiting 5. No counterexample or contradiction is known here.
 
 [Read the proof](collatz/notes/068-weights.md) · [Run the exact checks](collatz/checks/weights.js)
-
-### Earlier results
 
 [**What the branching proof can detect in a finite graph**](collatz/notes/067-routing.md)
 
