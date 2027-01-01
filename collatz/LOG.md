@@ -895,3 +895,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The exact telescoping identity gave $17838-14315=3523$ rejections at the largest tested size. Separately, 4,360 apparent boundaries inside the specified basin at a finite cap all disappeared on direct replay.
 
 **Gap.** Neither the absence of these boundaries nor an incompatible upper bound for them is known here. Finite caps admit artificial boundaries.
+
+## 2027-01-01 · 07:13 Toronto · Repeated tests on a single minus path
+
+[Conditional proof](notes/085-switch.md) · [Integer checks](checks/switch.js)
+
+**Result.** Derived a conditional pair law for plus outcomes observed at different steps along a minus trajectory. The covariance is summable for geometrically spaced remaining times. Under the stated inputs a single plus failure would force arbitrarily many changes of the true plus label on almost all long sampled minus paths. A finite deadline test has an iterated limit of either 0 or 1.
+
+**Checks.** At the largest sampled octave all 65,536 starts passed five trials, with longest plus path 223 steps against a budget of 512. Using every switch time through step 70, 14,389 starts could visit both 5 and 85 on separate paths. The checker includes time-zero hits at the target.
+
+**Gap.** We still need a lower bound on the accepted fraction independent of the number of trials, along unbounded octaves. Neither visits obtained by changing rules nor finite passes give a proof for the original problem.

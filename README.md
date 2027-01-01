@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Changing the rule once along a descent**](collatz/notes/085-switch.md)
+
+Take a few steps under the minus rule, then follow the plus rule from the value you reached. Changing the switch time gives a family of tests on the same starting integer. Under the research assumptions, their combined acceptance rate has a zero-or-one limit when the two limits are taken in order.
+
+[Read the argument](collatz/notes/085-switch.md) · [Run the finite test](collatz/checks/switch.js)
+
+### Earlier results
+
 [**Adjacent outcomes inside a specified minus basin**](collatz/notes/084-adjacent.md)
 
 An odd input sends the two rules to consecutive integers. This gives an exact test for plus failures among numbers that reach 5 under the minus rule. A conditional counting argument predicts how often those consecutive integers would disagree if Collatz fails.
 
 [Read the argument](collatz/notes/084-adjacent.md) · [Run the checks](collatz/checks/adjacent.js)
-
-### Earlier results
 
 [**Predicting a plus outcome from a minus trajectory**](collatz/notes/083-prediction.md)
 
