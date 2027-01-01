@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**At most two states at first contact**](collatz/notes/055-crossings.md)
+
+A multiple of a high power of two starts with a long run of halvings. How quickly can its neighbors catch up in odd-step count? Even in an exponentially wide window, at any given step the neighbors first reaching a particular threshold occupy at most two distinct states.
+
+[Read the finite proof](collatz/notes/055-crossings.md) · [Check the bound](collatz/checks/crossings.js)
+
+### Earlier results
+
 [**Constructing many short inverse paths**](collatz/notes/054-reserve.md)
 
 Notes 053–054 give proofs of the three outside inputs used in Notes 049–050. Together they explain why many genuine paths reaching 1 pass every fixed remainder test considered there. The same reasoning would apply to a different component if one exists. Proving that all paths meet remains open.
 
 [Read the argument](collatz/notes/054-reserve.md) · [Check the construction](collatz/checks/reserve.js)
-
-### Earlier results
 
 [**A stopping argument for the missing ternary digits**](collatz/notes/053-carry.md)
 

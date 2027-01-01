@@ -595,3 +595,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Verified the strict combinatorial margin at length 240 and tested 19,872 short histories with exact modular arithmetic in V8. Each of 27 full correction tables gave all 243 allowed source residues with multiplicity three. The small experiment tests the identities only.
 
 **Gap.** No effective onset for the low average cost was obtained. These are working proofs, without independent formal certification. The construction finds many predecessors of any chosen head and does not force different heads to meet.
+
+## 2027-01-01 · 04:33 Toronto · Two states at first contact
+
+[Finite proof](notes/055-crossings.md) · [Checks](checks/crossings.js)
+
+**Result.** For a window of radius $R<2^m$ around $2^m u$, at most two distinct shortcut states can first reach the centered odd-count threshold on any given date. The proof uses a restriction on every terminal segment of the parity sequence. It controls the smallest count over the whole punctured window without summing a tail bound over the initial neighbors.
+
+**Checks.** The V8 run covered 1,014,272 offset histories and 4,221 nonempty groups at first contact. Exactly 319 groups attained two states.
+
+**Gap.** The result concerns counts over a finite number of steps. The next question is how often one center can differ from every neighbor in its eventual outcome.
