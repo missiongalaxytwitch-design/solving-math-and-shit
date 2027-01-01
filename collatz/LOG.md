@@ -755,3 +755,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Evaluated 354,294 ternary classes and 2,467,584 block occurrences. An independent enumeration by exponent words agreed. At $Y=2^{27}$ the visit-5 example gave 220 distinct pairs meeting at 8, all within 69 steps on either arm.
 
 **Gap.** Every exact invariant gives zero such pairs, even a hypothetical nonconstant invariant. Connecting different components is still the obstacle.
+
+## 2027-01-01 · 06:02 Toronto · Counting disagreements by rotation
+
+[Proof](notes/071-rotation.md) · [Checks](checks/rotation.js)
+
+**Result.** A local inequality bounds the number of unequal $3b+1,3b+2$ pairs from below using the rarer color count and rational approximations to $\log_2 3$. The proof bounds both the number of runs and the measure of disagreement after a rotation. The directed paths from Note 069 convert the count into both orientations of tripling disagreements with bounded multiplicity.
+
+**Checks.** Exhausted 34,952 colorings up to complement for $D=1$ through $4$ and checked the visit-5 control up to $D=8192$. The argument was also reviewed separately for index ranges and constants.
+
+**Gap.** The estimate requires both colors and supplies no upper bound on how many disagreements an exact invariant could have.

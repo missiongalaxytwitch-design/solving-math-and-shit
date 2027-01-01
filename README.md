@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Counting disagreements by a circle rotation**](collatz/notes/071-rotation.md)
+
+Imagine coloring each number according to whether it reaches 1. If both colors occur often, how often must nearby numbers disagree? A rotation turns this question into counting how many times a regular grid can land in the same color.
+
+[Read the proof](collatz/notes/071-rotation.md) · [Run the checks](collatz/checks/rotation.js)
+
+### Earlier results
+
 [**What pairs that meet can tell us**](collatz/notes/070-defects.md)
 
 Two numbers can disagree on visiting 5 before they meet. They must agree on reaching 1. Counting such pairs gives three outcomes for labels with a finite number of defective edges. The proof includes a bound on how many starts reach a specified target within a given height and time.
 
 [Read the proof](collatz/notes/070-defects.md) · [Run the checks](collatz/checks/defects.js)
-
-### Earlier results
 
 [**Which differences can the tripling test detect?**](collatz/notes/069-annulus.md)
 
