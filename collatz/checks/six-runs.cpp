@@ -1,0 +1,220 @@
+// C++17, standalone. See Note 150. Build with optimizations enabled.
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <iostream>
+#include <stdexcept>
+#include <vector>
+using namespace std;
+using U=uint32_t;
+using L=uint64_t;
+void require(bool ok){ if(!ok) throw runtime_error("invariant failed"); }
+constexpr int lim=16;
+using Num=array<U,lim>;
+using Padded=array<U,lim*2>;
+using Shifted=array<Padded,32>;
+int d,H,w; // full scale 2^(32*d), at least 2^(2*W)
+vector<Shifted> powers;
+// Return the remainder. If modular, add a suitable multiple of
+// the modulus before dividing, so that the quotient is exact.
+U div3(Num& x,bool modular){
+  U carry=0;
+  if(modular){
+    L sum=0; for(int i=0;i<d;i++)sum+=x[i];
+    carry=U((3-sum%3)%3);  // 2^32 == 1 (mod 3)
+  }
+  for(int i=d-1;i>=0;i--){
+    L t=(L(carry)<<32)+x[i];
+    x[i]=U(t/3); carry=U(t%3);
+  }
+  return carry;
+}
+void init(int W){
+  d=max(2,(2*W+31)/32);
+  require(d<=lim && H<65536 && W<65536 && w>26 && w<63);
+  powers.clear(); powers.resize(H+W+1);
+  Num z{};z[0]=1;
+  for(int i=0;i<H;i++)require(div3(z,true)==0);
+  for(auto& row:powers){
+    for(int b=0;b<32;b++){
+      L carry=0;
+      for(int i=0;i<d;i++){
+        L t=(L(z[i])<<b)+carry;
+        row[b][lim+i]=U(t);carry=t>>32;
+      }
+    }
+    L carry=0;
+    for(int i=0;i<d;i++){
+      L t=L(z[i])*3+carry;
+      z[i]=U(t);carry=t>>32;
+    }
+  }
+}
+// Normalized fraction for a power of three with index i=H+exponent.
+// At nonpositive precision the fraction is zero.
+inline const U* digits(int i,int t){
+  int shift=32*d-max(0,t);
+  return &powers[i][shift%32][lim-shift/32];
+}
+// Add A-B. Below position 'first' the increment is zero.
+inline void add(Num& x,const U* A,const U* B,int first){
+  L carry=1;
+  for(int j=first;j<d;j++){
+    L y=L(x[j])+A[j]+U(~B[j])+carry;
+    x[j]=U(y);carry=y>>32;
+  }
+}
+inline void term(Num& x,int i,int t,int a,bool negative){
+  const U *p=digits(i,t),*q=digits(i,t+1-a);
+  if(negative)swap(p,q);
+  add(x,p,q,d-(t+31)/32);
+}
+inline L high(const Num& x){return (L(x[d-1])<<32)+x[d-2];}
+// Is 0 < x <= 2^k ?
+bool small(const Num& x,int k){
+  require(k>=0 && k<32*d);
+  int i=d-1;
+  while(i>=0 && !x[i])--i;
+  if(i<0 || i>k/32)return false;
+  if(i<k/32)return true;
+  U bound=U(1)<<(k%32);
+  if(x[i]!=bound)return x[i]<bound;
+  while(i>0)if(x[--i])return false;
+  return true;
+}
+struct Word {uint16_t h,b,k,a,r;}; // b^k a^r
+struct Hit {};
+L inserts,probes,closeCount,positive;
+void verify(const Word& v,const Num& y){
+  ++closeCount;
+  int M=H-v.h,t=M,n=0;
+  Num gap=y;
+  // Add back the original left, not its negative.
+  auto run=[&](int a,int r){
+    for(int i=0;i<r;i++){t+=a;term(gap,M+n,t,a,false);++n;}
+  };
+  run(v.a,v.r);run(v.b,v.k);
+  require(t<2*M);
+  if(!small(gap,32*d-w-1))return;
+  ++positive;
+  for(int i=0;i<n;i++)if(div3(gap,false))return;
+  if(small(gap,32*d-(t-M)-w-1))throw Hit{};
+}
+struct Item{L key; U next; Word word;};
+struct HitTable{
+  vector<U> first;
+  vector<Item> data;
+  int shift=64;
+  void reset(size_t bound){
+    int bits=12;
+    while(bits<23 && (1u<<bits)<4*bound)++bits;
+    shift=64-bits;
+    first.assign(1u<<bits,0);
+    data.clear();data.reserve(bound+1);data.push_back({});
+  }
+  void put(const Num& x,int h,int b,int k,int a,int r){
+    L key=high(x); U bin=U(key>>shift);
+    require(data.size()<0xffffffffu);
+    data.push_back({key,first[bin],{uint16_t(h),uint16_t(b),uint16_t(k),uint16_t(a),uint16_t(r)}});
+    first[bin]=U(data.size()-1);++inserts;
+  }
+  inline void scan(U bin,L q,const Num& y,int e,L radius)const{
+    for(U i=first[bin];i;i=data[i].next){
+      const auto& it=data[i];
+      if(q-it.key<=radius && e!=it.word.a)verify(it.word,y);
+    }
+  }
+  inline void query(const Num& y,int e)const{
+    ++probes;
+    const L q=high(y),radius=L(1)<<(63-w);
+    U a=U(q>>shift),b=U((q-radius)>>shift);
+    scan(a,q,y,e,radius);
+    if(a!=b)scan(b,q,y,e,radius);
+  }
+};
+// The lower bound for height after a fall in run p minus the
+// starting height limit. p=2,...,7; p=3 can use the p=2 value.
+array<int,8> delta;
+inline int cost(int a){return 200*a-317;}
+// t remaining bits, i the next power index, p the run being appended,
+// m the opening length plus the intervening rising steps so far.
+void append(const HitTable& tab,const Num& x,int t,int i,int p,
+            int end,int m,int spent,int e){
+  int budget=117*m-200*delta[p]-spent;
+  for(int a=2;a<=t+1 && cost(a)<budget;a++){
+    Num y=x;
+    int first=e?e:a;
+    for(int k=1,s=t;s>0 && k*cost(a)<budget;k++,s-=a){
+      term(y,i-k+1,s,a,false);
+      tab.query(y,first);
+      if(s<=a || p==end)continue;
+      int used=spent+k*cost(a);
+      append(tab,y,s-a,i-k,p+1,end,m,used,first);
+      if(p+2<=end)for(int v=1;v<s-a;v++)
+        append(tab,y,s-a-v,i-k-v,p+2,end,m+v,used,first);
+    }
+  }
+}
+void run(int N,int f,int precision,array<int,8> D){
+  w=precision;H=N+1+w;delta=D;
+  require(f>=1 && f<=N);
+  init(H-f);
+  inserts=probes=closeCount=positive=0;
+  Num zero{};
+  HitTable one,two,both,blank;
+  one.reset(50000);both.reset(1000000);blank.reset(1);
+  for(int m=f;m<H;m++){
+    int M=H-m;
+    // Every shorter opening h<m, separated from the right
+    // list by u=m-h rises. The first right fall is in run 4 or 5.
+    if(m>f){
+      append(one,zero,M,M-1,4,7,m,0,1);
+      append(both,zero,M,M-1,5,7,m,0,1);
+    }
+    if(m>N)continue;
+    blank.reset(1);blank.put(zero,m,0,0,0,0);
+    append(blank,zero,M,M-1,2,3,m,0,0);
+    // Build the left lists. Use only the weaker run-2 loss
+    // bound even for the combined loss of both left runs.
+    two.reset(50000);
+    int budget=117*m-200*D[2];
+    for(int a=2;a<M && cost(a)<budget;a++){
+      Num x{};
+      for(int r=1;a*r<M && r*cost(a)<budget;r++){
+        term(x,M+r-1,M+a*r,a,true);
+        one.put(x,m,0,0,a,r);
+        for(int b=2;b<M-a*r && cost(b)+r*cost(a)<budget;b++){
+          if(b==a)continue;
+          Num y=x;
+          for(int k=1;a*r+b*k<M && r*cost(a)+k*cost(b)<budget;k++){
+            term(y,M+r+k-1,M+a*r+b*k,b,true);
+            two.put(y,m,b,k,a,r);
+            both.put(y,m,b,k,a,r);
+          }
+        }
+      }
+    }
+    append(two,zero,M,M-1,4,7,m,0,0);
+  }
+  cout<<N<<" "<<inserts<<" "<<probes<<" "<<closeCount<<" "<<positive<<endl;
+}
+void control(){
+  H=65;w=36;init(64);
+  HitTable tab;tab.reset(1);
+  Num x{};tab.put(x,1,0,0,0,0);
+  // With empty left and M=64 this is the gap for D_*=1.
+  x[d-2]=1;
+  bool hit=false;
+  try{tab.query(x,2);}catch(Hit&){hit=true;}
+  require(hit);
+  cout<<"Control flagged"<<endl;
+}
+int main(){
+  control();
+  run(103,18,33,{0,0,10,10,56,58,63,68});
+  run(132,39,36,{0,0,22,22,29,39,46,51});
+  // Smaller deltas admit more prefixes. Greater precision changes
+  // the modular test and the total rise allowance.
+  run(103,18,33,{0,0,9,9,55,57,62,67});
+  run(132,39,42,{0,0,21,21,28,38,45,50});
+}

@@ -15,7 +15,7 @@ The first research checkpoint is **31 March 2027**.
 
 | Question | What we can show | What would move us forward |
 |---|---|---|
-| Can a path get stuck in another loop? | [At least 261 runs](collatz/notes/149-longer-cuts.md) would be needed, assuming the earlier computations. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
+| Can a path get stuck in another loop? | [At least 262 runs](collatz/notes/150-six-runs.md) would be needed, assuming the earlier computations. [52 length cutoffs](collatz/notes/138-affine-minima.md) restrict how often it would have to turn uphill, given an external verification range. [Counting long climbs](collatz/notes/142-marked-runs.md) adds an asymptotic restriction. | Force a contradiction for every length. [Examples that fool local tests](collatz/notes/137-local-barrier.md) show why returning to the same remainder can be misleading. |
 | Can a path keep escaping? | [A test for escape](collatz/notes/131-offsets.md) describes how rarely smaller starts would have to join certain nearby paths. [The scores of all such starts](collatz/notes/141-thin-scores.md) would form a set of zero length even after including limit points. | Rule out this pattern of rare meetings, or turn the [fixed-level distinction](collatz/notes/143-score-levels.md) into a contradiction. |
 | Can one argument settle both cases? | [The success series](collatz/notes/112-charges.md) adds positive contributions from paths that reach 1. | Prove the sum is exactly 1. A finite sum close to 1 leaves a gap. |
 
@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**A conditional lower bound of 262 runs**](collatz/notes/150-six-runs.md)
+
+Count the halvings from each odd number to the next. Combine consecutive equal counts into runs, joining both ends of the cycle. A new check covering six intervening runs raises the lower bound from 261 to 262 under the earlier verification and search assumptions. The note explains exactly how the reported maximum step counts enter the argument.
+
+[Read the argument](collatz/notes/150-six-runs.md) · [Search](collatz/checks/six-runs.cpp) · [Check list sizes](collatz/checks/six-runs.js)
+
+### Earlier results
+
 [**A conditional lower bound of 261 runs**](collatz/notes/149-longer-cuts.md)
 
 If another loop exists, count how many halvings it takes to get from each odd number to the next. Combine consecutive equal counts into runs, including across the end of the loop. Our latest calculation raises the minimum number of runs from 258 to 261 under the earlier verification and search assumptions. It uses the height lost during each fall to rule out more paths before listing them.
 
 [Argument and assumptions](collatz/notes/149-longer-cuts.md) · [Full search](collatz/checks/longer-cuts.cpp) · [Independent checks on six ranges](collatz/checks/longer-cuts.js)
-
-### Earlier results
 
 [**A conditional lower bound of 258 runs in any extra cycle**](collatz/notes/148-shifted-cuts.md)
 

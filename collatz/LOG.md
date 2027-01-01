@@ -1565,3 +1565,13 @@ A C++17 implementation using complete integer residues matched every query count
 **Checks.** The corrected 20-row replay passed with 175,265,159 left entries and 10,178,279,427 queries. The control flagged a discarded row. Six ranges were also checked directly on all 2,195,466 shifted inputs. The first interval requires 28 marks for this version of the argument. We corrected the allowance that previously used 27 and checked it against the gap bound.
 
 **Limits.** We still use Levchenko’s earlier length and opening calculations as external inputs. The new proof needs independent review. A larger finite lower bound is compatible with both longer cycles and escape to infinity.
+
+## 2027-01-01 · 15:27 Toronto · A conditional lower bound of 262 runs
+
+[Argument](notes/150-six-runs.md) · [C++17 search](checks/six-runs.cpp) · [Separate counts](checks/six-runs.js) · [Opening search transcript](https://github.com/pml777/collatz-cycle-bound/blob/30100d91346ea67897ce70535d663d53a4f89a07/runs-256/code/ordered_cuts.prefix)
+
+**Working deduction.** The recorded maximum step counts in the earlier opening searches allow a last threshold of 132. We cover four new height comparisons with two searches, using a lower bound at each fall and testing up to six intervening runs.
+
+**Checks.** All 22 positive gaps in the first pair of searches failed the full residue test. The second pair used weaker pruning and, for height 132, a different rise budget. No candidate survived. A separate calculation reproduced all insert and query counts.
+
+**Limits.** This version uses the maximum step counts along with Note 149’s earlier inputs. It still allows longer cycles and escape to infinity.
