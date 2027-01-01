@@ -1271,3 +1271,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Verified inverse child totals by date and head at 13 ceilings through 262,144. Recomputed 2,893 tilted minima directly. A separate review of the argument suggested the shorter telescope in §2.
 
 **Gap.** Successful heads that climb above the ceiling have unknown total mass. Next, estimate the normalization error in the entire prefix count independently of the individual head estimates.
+
+## 2027-01-01 · 11:38 Toronto · A power bound for the normalization
+
+[Proof](notes/122-wall.md) · [Checks](checks/wall.js)
+
+**Result.** For tilt $1/9$ the first-stage score differs from one by $O(X^{-1/128})$. Cutting late exits at a second tilted minimum gives two separate binomial bounds. Note 121 now gives a relative error on the missing mass plus that additive power error. Any power upper bound on $1-B(2^m)$ is equivalent, allowing changes to the exponent, to success with polynomially bounded peaks.
+
+**Checks.** Independently reviewed the two cuts and the smallest exponent margin. Verified the rational inequalities and the exact walk identity through 16 steps. At eight ceilings all sampled late prefix exits fell in the long suffix case.
+
+**Gap.** The lower bound on actual success is missing. Can the graph of successful paths force sufficient weight in the upper half of an unbounded sequence of ranges?

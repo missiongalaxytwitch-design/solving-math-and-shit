@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How the finite score relates to the tallest climbs**](collatz/notes/122-wall.md)
+
+The normalization error in the first stage falls at least as fast as a power of the ceiling. If any shortfall of the full success score below 1 is bounded by a negative power, every start must reach 1 with a polynomial bound on its peak. The missing step is proving the bound on the full score.
+
+[Read the proof](collatz/notes/122-wall.md) · [Run the checks](collatz/checks/wall.js)
+
+### Earlier results
+
 [**Counting paths that stay below a ceiling**](collatz/notes/121-octave.md)
 
 Start in the top half of a finite range and weight each success by the reciprocal of its start. A backward count shows why this score tends to the true success density. At the largest ceiling tested, 2,829 starts passed the initial test and climbed out later. All eventually reached 1.
 
 [Read the proof](collatz/notes/121-octave.md) · [Run the checks](collatz/checks/octave.js)
-
-### Earlier results
 
 [**How fast the search cutoff effect shrinks**](collatz/notes/120-reverse-bridges.md)
 
