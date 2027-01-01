@@ -1005,3 +1005,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Recomputed the odd-site bounds by integer recurrence through height 400 with an analytic tail. Verified the small range through 65,536 and checked the crossing on examples through $2^{127}-1$.
 
 **Gap.** No bound forces all starts to cross or rules out the extra-cycle signature. Next examine what counts at one common date reveal about these two possible failures.
+
+## 2027-01-01 · 08:40 Toronto · Two tails at one common date
+
+[Argument](notes/096-one-date.md) · [Checks](checks/one-date.js)
+
+**Result.** Note 095 turns an excess of seven even steps at a specified date into a certificate of periodicity. With the stated manuscript inputs, the limiting fraction passing that threshold measures all cyclic components. A square-root threshold compared with a fair coin separates visits to 1 from extra cycles. The estimates give one-sided rates under the additional coupling input.
+
+**Checks.** Counted both tails across six octaves through height 20. Checked the fair probabilities by integer binomial sums and the finite implications by direct iteration.
+
+**Gap.** Need a lower bound on how many words in the specified binomial tail have small representatives in one octave. Finite counts give both signs.

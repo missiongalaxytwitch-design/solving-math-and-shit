@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Two ways to fail, measured at one common date**](collatz/notes/096-one-date.md)
+
+Count how often even steps outnumber odd ones. Under the stated research assumptions, two thresholds separate the density of escaping paths from the density of paths that enter another cycle. The lower bound that would settle the conjecture is still missing.
+
+[Read the argument](collatz/notes/096-one-date.md) · [Check the counts](collatz/checks/one-date.js)
+
+### Earlier results
+
 [**What can a count of odd steps tell us?**](collatz/notes/095-crossing.md)
 
 Start a score at the reciprocal of the starting number. Double it on an even step and multiply it by two thirds on an odd step. If the score first reaches or exceeds 16, the next 16 parities tell us which kind of cycle the path entered. A path that never crosses must escape. We still need to rule out both escape and other cycles.
 
 [Read the proof](collatz/notes/095-crossing.md) · [Run the integer checks](collatz/checks/crossing.js)
-
-### Earlier results
 
 [**How small a change can manufacture a cycle?**](collatz/notes/094-two-output.md)
 
