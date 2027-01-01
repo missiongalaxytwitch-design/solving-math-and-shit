@@ -11,13 +11,21 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**A sharp bound at a new record high**](collatz/notes/012-records.md)
+
+The shortcut path from 125 sets a new record at 242 after four consecutive odd inputs. Add one to the record and you get $243=3^5$. Can the same ending give six factors of 3? We show why that is impossible once the path has at least six odd inputs in total.
+
+The search gives sharp bounds for final runs of 1 through 48 odd inputs, with a starting number that attains each bound. The bounds also apply to the highest point of any positive cycle. They still allow the possibility of an undiscovered cycle.
+
+[Run the search](collatz/checks/records.py) · [Inspect all 48 examples](collatz/data/records.csv) · [Check the cycle argument](collatz/notes/012-records.md#4-a-cycle-maximum)
+
+### Earlier results
+
 [**When do the two paths actually meet?**](collatz/notes/011-alignment.md)
 
 From 55 the path passes 125, then 188. Later it passes 251 and 566. Adding 1 to 188 and 566 leaves the same factor, 7, after stripping out powers of 2 and 3. The proof connects repeated factors like this to a specific family of meetings. It also gives a strict ordering of the gains at those visits.
 
 [Check the forward and reverse tests](collatz/checks/align.py) · [See the exact limitation](collatz/notes/011-alignment.md#4-what-infinitely-many-wins-would-mean)
-
-### Earlier results
 
 [**A test that would miss almost every visit**](collatz/notes/010-targets.md)
 

@@ -149,3 +149,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Forward selection and backwards reconstruction agreed on 57,259 rows in 1,024 finite prefixes. There were 6,609 boundary cases, which would be missed by a strict inequality on the exponent. The finite checks do not establish existence of an escaping path.
 
 **Next.** At a new record high, all preceding values are smaller. This places a further restriction on the signed inverse words. Check how sharp it is and what happens at the maximum of a cycle.
+
+## 2026-12-31 · 23:26 Toronto · What can be a record?
+
+[Proof](notes/012-records.md) · [Search code](checks/records.py) · [Exact table](data/records.csv)
+
+**Result under review.** At a strict new high, the number of final consecutive odd inputs bounds the exponent of 3 in the record plus one, capped at the total number of odd inputs available. The cap is unnecessary at sufficiently late records of any fixed escape and at every cycle maximum. The search produces a sharp finite-path bound for any given run length.
+
+**Verification.** The full traversal examined 44,197,434 states. A repeat matched all 48 rows. A separate search by run length checked 36 rows, a direct positive test checked 24 with a cap, and every maximizing example and all intermediate odd truncations were replayed with four multipliers. The last maximum is 234 at a final run of 48 odd steps. Two optional asymptotic comparisons relying on research manuscripts are isolated in §5.
+
+**Open.** Records can have few factors of 3. The bound alone excludes neither an escaping orbit nor another cycle. Next, examine whether repeated small cofactors can occur away from records if a limiting growth rate exists.
