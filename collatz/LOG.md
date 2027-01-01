@@ -335,3 +335,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Two methods agree on all 25 thresholds at or below 100,000. Direct enumeration through word length 14 tests the factorization and the correspondence between residue hits and positive paths. Artificially limiting word length misses some hits, even at cutoff 32.
 
 **Limit.** The covers shrink exponentially in measure but have a limsup of positive Hausdorff dimension even when every ordinary integer is eventually absent. Neither consideration decides membership at zero. A proof must force unbounded threshold growth or produce a genuine escape. Positive cycles remain a separate issue.
+
+## 2027-01-01 · 01:58 Toronto · The boundary of the integer test
+
+[Working proof](notes/029-ceiling.md) · [Finite checks](checks/ceiling.py)
+
+**Result.** If $K_R$ has a finite ceiling, that ceiling is the minimum escaping potential. At equality the ordinary integers in the limsup have a finite upper endpoint exactly when every minimizing path grows uniformly exponentially. Otherwise every integer occurs infinitely often. In the former case the ceiling error decays exponentially but beats every polynomial multiple of $(2/3)^R$ in size.
+
+**Checks.** The script compares 6,182 shifted congruence tests with direct stepping. A scan of 122,290 first hits gave no repeated scores. A separate construction gives two distinct starts meeting at step 34 and first reaching rank 13 together at step 50. Neither wins that rank globally.
+
+**Open.** The classification assumes a finite ceiling. We need restrictions that apply even to finite prefixes whose later behavior is unknown.

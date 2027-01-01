@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**What would a finite ceiling tell us?**](collatz/notes/029-ceiling.md)
+
+If the thresholds stay bounded, only finitely many starts can keep winning. When two starts tie at a first hit, they must meet at the same step. We constructed a pair that reaches rank 13 together to check that case.
+
+At the limiting cutoff, the integers passing the test distinguish two kinds of growth on those paths. A finite upper endpoint forces sustained exponential growth on every interval, with a further restriction on the speed of convergence. The existence of any such path remains open.
+
+[Read the classification](collatz/notes/029-ceiling.md#3-exactly-which-integers-occur) · [Run the checks](collatz/checks/ceiling.py)
+
+### Earlier results
+
 [**A finite test for each level of the escape problem**](collatz/notes/028-ladders.md)
 
 Could one path keep growing without bound? The working proof turns that question into a sequence of increasing thresholds. Each threshold can be computed in finitely many steps. Ruling out escape requires proving that the sequence has no finite ceiling.
@@ -18,8 +28,6 @@ Could one path keep growing without bound? The working proof turns that question
 The lowest cutoff comes from the start 27 for ranks 5 through 17. At rank 18 the minimizing start jumps to 4,255. Two calculations agree on the first 25 exact thresholds. The finite data cannot establish the long-term trend, and a separate argument would be needed to exclude another cycle.
 
 [See the table](collatz/data/thresholds.csv) · [Read the finite test](collatz/notes/028-ladders.md#3-a-finite-test-at-every-rank) · [Run the checks](collatz/checks/ladders.py)
-
-### Earlier results
 
 [**Following both partners through several stretches**](collatz/notes/027-projection.md)
 
