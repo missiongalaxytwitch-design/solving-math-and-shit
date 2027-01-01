@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How much of a finite search is unresolved by design?**](collatz/notes/119-depth-bias.md)
+
+At depth one, even if every start reaches 1, about 50.4% of the weighted sample would remain unresolved in the large-range limit. We calculate this effect separately from any actual failures and give certified intervals for the first four depths.
+
+[Read the argument](collatz/notes/119-depth-bias.md) · [Run the checks](collatz/checks/depth-bias.js)
+
+### Earlier results
+
 [**Why a fixed search depth leaves a positive score**](collatz/notes/118-positive.md)
 
 A path can climb higher than every number in a finite search graph. We count a family of such paths and show that they force a positive score at every fixed depth, regardless of what happens later. As depth grows the positive and signed tests agree in the limit.
 
 [Read the proof](collatz/notes/118-positive.md) · [Run the checks](collatz/checks/positive.js)
-
-### Earlier results
 
 [**What can we learn before a path reaches 1?**](collatz/notes/117-sinks.md)
 

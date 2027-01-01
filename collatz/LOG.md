@@ -1241,3 +1241,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Tested the positive graph computation on 12 ranges and depths. Independently counted crossing words using integer arithmetic for eight depths through 128.
 
 **Gap.** The lower bound decays as depth grows. We need an upper bound on long unresolved excursions, including paths returning to the starting range many times before a final climb.
+
+## 2027-01-01 · 11:17 Toronto · Fixed-depth calibration
+
+[Proof](notes/119-depth-bias.md) · [Checks](checks/depth-bias.js)
+
+**Result.** For each fixed depth the normalized unresolved score tends to $r_N+(1-r_N)L$, where $L$ is the relevant true density or escape remainder. An independent walk computes $r_N$. A split at the last coefficient record controls late encounters with missing edges, even after many returns to the starting range.
+
+**Checks.** Enclosed the first four constants using 224 walk steps, exact path counts and bounded integration errors. Corrected an inverted multiplier in the development calculation. The final program compared 319,962 edge predictions to directly built graphs outside the boundary strip.
+
+**Gap.** There is no demonstrated rate for the large-range limit in the presence of arbitrarily long delays. An upper bound matching $r_1$ for the limiting failure score would settle Collatz. Next, isolate exactly what the graph would have to do after the initial high excursions to violate that bound.
