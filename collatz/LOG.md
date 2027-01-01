@@ -1511,3 +1511,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Independent reviews addressed the upper truncation and placing disjoint subtrees in the lower bound. In the test script two reversed comparisons involving reciprocal weights were corrected before the final run. It verifies 317,485 strict inequalities and 15,984 inverse endpoints with integer arithmetic. Numerical checks of the calculus are separate.
 
 **Gap.** This relates two features of a possible counterexample. It does not constrain the growth rate tightly enough to rule out any escaping component. Can the same paths meet the necessary first-visit conditions?
+
+## 2027-01-01 · 14:38 Toronto · Visitor bounds over every interval of ternary digits
+
+[Argument](notes/146-visitor-rates.md) · [Checks](checks/visitor-rates.js) · [Skryl's inverse cost theorem](https://github.com/skryl/collatz/blob/6f250a458fba31f78de1d3bdb733f16055850c3a/notes/CollatzFullEntropy.md)
+
+**Working result.** For the minimum in Note 131, we improve the lower exponential base in the visitor probability bound to any positive value below $0.9242382868\ldots$. The estimate controls ratios over arbitrary intervals of digits. We also locate the unique maximizing class for the inverse mass, enclose its limiting normalized value and derive exponential rates for the tails and positive moments. The minimum rate comes from the uniform inverse cost theorem. We make no claim of priority for the pressure estimates.
+
+**Checks.** The exact recurrences cover 6,560 unit classes and 295 direct comparisons. Enumeration at the negative representative checks 5,612 endpoints. Separate review supplied the single-layer cut for the ratio and checked the extremal rates. The distributional argument uses the carry lemma of Note 053.
+
+**Gap.** The lower bound still permits a summable sequence. Almost-sure rates on ternary digits cannot be assumed for an individual positive integer.

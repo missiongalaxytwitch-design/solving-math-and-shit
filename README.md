@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How quickly can the chance of a smaller visitor change?**](collatz/notes/146-visitor-rates.md)
+
+If an orbit escapes, there must be a particular start for which nearby paths rarely meet a path from a smaller number. We tightened the bound on how quickly that chance could fall as we specify more digits. The calculation also separates the largest possible value from what happens for a typical sequence of digits.
+
+[Read the argument](collatz/notes/146-visitor-rates.md) · [Run the checks](collatz/checks/visitor-rates.js)
+
+### Earlier results
+
 [**What the score set would reveal about the speed of escape**](collatz/notes/145-width.md)
 
 If a path escaped, could the scores of other paths joining it tell us how fast the smallest sites in that group grow? Under a recent inverse counting estimate, we can recover the lower growth rate even if the speed fluctuates. We still cannot exclude such a path.
 
 [Read the argument](collatz/notes/145-width.md) · [Run the checks](collatz/checks/width.js)
-
-### Earlier results
 
 [**What changes when we use intervals of different sizes?**](collatz/notes/144-gauge.md)
 
