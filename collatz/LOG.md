@@ -1697,3 +1697,9 @@ Extending the digit estimate in Note 106 to progressions and balancing the count
 [Deadline and late-clock count](notes/161a-merger-census.md) · [Two searches and ordinary inverse checks](checks/merger-census.py)
 
 For adjacent starts, a nonzero integer difference after scaling by the two odd counts bounds every run of simultaneous halvings before counted merger. This gives a quadratic deadline in the odd budget, independent of width. Combining the resulting finite list with the fixed-merger method of paper 307 gives eventual polynomial counts on clock residue classes, including a disjoint packing version. At budgets 9, 10 and 11 the maximum widths are 25, 25 and 26. Two searches agreed through budget 11 and 16 ordinary inverse-tree tests matched the predicted second difference. The clock threshold depends on the budget. No prescribed start is forced to reach 1.
+
+## 2027-01-01 · 17:20 Toronto · Exact digit matrices
+
+[Working proof](notes/162-digit-matrices.md) · [Finite-field checks](checks/digit-matrices.js)
+
+An invariant scalar digit-matrix product over any field is constant. Carry calculations and a finite span test give a linear dimension lower bound for any cutoff with both reach-1 labels. The binary bound is $4d+2>L$. The checker tested 3,278 representations across five bases, including five delayed changes. Other uses of finite matrices remain possible.

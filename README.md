@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**How far can a fixed set of digit matrices go?**](collatz/notes/162-digit-matrices.md)
+
+Suppose a pair of $d\times d$ matrices reads binary digits and outputs the exact reach-1 label for every input up to $L$ bits. If both outcomes occur there, the working proof forces $4d+2>L$. The argument also covers other bases. It leaves open the possibility of using finite calculations within an induction.
+
+[Finite-field checker](collatz/checks/digit-matrices.js)
+
+### Earlier results
+
 [**Long runs with a prescribed first arrival**](collatz/notes/161-land-blocks.md)
 
 Choose a sufficiently late ordinary step. The working proof gives exponentially long runs of consecutive starts that first reach 1 on exactly that step. It works for any target prime to three. If any start fails, the argument forces runs of consecutive failures of length at least $X^\beta$ in every sufficiently large $[X,2X)$ for some $\beta>0$. Excluding such runs remains open.
 
 [Exact replay of six 4,096-member blocks](collatz/checks/land-blocks.js) · [How the paths merge](collatz/notes/160-steering.md)
-
-### Earlier results
 
 [**Choosing a shift that merges a whole block**](collatz/notes/160-steering.md)
 
