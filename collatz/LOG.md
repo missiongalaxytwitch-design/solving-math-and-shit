@@ -303,3 +303,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The integer program constructs a positive vector and independently evaluates both possible lifts for each of 8,388,608 states. The largest weighted ratio is at most 3.452463. The program checks the exponent inequalities without floating point.
 
 **Open.** Even one start that never drops could matter. Can we use the relation between both outputs after several steps to limit the remaining pairs?
+
+## 2027-01-01 · 01:37 Toronto · Measuring lasting growth on a single path
+
+[Working proof](notes/026-retained.md) · [Exact checks](checks/retained.py)
+
+**Finding.** Measure a step by how much it raises the minimum logarithmic height of the remaining path. On a hypothetical escape with positive lower exponential growth, at most $1-\log_3 2$ of permanent growth in the upper limit can come from the union of long stretches of repeating parity. Length must be at least a fixed positive fraction of starting log height, and the period cap must be sublinear in the starting date. A finite version has a sharp coefficient relative to final height.
+
+**Method.** Trim overlapping intervals at future minima. A bound for rational comparison paths, based on the finite-place Subspace Theorem, controls all retained stretches together. A terminal congruence also suffices in place of periodicity.
+
+**Checks.** All 16,384 parity words of length 14, 255 equality examples and 954 terminal congruences with positive retained rise on the path from 27 through step 45.
+
+**Open.** Slow growth can make the asymptotic error dominate. Can the bound survive many scattered errors in a long repeating word?

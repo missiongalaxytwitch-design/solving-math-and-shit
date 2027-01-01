@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How much of a climb survives the next drop?**](collatz/notes/026-retained.md)
+
+Starting from 27, five odd steps take the path from 31 to 242. After hitting 242 it drops to 91, the lowest it goes through step 45. Only part of the rise survived.
+
+What if a path escapes to infinity at a positive lower exponential rate? The working proof limits the share of permanent logarithmic growth that can come from long stretches of repeating parity to about 36.91%. The note gives precise length and period conditions, an equality example for finite paths, and a broader test using base-three digits.
+
+[Read the conditions](collatz/notes/026-retained.md#1-statement) · [Run the checks](collatz/checks/retained.py)
+
+### Earlier results
+
 [**Two starting numbers that add to the same total**](collatz/notes/025-parity.md)
 
 Pick a total and pair each positive integer with the number needed to reach it. How often can both numbers avoid dropping below their respective starting values for many steps?
@@ -20,8 +30,6 @@ For example, in any interval of $2^{100}$ consecutive integers, fewer than 1.2% 
 A second estimate counts pairs of values on two trajectories. The note separates the self-contained argument from a sharper estimate that relies on a recent manuscript.
 
 [Read the bounds and assumptions](collatz/notes/025-parity.md#1-two-questions-about-the-same-pairs) · [Run the certificate](collatz/checks/parity.cs)
-
-### Earlier results
 
 [**How often can one sum occur along a Collatz path?**](collatz/notes/024-blocks.md)
 
