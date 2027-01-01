@@ -685,3 +685,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** A 36-step calculation on conditional ternary residues, an explicit tail bound and integer arithmetic give an excluded fraction below 0.0093. A second implementation using recursion agreed with the numerical sum.
 
 **Gap.** The visitor's odd count is bounded in the exclusion. The result says nothing about whether every orbit eventually merges.
+
+## 2027-01-01 · 05:19 Toronto · Every witness forces a larger witness in the same class
+
+[Proof](notes/064-propagation.md) · [Certificate and verifier](checks/propagate.js)
+
+**Result.** A failed implication at $u\equiv5\bmod6$ forces another at one of at most 14 explicit arguments in $[7u/6,203u]$, also $5\bmod6$. Combined with Note 060 this forces a witness in every interval $(B,203B]$ above a first witness if Collatz fails.
+
+**Checks.** The 87 affine paths partition 7,776 residue classes. All 1,927 moves passed the coefficient checks and separate integer replays.
+
+**Gap.** The witnesses can keep increasing. Neither the smaller periodic set nor the Note 061 filter is known to be preserved.

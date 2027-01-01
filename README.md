@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A failed tripling test forces another one nearby**](collatz/notes/064-propagation.md)
+
+If a number $u$ equal to 5 modulo 6 reaches 1 while its triple fails, another such number must lie between $7u/6$ and $203u$. An explicit list of at most 14 candidates per input gives a way to keep following a hypothetical failure. We have no evidence that a first failure exists.
+
+[Read the proof](collatz/notes/064-propagation.md) · [Verify all 87 paths](collatz/checks/propagate.js)
+
+### Earlier results
+
 [**How often does the delay occur?**](collatz/notes/063-mersenne.md)
 
 For $2^K-1$ with $K\equiv4\bmod6$, over 99.07% of the exponent classes in each specified period force a long wait for any smaller start to join the initial climb. The bound counts odd steps and allows unlimited even steps. Later meetings remain possible.
 
 [Read the counting argument](collatz/notes/063-mersenne.md) · [Reproduce the bound](collatz/checks/mersenne.js)
-
-### Earlier results
 
 [**How far away is the next usable triple?**](collatz/notes/062-anchor.md)
 
