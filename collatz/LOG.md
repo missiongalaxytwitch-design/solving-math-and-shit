@@ -115,3 +115,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Experiment.** The script tries small affine expressions $ax+b$ using two orders of witness selection, then groups exact matches along the trajectory. On 1,000 finite prefixes it checked 27,472 selected sites with multiplicity and 12,923 exact links. It also checked 18 cases on the known cycle and five single runs up to 256 odd steps. All integer identities passed.
 
 **Status.** The proof in progress separates exact matches from gaps where the orbit must visit a relatively small value. No escaping trajectory was observed or assumed to exist in the experiment. The checks test finite identities only.
+
+## 2026-12-31 · 23:02 Toronto · A restriction on one hypothetical escape
+
+[Working proof](notes/009-affine.md) · [Finite identities](checks/marks.py) · [Constants](checks/mark_constants.py)
+
+**Claim under review.** Choose finitely many primes including 2 and 3. Allow a small multiplier, a signed adjustment and a leftover cofactor, each growing more slowly than every positive power of the current value. On an escaping trajectory, the upper frequency of positions admitting any such representation is at most $\log_3(3/2)$, about 36.91%. The proof also gives a finite inequality and a version for hypothetical cycles of increasing minimum.
+
+**Method.** Exact multiplicative matches group into chains. Divisibility forces a large value at each chain entrance. Matveev's bound on linear forms in logarithms constrains the gaps between them. Only growth outside the chains is available to pay for their lengths.
+
+**Limits.** This is a restriction on one trajectory, separate from the earlier densities over many starts. The known path from 27 has 51 marked positions out of 70 under one small finite test. Short prefixes need the error terms in the finite inequality. The argument has not had external peer review. It leaves both kinds of counterexample open.

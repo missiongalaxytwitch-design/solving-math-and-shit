@@ -11,6 +11,14 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 31 December 2026
 
+[**How often could an escaping orbit come close to products of small primes?**](collatz/notes/009-affine.md)
+
+Suppose a trajectory grew beyond every bound. Could most of its terms be one less than a product of powers of 2 and 3? Our working proof limits that pattern to **about 36.91%** of the steps in the long run. It also covers a wider family of adjustments that can change at each step. The result leaves open whether such a trajectory exists.
+
+[Check the finite identities](collatz/checks/marks.py) · [Check the constants](collatz/checks/mark_constants.py)
+
+### Earlier results
+
 [**An exact test for one starting number**](collatz/notes/008-individual.md)
 
 Two starts, 1,816,254,975 and 1,343,856,639, meet at 19,637,702,651. It takes them 14 and 31 shortcut steps. We can certify when the first meeting happens if the smaller start gets up to eleven extra odd steps. A route with more odd steps could still reach an earlier point.
@@ -18,8 +26,6 @@ Two starts, 1,816,254,975 and 1,343,856,639, meet at 19,637,702,651. It takes th
 The new test applies to a family of patterns beginning with a long run of odd inputs. It agreed with 868 direct searches. The [companion proof](collatz/notes/007-surplus.md) finds the exact cost at which a different type of visitor can first appear. We also show [why these tests alone cannot settle Collatz](collatz/notes/008-individual.md#6-what-still-fails).
 
 [Run the individual tests](collatz/checks/visitors.py) · [Replay the sharp examples](collatz/checks/surplus.py)
-
-### Earlier results
 
 [**Which patterns force a meeting after the first even step?**](collatz/notes/005-patterns.md)
 
