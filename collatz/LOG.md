@@ -1725,3 +1725,9 @@ A delay in the relative positions of two adjacent paths repeats for as many roun
 [Working proof](notes/165-two-coordinates.md) · [Checks](checks/two-coordinates.js)
 
 The two-dimensional argument uses an invariant cone when there is no common invariant line and affine maps when there is one. It does not require uniform separation from zero. The proof concerns a single representation across all lengths.
+
+## 2027-01-01 · 17:44 Toronto · Separating many columns at a fixed digit length
+
+[Conditional argument](notes/166-separated-columns.md) · [Checks](checks/separated-columns.js)
+
+For a binary orbit label with intermediate density, the separated-scales input leads to a linear lower bound on the real rank needed to classify by sign, even with errors. The argument works in any fixed base and allows varying digit matrices. Finite checks use visits to 5. The implication for visits to 1 assumes a counterexample and the cited density result.

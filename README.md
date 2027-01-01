@@ -36,13 +36,19 @@ Many notes combine an odd step with the halving that always follows it. In that 
 
 ### Latest result · 1 January 2027
 
+[**A sign test that can make mistakes**](collatz/notes/166-separated-columns.md)
+
+If Collatz has a counterexample, a conditional argument forces the matrix dimension to grow at least linearly in the number of digits, even with a small fixed error allowance. The proof uses a manuscript estimate about pairs of paths starting at different scales. The estimate has not been independently established here.
+
+[Checks using visits to 5](collatz/checks/separated-columns.js) · [Two-dimensional proof without that estimate](collatz/notes/165-two-coordinates.md)
+
+### Earlier results
+
 [**Two coordinates and a sign test**](collatz/notes/165-two-coordinates.md)
 
 A fixed pair of real two-dimensional matrices reading binary digits cannot distinguish Collatz components by the sign of a nonzero score. The proof allows arbitrarily small scores. A classification in this form for visits to 1 would imply universal convergence.
 
 [Arithmetic checks](collatz/checks/two-coordinates.js)
-
-### Earlier results
 
 [**How long can neighbors stay apart?**](collatz/notes/164-slow-mergers.md)
 
