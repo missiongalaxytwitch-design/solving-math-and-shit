@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**How large must a starting number be to sustain two possible patterns?**](collatz/notes/034-heights.md)
+
+In one of the families from Note 033, a run of $2^{37}$ blocks would have to begin above $2^{2^{31}}$. The argument covers six families, each with its own bound. It applies at the beginning of the run, which might be far into the orbit.
+
+A related result for powers of $9/8$ rules out all positive real seeds through $2^{3750000}$ under a narrow distance condition. These bounds leave the question of arbitrarily large starts open.
+
+[Read the proof](collatz/notes/034-heights.md) · [Check the arithmetic](collatz/checks/heights.js)
+
+### Earlier results
+
 [**When only two step patterns remain possible**](collatz/notes/033-windows.md)
 
 At one of the cutoffs in Note 032, a hypothetical escape that stays within a fixed number of odd steps of the three-quarters baseline must eventually use just two four-step patterns. The same argument works at seven other cutoffs through 100.
@@ -18,8 +28,6 @@ At one of the cutoffs in Note 032, a hypothetical escape that stays within a fix
 There is an exact test for the remaining case involving fractional parts of successive powers. It is still unknown here whether any starting value passes that test forever.
 
 [Read the proof](collatz/notes/033-windows.md) · [Run the checks](collatz/checks/windows.js)
-
-### Earlier results
 
 [**How often would a growing path have to take odd steps?**](collatz/notes/032-staircase.md)
 

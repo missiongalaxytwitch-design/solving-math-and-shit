@@ -385,3 +385,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The JavaScript certificate compared 2,640 finite integer paths with their affine descriptions and independently tested 2,588 periodic patterns against the real cutoff. The positive starts used for the finite tests may depend on length.
 
 **Gap.** The interval condition still has to hold forever for one real seed. We next look for restrictions on how much repetition or linear dependence the two possible block choices can exhibit.
+
+## 2027-01-01 · 02:35 Toronto · Lower bounds on the start of a long run
+
+[Working proof](notes/034-heights.md) · [Integer certificate](checks/heights.js)
+
+**Result.** For six pairs of blocks in Note 033 the number of consecutive blocks forces a lower bound on the starting state. A separate centered-window argument for $9/8$ gives $x>2^{3750000}$ at half-width $1/16$. A key improvement comes from ruling out constant triples among the twice-paired signs. A row operation then reduces the determinant estimate.
+
+**Checks.** Exact integer tests verified all six parameter rows and the centered case. A second derivation checked the sign restriction, determinant constants and the four changes of starting phase. This is a working mathematical argument, with no claim of formal verification.
+
+**Gap.** Finite bounds leave the possibility of larger starts. The actual $H=3,10$ windows need separate treatment. How many possible block sequences survive their order constraints?
