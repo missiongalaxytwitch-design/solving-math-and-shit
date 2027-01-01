@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A finite bound for reaching a prescribed ternary class**](collatz/notes/052-holes.md)
+
+A finite counting argument removes one outside assumption from Note 049. Given the remaining short-path hypothesis, it gives a search bound and lets the number of prescribed ternary digits grow. The bound is too large for a practical search.
+
+[Read the conditional proof](collatz/notes/052-holes.md) · [Run the checks](collatz/checks/holes.js)
+
+### Earlier results
+
 [**First descent after a prescribed run of odd steps**](collatz/notes/051-delay.md)
 
 For a family with a long initial rise, a counting argument gives first-drop times on both Collatz clocks and for the tilted test. It extends finite observations to any fixed coefficient below 5.46468 times the endpoint bit length while allowing the number of prescribed ternary digits to grow.
 
 [Read the argument](collatz/notes/051-delay.md) · [Run the checks](collatz/checks/delay.js)
-
-### Earlier results
 
 [**How many tilted minima can reach a specified one?**](collatz/notes/050-abundance.md)
 

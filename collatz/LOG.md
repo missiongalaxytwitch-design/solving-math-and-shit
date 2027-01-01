@@ -565,3 +565,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** The V8 experiment followed 2,560 starts with a fixed set of 512 odd cofactors. At $h=512$ the upper median tilted drop was 2,792 steps. The fixed samples illustrate individual times and differ from the growing family in the theorem. The note links the closely related stride estimate.
 
 **Gap.** The proof gives no explicit onset and no way to rule out a particular exceptional orbit. The coefficient for growing precision is still below the sufficient full-future test.
+
+## 2027-01-01 · 04:17 Toronto · Finite search bound for ternary classes
+
+[Conditional proof](notes/052-holes.md) · [Checks](checks/holes.js)
+
+**Result under input A alone.** A strict record enters every fixed class modulo $3^m$ of ternary units within $\exp(O(9^m))$ inverse cost. Missing a class would force a gap in every sufficiently wide digit window. Independent choices then force a cumulative change in a bounded quantity. The proof gives a positive power lower bound for actual heads in each class for a slowly growing range of precisions.
+
+**Checks.** Decoded all 12,288 inverse words from three test roots and verified 115,020 translation inequalities and sample diagonal bounds in V8.
+
+**Gap.** The proof removes the stationary-law input of Note 049 but retains a hypothesis about the cost of legal words. The experiments do not establish that hypothesis.
