@@ -425,3 +425,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** All 8,190 tile lists through twelve pieces passed the alignment check. Integer comparisons and a separate calculation verified the growth and determinant constants.
 
 **Gap.** The argument bounds the state at which the structure begins. It gives no upper bound on the delay before alignment. Can the real interval test or arithmetic recurrence force further structure on the paired sequence? The three pieces at $H=10$ have different lengths, so a direct fixed-length pairing there is also unresolved.
+
+## 2027-01-01 · 02:56 Toronto · A finite minimum for three unequal tiles
+
+[Computation](notes/038-unequal.md) · [Script](checks/unequal.js)
+
+**Result.** A 352-label prefix at the $H=10$ density boundary has a least positive coordinate between $2^{1010}$ and $2^{1011}$. Its next required digit is 3, which is forbidden. The calculation covers the 173,219,534,102,866 distinct prefixes by splitting only at legal boundaries.
+
+**Checks.** Two cuts, two bucket sizes and two thresholds yielded the same minimum and word. On shorter words 96 tests matched direct enumeration. Replaying 1,056 shortcut steps recovered the reported labels.
+
+**Gap.** The finite minimum gives no uniform obstruction to larger integer starts. Is there a transformation taking every such tile sequence into the narrow window of Note 034?

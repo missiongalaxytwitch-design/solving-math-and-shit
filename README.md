@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A 305-digit minimum for the three unequal tiles**](collatz/notes/038-unequal.md)
+
+The three pieces at the second density limit in Note 036 admit more than 173 trillion ways to begin a sequence of 352 labels. We found the exact smallest positive integer coordinate that can realize any of those beginnings. It fails at the next block.
+
+This bound concerns a restricted family beginning at a tile boundary. Larger starts remain open.
+
+[Read the result](collatz/notes/038-unequal.md) · [Reproduce the search](collatz/checks/unequal.js)
+
+### Earlier results
+
 [**A second pairing at the half-density boundary**](collatz/notes/037-pairing.md)
 
 One of the cases in Note 036 allows two repeating pieces in any order. If a positive integer path follows that description for 121,601 block choices, the number at the beginning of the run must exceed $2^{9486}$.
@@ -18,8 +28,6 @@ One of the cases in Note 036 allows two repeating pieces in any order. If a posi
 The proof exploits a forbidden pair after grouping the choices a second time. It leaves larger numbers and paths outside this restricted family open.
 
 [Read the argument](collatz/notes/037-pairing.md) · [Check the bounds](collatz/checks/pairing.js)
-
-### Earlier results
 
 [**Which patterns can survive at the density limit?**](collatz/notes/036-tiles.md)
 
