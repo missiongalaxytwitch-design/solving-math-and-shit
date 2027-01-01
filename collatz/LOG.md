@@ -575,3 +575,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Decoded all 12,288 inverse words from three test roots and verified 115,020 translation inequalities and sample diagonal bounds in V8.
 
 **Gap.** The proof removes the stationary-law input of Note 049 but retains a hypothesis about the cost of legal words. The experiments do not establish that hypothesis.
+
+## 2027-01-01 · 04:20 Toronto · Conditional digit distributions
+
+[Working proof](notes/053-carry.md) · [Checks](checks/carry.js)
+
+**Result.** A stationary digit argument proves input B of Note 049. The proof combines Skryl's stationary carry and finite stopping methods. A martingale in the number of revealed digits allows the noise entropy lower bound to be used conditionally.
+
+**Checks.** Verified finite transition matrices for the uniform rule through five trits and exact stopping calculations on 511 supports under 54 affine permutations each. Ran the script in V8.
+
+**Gap.** This does not establish typicality along any given forward orbit. The construction of low-cost inverse words remains separate.

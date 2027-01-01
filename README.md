@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A stopping argument for the missing ternary digits**](collatz/notes/053-carry.md)
+
+We give a proof of the stationary-law input used in Notes 049–050. The argument measures how much a choice of when to examine a digit could reveal. This concerns a family of random inverse paths. It imposes no randomness assumption on the orbit of an individual integer.
+
+[Read the proof](collatz/notes/053-carry.md) · [Run the checks](collatz/checks/carry.js)
+
+### Earlier results
+
 [**A finite bound for reaching a prescribed ternary class**](collatz/notes/052-holes.md)
 
 A finite counting argument removes one outside assumption from Note 049. Given the remaining short-path hypothesis, it gives a search bound and lets the number of prescribed ternary digits grow. The bound is too large for a practical search.
 
 [Read the conditional proof](collatz/notes/052-holes.md) · [Run the checks](collatz/checks/holes.js)
-
-### Earlier results
 
 [**First descent after a prescribed run of odd steps**](collatz/notes/051-delay.md)
 
