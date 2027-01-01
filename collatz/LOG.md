@@ -1291,3 +1291,13 @@ An exceptional prediction can replace a score of 2 with $-1$. The per-start chan
 **Checks.** Verified the exact jump identity and signs at 262,141 consecutive ceilings. At 4,616, 287 of 409 newly counted starts reached their peak at or after the tilted minimum. At 172,772, none of 174 did.
 
 **Gap.** Permanent failures never join the count. The individual jumps lose that mass. Next, measure what controls the small changes discarded by the cutoff.
+
+## 2027-01-01 · 11:51 Toronto · Distribution of changes at consecutive ceilings
+
+[Proof](notes/124-jump-law.md) · [Checks](checks/jump-law.js)
+
+**Result.** The frequency of nonzero jumps tends to $p\rho$, where $0.28631539653000\le\rho\le0.28631539653001$. The negative and positive shares among those jumps tend to two thirds and one third. The rescaled jumps have a limiting distribution and converging first absolute moment. Just above that moment a separate contribution can remain from delayed successful peaks.
+
+**Checks.** Verified all 59,049 ternary classes for the depth-15 inverse calculation in two ways. Bounded the survival constant by a 1,024-step exact walk. A separate review checked the error estimates in the moment split.
+
+**Gap.** The shape of the nonzero part alone does not identify failures. Next, bound how much a first failure could depress the frequency using restrictions on the smallest unresolved start.

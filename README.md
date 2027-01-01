@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Why the score falls twice as often as it rises**](collatz/notes/124-jump-law.md)
+
+The ratio of decreases to increases tends to two even if there are failed orbits. The frequency of changes is more revealing. We calculate an upper bound on its limit from an independent walk and identify exactly where the unknown success density enters.
+
+[Read the proof](collatz/notes/124-jump-law.md) · [Run the checks](collatz/checks/jump-law.js)
+
+### Earlier results
+
 [**Which jumps count delayed arrivals?**](collatz/notes/123-jumps.md)
 
 When the ceiling reaches 4,616, a group of 409 starts enters the count. The first start anywhere with this peak is 27. We show how to select a sparse set of jumps whose sum tracks delayed successes, and why those jumps alone cannot measure a permanent failure.
 
 [Read the proof](collatz/notes/123-jumps.md) · [Run the checks](collatz/checks/jumps.js)
-
-### Earlier results
 
 [**How the finite score relates to the tallest climbs**](collatz/notes/122-wall.md)
 
