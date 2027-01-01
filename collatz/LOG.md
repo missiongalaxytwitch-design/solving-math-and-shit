@@ -207,3 +207,15 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested 3,150 mixed partitions, 7,435 paths with records, and 298 examples showing why a long gap treated as one word can be costly. Those examples also split into just four simple runs, so the loss can disappear after repartitioning.
 
 **Next.** Can each long gap be partitioned into a bounded number of pieces with a lower total cost, even if its parity word has no obviously long repetitions? The present proof needs a fixed bound on the number of pieces.
+
+## 2027-01-01 · 00:10 Toronto · A limit on improving the record-gap estimate by cutting
+
+[Proof and examples](notes/017-cuts.md) · [Optimizer and replay](checks/cuts.py) · [Table](data/cuts.csv)
+
+**Answer to the previous question.** A better split helps but cannot improve the worst-case leading coefficient of Note 016 by itself. Compared with the bound $qd$ there, the best guaranteed saving on a length-$d$ gap with $2\le b=o(d)$ pieces is of order $\sqrt{bd}$ along the hard lengths. Even allowing free periodic pieces with sublinear total of their periods leaves that coefficient unchanged.
+
+**How the construction works.** A descent made mostly of halvings is followed by a climb made mostly of odd steps. We vary the run lengths with the Thue–Morse sequence so a long section with both letters cannot be covered by a short period. Both record endpoints can have the same increasing number of final ternary digits.
+
+**Checks.** The program compares the optimizer with exhaustive splitting on 1,022 short words. It replays one and three copies of 14 constructed gaps on positive integers, through 12,984 steps per copy. It minimizes the product of the remaining factors exactly for the six shorter examples.
+
+**Remaining question.** The starts in these examples grow with the prescribed length. Can a fixed starting integer sustain expensive gaps when the logarithm of the current record is substantially smaller than the duration of the next gap? Quantify what the lowest point of such an excursion would have to be.

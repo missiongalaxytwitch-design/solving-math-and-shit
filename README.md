@@ -11,6 +11,16 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**Can better cuts reduce the cost of a long gap?**](collatz/notes/017-cuts.md)
+
+The last proof measured how much a stretch below an old record could contribute to the calculation. Splitting a complicated stretch into simple repetitions sometimes erased that cost entirely. We tested whether it always helps enough.
+
+The worst cases resist every split into a small number of pieces. We give matching bounds and construct positive paths that realize these gaps. In the longest check, three consecutive returns to a record with the same 79 ternary digits each take 12,984 steps. The starting integer changes when we extend the example.
+
+[Run the checks](collatz/checks/cuts.py) · [See all 14 constructions](collatz/data/cuts.csv)
+
+### Earlier results
+
 [**How often must runs of record highs break?**](collatz/notes/016-interruptions.md)
 
 Every even record high ends a run of increases. The next step cuts the value in half. How often would this have to happen on a path that escaped?
@@ -18,8 +28,6 @@ Every even record high ends a run of increases. The next step cuts the value in 
 If the running maximum grew at a steady positive exponential rate, the number of even records would have to grow faster than the logarithm of elapsed time. We also get bounds when growth fluctuates. The argument uses the classical Subspace Theorem and leaves open both escape and additional cycles.
 
 [Read the proof](collatz/notes/016-interruptions.md) · [Check the arithmetic](collatz/checks/interruptions.py)
-
-### Earlier results
 
 [**How many endings must one path visit?**](collatz/notes/015-forks.md)
 
