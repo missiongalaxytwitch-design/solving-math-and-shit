@@ -11,13 +11,19 @@ This public notebook follows a search for a proof or a counterexample. The first
 
 ### Latest result · 1 January 2027
 
+[**A finite test that discards early exits**](collatz/notes/079-screen.md)
+
+Build a graph up to six times the sample size and skip pairs that leave it early. Under the cited assumptions, the remaining count still detects a hypothetical failure in the limit. At the largest size tested, every remaining difference was temporary.
+
+[Read the criterion](collatz/notes/079-screen.md) · [Run the finite test](collatz/checks/screen.js)
+
+### Earlier results
+
 [**Which representative comes from which arm?**](collatz/notes/078-ordered.md)
 
 Simple counts can hide a difference between the two directions of a comparison. A conditional extension of the recent synchronization argument gives separate limiting counts for the two orders of each unequal pair.
 
 [Read the argument](collatz/notes/078-ordered.md) · [Run the checks](collatz/checks/ordered.js)
-
-### Earlier results
 
 [**A large disagreement count can come from a single changed edge**](collatz/notes/077-bottleneck.md)
 

@@ -835,3 +835,13 @@ At this meeting the orbit from 79 has not yet gone below its start. If 79 were t
 **Checks.** Tested all eight directed cuts of an asymmetric example and a symmetric one. Checked the transition bound in both directions on 3,609,369 nontrivial intervals of 88,572 short strings.
 
 **Gap.** The proof uses manuscript arguments not independently verified here. Even positive mass on every ordered pair of unit heads would only place the two arms in the two prescribed classes separately.
+
+## 2027-01-01 · 06:39 Toronto · A test inside a graph of linear height
+
+[Conditional proof](notes/079-screen.md) · [Finite graph and direct replay](checks/screen.js)
+
+**Result.** For $Y=2^m$, compare $x,3x$ on $[Y,2Y)$ at cap $6Y$ after excluding pairs leaving that cap through step $\lfloor m/3\rfloor$. Under the stated inputs, the retained directed count multiplied by $\sqrt m/Y$ tends to a strictly positive constant times $d(1-d)$, where $d$ is the density reaching 1. The proof does not assume all true disagreements pass the early filter.
+
+**Checks.** Labeled the four graphs with caps from 3,072 through 1,572,864 and separately replayed both arms of every pair. At $Y=262144$ the screen retained 120,553 pairs and 25,454 apparent disagreements. Every tested orbit reached 1.
+
+**Gap.** The finite criterion would suffice if the normalized count had lower limit zero. No such bound is known here. The remaining apparent disagreements are a warning about slow convergence.
