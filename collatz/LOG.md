@@ -1783,3 +1783,9 @@ A forward event-layer census independently recovers Note 164a's 18 maximum clock
 **Checks.** 4,050,613 compressed states, 7,945,755 non-rejected event edges, exact mass conservation, and 20,946,930 uncompressed nodes through budget 11. The original backwards routine agrees on the two new maxima and both positive witnesses replay. The 28-odd-event frontier passes exact mass conservation and its bound at budget 20 is below the calculated tail.
 
 **Gap.** This does not show that any specified pair fuses or that either path reaches 1. Leen's original sharp-tail paper was not directly accessible; no Lean build or universal convergence is claimed.
+
+### 2027-01-01 · 18:26 Toronto · A uniform gap for the distinct-visit product
+
+[Explicit packing bound and moment test](notes/170a-distinct-score.md) · [Exact certificate](checks/distinct-score.py)
+
+Counting only odd sites, minimizing the distinct-path packing recurrence over three height shifts and summing reciprocals by parts proves a uniform logarithmic-loss upper bound below 0.214 for sites above 2^71. Combined with the published verification through that height, the product taking every visited odd site exactly once is at most 3/4 on success and above 4/5 on either kind of failure. A finite first-hit graph and the individual basin-density input give a limiting moment test equivalent to Collatz, with a uniform truncation bound; a disjoint-branch budget also yields a quadratic loss estimate including hypothetical extra cycles. The rational inequality is checked through level 512 with an analytic tail, two independent binomial formulas and parity enumeration through length 12. Exact finite laws and ten distinct trajectories passed, with census cutoffs 65,536 and 262,144. The external large verification and density inputs were not independently rebuilt. The needed moment upper bound remains open.
