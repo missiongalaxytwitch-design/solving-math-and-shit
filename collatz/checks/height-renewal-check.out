@@ -1,0 +1,24 @@
+exact source height identities 6372
+exact unweighted two-clock Green cells including affine correction 1470
+proxy 3/2 height -4 potential lower x1e3 105 Chernoff-tail upper x1e3 14
+proxy 3/2 height -1 potential lower x1e3 1894 Chernoff-tail upper x1e3 17
+proxy 3/2 height 0 potential lower x1e3 4959 Chernoff-tail upper x1e3 18
+proxy 3/2 height 1 potential lower x1e3 6984 Chernoff-tail upper x1e3 19
+proxy 3/2 height 3 potential lower x1e3 10997 Chernoff-tail upper x1e3 22
+proxy 3/2 height 7 potential lower x1e3 18999 Chernoff-tail upper x1e3 28
+proxy 3/2 height 12 potential lower x1e3 28999 Chernoff-tail upper x1e3 38
+proxy 8/5 height -4 potential lower x1e3 482 Chernoff-tail upper x1e3 1
+proxy 8/5 height -1 potential lower x1e3 3395 Chernoff-tail upper x1e3 1
+proxy 8/5 height 0 potential lower x1e3 6946 Chernoff-tail upper x1e3 1
+proxy 8/5 height 1 potential lower x1e3 9471 Chernoff-tail upper x1e3 1
+proxy 8/5 height 3 potential lower x1e3 14491 Chernoff-tail upper x1e3 1
+proxy 8/5 height 7 potential lower x1e3 24499 Chernoff-tail upper x1e3 1
+proxy 8/5 height 12 potential lower x1e3 36999 Chernoff-tail upper x1e3 2
+proxy 5/3 height -4 potential lower x1e3 1346 Chernoff-tail upper x1e3 48
+proxy 5/3 height -1 potential lower x1e3 5835 Chernoff-tail upper x1e3 64
+proxy 5/3 height 0 potential lower x1e3 9929 Chernoff-tail upper x1e3 70
+proxy 5/3 height 1 potential lower x1e3 12970 Chernoff-tail upper x1e3 77
+proxy 5/3 height 3 potential lower x1e3 18995 Chernoff-tail upper x1e3 92
+proxy 5/3 height 7 potential lower x1e3 30998 Chernoff-tail upper x1e3 133
+proxy 5/3 height 12 potential lower x1e3 45996 Chernoff-tail upper x1e3 211
+rigorously enclosed rational-proxy renewal potentials 21
