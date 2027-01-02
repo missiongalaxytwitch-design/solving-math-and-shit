@@ -1841,3 +1841,9 @@ The width-one arrival test at the current site of the path with the observed odd
 **Checks.** 17,424 direct trajectories, 5,442 separated hit pairs and exact optimization through level 512 passed after correcting a lifted-modulus error in a test and excluding a nonunit from the starting sample.
 
 **Gap.** The two signs now behave differently. The cycle argument applies to every positive plus cycle, so it does not exclude another one. No lower or upper bound incompatible with eventual periodicity is established for an actual start.
+
+### 2027-01-01 · 19:01 Toronto · Finite mean minimum and summable moments
+
+[Strict-arrival branch argument](notes/174a-minimum-resolvent.md) · [Exact finite controls](checks/minimum-resolvent.py)
+
+Disjoint strict arrivals at the unused predecessors of suffix minima give a uniform inverse-linear lower tail for the actual minimum if any escaping component exists. Each additional cycle also contributes a fixed positive amount to the mean minimum. Consequently a bounded mean orbit minimum, an o(1/Y) fixed-barrier density, and summability of the distinct-product moments are each equivalent (with the specified density inputs) to eventual periodicity of all starts with only finitely many cycles. The moment criterion follows from near-endpoint mass of escaping rays and a uniform contribution to the harmonic moment sum per cycle. Exact minimum-record, spare, product and prefix controls passed at 32,768 and 65,536 starts, with finite paths stopped at their recorded terminals. This is a finite-cycle reduction, not exclusion of every extra cycle; neither required upper bound is established, and the analytic density inputs were not formally rebuilt.
