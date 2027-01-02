@@ -1,0 +1,4 @@
+sparse linked word pairs 60 basis translations 229 unit padding steps 1517
+literal padded matrix equalities 12
+third-order statistic/identity controls 4095
+All exact checks passed.
