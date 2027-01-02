@@ -1,0 +1,380 @@
+{
+  "scope": "m=169, (K,p)=6q43; conditional on published floor, table validity and climb cap. Actual search output or completed prefix only; not an independently verified proof artifact.",
+  "batches": [
+    {
+      "batch": "cycle-pair-partial",
+      "stage": "first",
+      "checker": "cycle-pair-search.cpp",
+      "complete": true,
+      "input_sha256": "17d3af91e25fa2b47d1e1a86bce35892333eb22eeeb56303c297973a3c5b64d0",
+      "output_sha256": "41b1f8d637ee0761bb54d4e91c1148c74900f7f8845d2264e923bf1ced616f54",
+      "output": "job 0 41 25 size 9\ncumulative 1 nodes 9 direct 0 pruned 0 survivors 0 unresolved\njob 0 40 25 size 11\ncumulative 2 nodes 20 direct 0 pruned 0 survivors 0 unresolved\njob 0 39 25 size 7\ncumulative 3 nodes 27 direct 0 pruned 0 survivors 0 unresolved\njob 0 38 23 size 138\ncumulative 4 nodes 27 direct 0 pruned 0 survivors 0 unresolved\njob 0 37 23 size 433\ncumulative 5 nodes 27 direct 0 pruned 0 survivors 0 unresolved\njob 0 36 23 size 441\ncumulative 6 nodes 29 direct 0 pruned 0 survivors 0 unresolved\njob 0 35 21 size 731\ncumulative 7 nodes 29 direct 0 pruned 0 survivors 0 unresolved\njob 0 34 21 size 15980\ncumulative 12 nodes 35 direct 2 pruned 0 survivors 0 unresolved\njob 0 33 21 size 20484\ncumulative 17 nodes 51 direct 3 pruned 0 survivors 0 unresolved\njob 0 32 21 size 6541\ncumulative 18 nodes 54 direct 3 pruned 0 survivors 0 unresolved\njob 0 31 19 size 382940\ncumulative 28 nodes 73 direct 5 pruned 0 survivors 0 unresolved\njob 0 30 19 size 827627\ncumulative 38 nodes 94 direct 7 pruned 0 survivors 0 unresolved\njob 0 29 19 size 725696\ncumulative 50 nodes 95 direct 16 pruned 0 survivors 0 unresolved\njob 0 28 17 size 4246322\ncumulative 65 nodes 127 direct 19 pruned 0 survivors 0 unresolved\njob 0 27 17 size 31131078\ncumulative 80 nodes 153 direct 23 pruned 0 survivors 0 unresolved\njob 0 26 17 size 37163381\ncumulative 102 nodes 196 direct 26 pruned 0 survivors 0 unresolved\njob 0 24 15 size 1006768913\ncumulative 189 nodes 422 direct 32 pruned 0 survivors 0 unresolved\njob 0 23 15 size 1565469289\ncumulative 335 nodes 804 direct 50 pruned 0 survivors 0 unresolved\njob 0 22 15 size 1097697344\ncumulative 357 nodes 806 direct 71 pruned 0 survivors 0 unresolved\njob 0 21 13 size 14696042588\ncumulative 1325 nodes 3354 direct 198 pruned 0 survivors 0 unresolved\njob 0 20 13 size 60235249754\ncumulative 2759 nodes 7113 direct 363 pruned 0 survivors 0 unresolved\njob 0 19 13 size 65547012570\ncumulative 5267 nodes 13602 direct 693 pruned 0 survivors 0 unresolved\njob 0 17 11 size 2199340272699\ncumulative 15863 nodes 37143 direct 2040 pruned 0 survivors 0 unresolved\njob 0 16 11 size 2912941243898\ncumulative 33029 nodes 77960 direct 4410 pruned 0 survivors 0 unresolved\njob 0 15 11 size 1368664583299\ncumulative 33060 nodes 77962 direct 4440 pruned 0 survivors 0 unresolved\njob 0 14 9 size 42862031663429\ncumulative 130709 nodes 306593 direct 18716 pruned 0 survivors 0 unresolved\njob 0 13 9 size 114591339386930\ncumulative 280064 nodes 675924 direct 39684 pruned 0 survivors 0 unresolved\njob 0 12 9 size 107928925412096\ncumulative 342841 nodes 818576 direct 52228 pruned 0 survivors 0 unresolved\njob 0 11 7 size 306793385379805\ncumulative 401846 nodes 952652 direct 64140 pruned 0 survivors 0 unresolved\njob 0 10 7 size 4175033673636895\ncumulative 1716003 nodes 3684450 direct 317342 pruned 0 survivors 0 unresolved\njob 0 9 7 size 4978058052952461\ncumulative 3818883 nodes 8452296 direct 740371 pruned 0 survivors 0 unresolved\njob 1 4 1 size 125409824005810241\ncumulative 3819873 nodes 8452580 direct 741255 pruned 0 survivors 0 unresolved\nCOMPLETE 3819873 nodes 8452580 direct 741255 pruned 0 survivors 0 unresolved\n0:0 1:32 2:1034 3:16350 4:280384 5:1125670 6:2199614 7:196789 8:0 9:0 \n"
+    },
+    {
+      "batch": "cycle-pair-sieved-0-5",
+      "stage": "first",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "3e9d67b52e366c02d095570690b05820cbd57bdffd1b9102a0c64aaa25ac66c1",
+      "output_sha256": "90c99ec3780cc78a9649afc5fcf4112b1768344494d475401a9b5a1262640542",
+      "output": "job 0 5 5 size 51213710524381832\ncumulative 44 nodes 4 direct 43 pruned 0 survivors 0 unresolved\nCOMPLETE 44 nodes 4 direct 43 pruned 0 survivors 0 unresolved\n0:0 1:1 2:43 3:0 4:0 5:0 6:0 7:0 8:0 9:0 \n0 sieve pruned 32 sieve clipped\n"
+    },
+    {
+      "batch": "cycle-pair-sieved-0-6",
+      "stage": "first",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "d8bffbcf2d78a44c3701550cac4da8f8236de0e6de8a7599512bb695033fabce",
+      "output_sha256": "62982578234b9e02debc79e062efefb21626e5257c82803b6b0a3d074b4de908",
+      "output": "job 0 6 5 size 178074820157902728\ncumulative 10872422 nodes 21723723 direct 2347054 pruned 0 survivors 0 unresolved\nCOMPLETE 10872422 nodes 21723723 direct 2347054 pruned 0 survivors 0 unresolved\n0:0 1:1 2:47 3:5883 4:200201 5:1656207 6:6621023 7:2389060 8:0 9:0 \n2148711 sieve pruned 9265142 sieve clipped\n"
+    },
+    {
+      "batch": "cycle-pair-sieved-0-7",
+      "stage": "first",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "5ca78c9c7258f438d5d1bfc42007a07db7f1952b5932bd221251d42d364b5c5c",
+      "output_sha256": "754e670028aad4ca62faa0739ab9905c6d76275b68fa3ad8a5b9e7cfcc5d9a9e",
+      "output": "job 0 7 5 size 103221727334917549\ncumulative 6368483 nodes 12472803 direct 1198637 pruned 0 survivors 0 unresolved\nCOMPLETE 6368483 nodes 12472803 direct 1198637 pruned 0 survivors 0 unresolved\n0:0 1:1 2:44 3:5328 4:165983 5:1187844 6:4008274 7:1001009 8:0 9:0 \n1342886 sieve pruned 5661921 sieve clipped\n"
+    },
+    {
+      "batch": "cycle-pair-back1-e11",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "cafbaaef574aedb7ab66b6619afc824297ba0e97bca8ed6ab1f540b01713067a",
+      "output_sha256": "052c6da160f91b4ec6a2a3bb0e4d4c7196da69bf9f9c1d819c8fdddaa0762d96",
+      "output": "job 0 11 1 size 427386909043970\ncumulative 10691659 nodes 13819185 direct 3400701 pruned 0 survivors 0 unresolved\nCOMPLETE 10691659 nodes 13819185 direct 3400701 pruned 0 survivors 0 unresolved\n0:0 1:0 2:1 3:324 4:23111 5:434653 6:3979375 7:6254195 8:0 9:0 \n2279936 sieve pruned 7946373 sieve clipped\n",
+      "first": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-pair-back1-e12",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "26118d5d4cd91899d56862f08cf2932209b7dd6d4bb74cf1250302459d76a07e",
+      "output_sha256": "50f33f23a21f83cf292d46793d9ba3bf7aa3d74de922864431b0ca69a13f9141",
+      "output": "job 0 12 1 size 66298452089430\ncumulative 12717 nodes 6607 direct 10347 pruned 0 survivors 0 unresolved\nCOMPLETE 12717 nodes 6607 direct 10347 pruned 0 survivors 0 unresolved\n0:0 1:0 2:1 3:301 4:4924 5:2754 6:4693 7:44 8:0 9:0 \n832 sieve pruned 5384 sieve clipped\n",
+      "first": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-prefix11-0-1-9",
+      "stage": "second",
+      "checker": "cycle-prefix-sieve-fast.cpp",
+      "complete": true,
+      "input_sha256": "5bccc30275b4a1e4a1c705e83f4660f38f10f7d868572f8238e8cf7f256ab9ec",
+      "output_sha256": "141f5689f34664360ad5357731bf7af6086c5571a24b8b9c65d668ec7750e228",
+      "output": "job 0 9 1 size 6131397709152547\ncumulative 11175197 nodes 16451710 direct 3430875 pruned 0 survivors 0 unresolved\nCOMPLETE 11175197 nodes 16451710 direct 3430875 pruned 0 survivors 0 unresolved\n0:0 1:0 2:1 3:322 4:23261 5:441226 6:4058224 7:6652163 8:0 9:0 \n2310382 sieve pruned 8523870 sieve clipped\n",
+      "first": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-prefix11-0-1-10",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": true,
+      "input_sha256": "50b91f08a91365a1ccecd67744156feac05820e3f25c106a73e5804796d8f65b",
+      "output_sha256": "84ce41aae79bc1ce1c85655574af4ca6ec6e50c4ec1b8c3aab4abc6268f6a2dd",
+      "output": "job 0 10 1 size 1739143832683274\ncumulative 10667477 nodes 13742558 direct 3396415 pruned 0 survivors 0 unresolved\nCOMPLETE 10667477 nodes 13742558 direct 3396415 pruned 0 survivors 0 unresolved\n0:0 1:0 2:1 3:323 4:23109 5:433921 6:3971030 7:6239093 8:0 9:0 \n2305108 sieve pruned 7944508 sieve clipped\n",
+      "first": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-prefix-f2-tail",
+      "stage": "second",
+      "checker": "cycle-prefix-sieve-fast.cpp",
+      "complete": true,
+      "input_sha256": "b6db68cc18a89822c8afd1e997378db0296813df8d25bdbb4b1ff37e2d4c5ac2",
+      "output_sha256": "5314efed97bc322576112864e1fe7635a42e40f9d7253b78f527036d2f0d55cf",
+      "output": "job 1 35 1 size 9804572\ncumulative 132431 nodes 184938 direct 41552 pruned 0 survivors 0 unresolved\njob 1 36 1 size 4901939\ncumulative 217199 nodes 301573 direct 68127 pruned 0 survivors 0 unresolved\njob 1 37 1 size 2450853\ncumulative 269847 nodes 373552 direct 84246 pruned 0 survivors 0 unresolved\njob 1 38 1 size 1225388\ncumulative 301813 nodes 417867 direct 93875 pruned 0 survivors 0 unresolved\njob 1 39 1 size 612681\ncumulative 320870 nodes 444672 direct 99354 pruned 0 survivors 0 unresolved\njob 1 40 1 size 306336\ncumulative 332097 nodes 460664 direct 102416 pruned 0 survivors 0 unresolved\njob 1 41 1 size 153167\ncumulative 338626 nodes 470034 direct 104056 pruned 0 survivors 0 unresolved\njob 1 42 1 size 76582\ncumulative 342358 nodes 475479 direct 104960 pruned 0 survivors 0 unresolved\njob 1 43 1 size 38291\ncumulative 344545 nodes 478637 direct 105476 pruned 0 survivors 0 unresolved\njob 1 44 1 size 19146\ncumulative 345802 nodes 480389 direct 105786 pruned 0 survivors 0 unresolved\njob 1 45 1 size 9573\ncumulative 346564 nodes 481394 direct 105984 pruned 0 survivors 0 unresolved\njob 1 46 1 size 4787\ncumulative 347014 nodes 481953 direct 106113 pruned 0 survivors 0 unresolved\njob 1 47 1 size 2393\ncumulative 347281 nodes 482262 direct 106187 pruned 0 survivors 0 unresolved\njob 1 48 1 size 1197\ncumulative 347437 nodes 482450 direct 106232 pruned 0 survivors 0 unresolved\njob 1 49 1 size 598\ncumulative 347523 nodes 482561 direct 106254 pruned 0 survivors 0 unresolved\njob 1 50 1 size 299\ncumulative 347582 nodes 482615 direct 106270 pruned 0 survivors 0 unresolved\njob 1 51 1 size 149\ncumulative 347610 nodes 482651 direct 106275 pruned 0 survivors 0 unresolved\njob 1 52 1 size 75\ncumulative 347625 nodes 482671 direct 106277 pruned 0 survivors 0 unresolved\njob 1 53 1 size 38\ncumulative 347636 nodes 482679 direct 106278 pruned 0 survivors 0 unresolved\njob 1 54 1 size 19\ncumulative 347640 nodes 482684 direct 106280 pruned 0 survivors 0 unresolved\njob 1 55 1 size 9\ncumulative 347641 nodes 482691 direct 106280 pruned 0 survivors 0 unresolved\njob 1 56 1 size 4\ncumulative 347642 nodes 482692 direct 106280 pruned 0 survivors 0 unresolved\njob 1 57 1 size 2\ncumulative 347643 nodes 482693 direct 106280 pruned 0 survivors 0 unresolved\njob 1 58 1 size 2\ncumulative 347644 nodes 482693 direct 106280 pruned 0 survivors 0 unresolved\njob 1 59 1 size 1\ncumulative 347645 nodes 482693 direct 106280 pruned 0 survivors 0 unresolved\njob 1 61 1 size 1\ncumulative 347646 nodes 482693 direct 106280 pruned 0 survivors 0 unresolved\nCOMPLETE 347646 nodes 482693 direct 106280 pruned 0 survivors 0 unresolved\n0:0 1:0 2:26 3:2019 4:33983 5:122971 6:171891 7:16756 8:0 9:0 \n97286 sieve pruned 197348 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-prefix-f2-high",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": false,
+      "input_sha256": "0af0cc027ebe33f190d20f118e500cbde6178f2192af8e2695e6f8bb37fcafa9",
+      "output_sha256": "576ad71103e49d38a5260923860e178f2e4e46a518b40105337701cc8fc32819",
+      "output": "job 1 14 1 size 42350270661404\ncumulative 8298486 nodes 11347651 direct 2535935 pruned 0 survivors 0 unresolved\njob 1 15 1 size 17542974995776\ncumulative 16595783 nodes 22686405 direct 5070953 pruned 0 survivors 0 unresolved\njob 1 16 1 size 7560767386247\ncumulative 24889653 nodes 34028696 direct 7602623 pruned 0 survivors 0 unresolved\n",
+      "first": [
+        1,
+        2,
+        1
+      ],
+      "original_partial_output_sha256": "13e5303d36cb085be2499e25e06ab291045210bccbdc7cff6befeba6302520d1"
+    },
+    {
+      "batch": "cycle-prefix-f3-tail",
+      "stage": "second",
+      "checker": "cycle-prefix-sieve-fast.cpp",
+      "complete": true,
+      "input_sha256": "2bbe777fde69956a77cba1ea85733582bdf45fbf171818570c0149619c3b1273",
+      "output_sha256": "5ba40b81ea66544def0b2103e51072ec225cf7ab739674b6738ce96aa786a820",
+      "output": "job 1 35 1 size 4399247\ncumulative 72485 nodes 88454 direct 22309 pruned 0 survivors 0 unresolved\njob 1 36 1 size 2199508\ncumulative 117785 nodes 142673 direct 36125 pruned 0 survivors 0 unresolved\njob 1 37 1 size 1099716\ncumulative 145200 nodes 175884 direct 44281 pruned 0 survivors 0 unresolved\njob 1 38 1 size 549844\ncumulative 161513 nodes 195797 direct 48925 pruned 0 survivors 0 unresolved\njob 1 39 1 size 274918\ncumulative 171044 nodes 207613 direct 51419 pruned 0 survivors 0 unresolved\njob 1 40 1 size 137458\ncumulative 176581 nodes 214536 direct 52800 pruned 0 survivors 0 unresolved\njob 1 41 1 size 68728\ncumulative 179804 nodes 218432 direct 53572 pruned 0 survivors 0 unresolved\njob 1 42 1 size 34364\ncumulative 181664 nodes 220722 direct 54010 pruned 0 survivors 0 unresolved\njob 1 43 1 size 17182\ncumulative 182745 nodes 222009 direct 54289 pruned 0 survivors 0 unresolved\njob 1 44 1 size 8591\ncumulative 183401 nodes 222734 direct 54447 pruned 0 survivors 0 unresolved\njob 1 45 1 size 4295\ncumulative 183772 nodes 223151 direct 54559 pruned 0 survivors 0 unresolved\njob 1 46 1 size 2148\ncumulative 183994 nodes 223393 direct 54616 pruned 0 survivors 0 unresolved\njob 1 47 1 size 1074\ncumulative 184121 nodes 223520 direct 54652 pruned 0 survivors 0 unresolved\njob 1 48 1 size 537\ncumulative 184195 nodes 223613 direct 54672 pruned 0 survivors 0 unresolved\njob 1 49 1 size 269\ncumulative 184241 nodes 223657 direct 54682 pruned 0 survivors 0 unresolved\njob 1 50 1 size 134\ncumulative 184267 nodes 223688 direct 54685 pruned 0 survivors 0 unresolved\njob 1 51 1 size 67\ncumulative 184284 nodes 223706 direct 54688 pruned 0 survivors 0 unresolved\njob 1 52 1 size 34\ncumulative 184292 nodes 223713 direct 54689 pruned 0 survivors 0 unresolved\njob 1 53 1 size 17\ncumulative 184293 nodes 223717 direct 54689 pruned 0 survivors 0 unresolved\njob 1 54 1 size 8\ncumulative 184294 nodes 223721 direct 54689 pruned 0 survivors 0 unresolved\njob 1 55 1 size 4\ncumulative 184295 nodes 223722 direct 54689 pruned 0 survivors 0 unresolved\njob 1 56 1 size 2\ncumulative 184296 nodes 223722 direct 54689 pruned 0 survivors 0 unresolved\njob 1 57 1 size 1\ncumulative 184297 nodes 223723 direct 54689 pruned 0 survivors 0 unresolved\njob 1 58 1 size 1\ncumulative 184298 nodes 223724 direct 54689 pruned 0 survivors 0 unresolved\njob 1 63 1 size 1\ncumulative 184299 nodes 223724 direct 54689 pruned 0 survivors 0 unresolved\nCOMPLETE 184299 nodes 223724 direct 54689 pruned 0 survivors 0 unresolved\n0:0 1:0 2:25 3:1738 4:25055 5:73765 6:79154 7:4562 8:0 9:0 \n62293 sieve pruned 104590 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-prefix-f3-high",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": false,
+      "input_sha256": "3075f7f18625885e4175553236b9658cafe870e0d3305edb548efe4434ed08bd",
+      "output_sha256": "ae76f865afc3ea64de3b54cf16ed0418cdee1523c94e30c13b41cfd6758f23e9",
+      "output": "job 1 13 1 size 40241828748393\ncumulative 6867761 nodes 8741356 direct 1971318 pruned 0 survivors 0 unresolved\njob 1 14 1 size 16488754039271\ncumulative 13730170 nodes 17481735 direct 3939372 pruned 0 survivors 0 unresolved\njob 1 15 1 size 7033656907994\ncumulative 20590683 nodes 26221974 direct 5905553 pruned 0 survivors 0 unresolved\njob 1 16 1 size 3113255083449\ncumulative 27451864 nodes 34953876 direct 7872365 pruned 0 survivors 0 unresolved\n",
+      "first": [
+        1,
+        3,
+        1
+      ],
+      "original_partial_output_sha256": "c17134828b54c9102f4df38e38290c067511cc150dae7366137a38ed43e71245"
+    },
+    {
+      "batch": "cycle-prefix-b3-tail",
+      "stage": "second",
+      "checker": "cycle-prefix-sieve-fast.cpp",
+      "complete": true,
+      "input_sha256": "02e27dfc7df4e9a7ad16c7a797c8c17818ba661c83ef7069f68d8387ca4d159f",
+      "output_sha256": "23d81aca49493b7594567718e8d9717ae0d3f0c7c612dba8edd6754854a427d3",
+      "output": "job 0 35 1 size 2608408\ncumulative 57438 nodes 82925 direct 16152 pruned 0 survivors 0 unresolved\njob 0 36 1 size 1304088\ncumulative 92906 nodes 133968 direct 26041 pruned 0 survivors 0 unresolved\njob 0 37 1 size 652006\ncumulative 114217 nodes 165349 direct 31798 pruned 0 survivors 0 unresolved\njob 0 38 1 size 325990\ncumulative 126893 nodes 184202 direct 35197 pruned 0 survivors 0 unresolved\njob 0 39 1 size 162991\ncumulative 134256 nodes 195353 direct 37083 pruned 0 survivors 0 unresolved\njob 0 40 1 size 81494\ncumulative 138516 nodes 201854 direct 38111 pruned 0 survivors 0 unresolved\njob 0 41 1 size 40747\ncumulative 140918 nodes 205705 direct 38692 pruned 0 survivors 0 unresolved\njob 0 42 1 size 20373\ncumulative 142331 nodes 207891 direct 39028 pruned 0 survivors 0 unresolved\njob 0 43 1 size 10187\ncumulative 143161 nodes 209106 direct 39238 pruned 0 survivors 0 unresolved\njob 0 44 1 size 5093\ncumulative 143660 nodes 209803 direct 39377 pruned 0 survivors 0 unresolved\njob 0 45 1 size 2546\ncumulative 143964 nodes 210191 direct 39467 pruned 0 survivors 0 unresolved\njob 0 46 1 size 1273\ncumulative 144149 nodes 210402 direct 39522 pruned 0 survivors 0 unresolved\njob 0 47 1 size 637\ncumulative 144254 nodes 210526 direct 39551 pruned 0 survivors 0 unresolved\njob 0 48 1 size 318\ncumulative 144312 nodes 210601 direct 39568 pruned 0 survivors 0 unresolved\njob 0 49 1 size 159\ncumulative 144344 nodes 210646 direct 39574 pruned 0 survivors 0 unresolved\njob 0 50 1 size 80\ncumulative 144361 nodes 210673 direct 39576 pruned 0 survivors 0 unresolved\njob 0 51 1 size 40\ncumulative 144374 nodes 210683 direct 39577 pruned 0 survivors 0 unresolved\njob 0 52 1 size 19\ncumulative 144382 nodes 210688 direct 39578 pruned 0 survivors 0 unresolved\njob 0 53 1 size 10\ncumulative 144383 nodes 210695 direct 39578 pruned 0 survivors 0 unresolved\njob 0 54 1 size 5\ncumulative 144384 nodes 210699 direct 39578 pruned 0 survivors 0 unresolved\njob 0 55 1 size 2\ncumulative 144385 nodes 210700 direct 39578 pruned 0 survivors 0 unresolved\njob 0 56 1 size 2\ncumulative 144386 nodes 210700 direct 39578 pruned 0 survivors 0 unresolved\njob 0 57 1 size 1\ncumulative 144387 nodes 210700 direct 39578 pruned 0 survivors 0 unresolved\njob 0 59 1 size 1\ncumulative 144388 nodes 210700 direct 39578 pruned 0 survivors 0 unresolved\nCOMPLETE 144388 nodes 210700 direct 39578 pruned 0 survivors 0 unresolved\n0:0 1:0 2:24 3:1594 4:22132 5:58769 6:59752 7:2117 8:0 9:0 \n36440 sieve pruned 82048 sieve clipped\n",
+      "first": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "batch": "cycle-prefix-b3-high",
+      "stage": "second",
+      "checker": "cycle-pair-sieved-search.cpp",
+      "complete": false,
+      "input_sha256": "d83402cce10b2754dbb568f991f4230cdd28f04cbd5427a58d06e64866c6ccd3",
+      "output_sha256": "621dbdd895c35a26cf638e22ec6cb103667f06d28bcd680504310cb7f1fdf9a6",
+      "output": "job 0 13 1 size 32730504433293\ncumulative 3980470 nodes 6093168 direct 1054427 pruned 0 survivors 0 unresolved\njob 0 14 1 size 12733091881722\ncumulative 7959217 nodes 12184768 direct 2108311 pruned 0 survivors 0 unresolved\njob 0 15 1 size 5155825829219\ncumulative 11935395 nodes 18275766 direct 3158913 pruned 0 survivors 0 unresolved\njob 0 16 1 size 2174339544062\ncumulative 15910287 nodes 24368948 direct 4210248 pruned 0 survivors 0 unresolved\njob 0 17 1 size 952645315182\ncumulative 19884007 nodes 30460752 direct 5260593 pruned 0 survivors 0 unresolved\njob 0 18 1 size 431481171975\ncumulative 23856206 nodes 36553986 direct 6310015 pruned 0 survivors 0 unresolved\njob 0 19 1 size 200793424115\ncumulative 27530243 nodes 42227791 direct 7273547 pruned 0 survivors 0 unresolved\n",
+      "first": [
+        0,
+        3,
+        3
+      ],
+      "original_partial_output_sha256": "4ff85364aec2b7c21ea83377391caacbc1b4c8d83ffc65fb503f58acfa272fef"
+    },
+    {
+      "batch": "cycle-prefix-b3-low",
+      "stage": "second",
+      "checker": "cycle-prefix-sieve-fast.cpp",
+      "complete": true,
+      "input_sha256": "a6a9bfc87e433c982ab3f6e0202a24b4bd3c5fe14ab1b8f742848b67f4c4515a",
+      "output_sha256": "f03417524912de297ac8ff5b2a8c629da105e1aa818291f1d4030c00b96f1938",
+      "output": "job 0 9 1 size 1940230601553551\ncumulative 4007652 nodes 6086728 direct 1072951 pruned 0 survivors 0 unresolved\njob 0 10 1 size 675910313647829\ncumulative 8001482 nodes 12167750 direct 2137208 pruned 0 survivors 0 unresolved\njob 0 11 1 size 239886827780932\ncumulative 11984680 nodes 18242696 direct 3196396 pruned 0 survivors 0 unresolved\njob 0 12 1 size 87253970876139\ncumulative 15959930 nodes 24315259 direct 4251491 pruned 0 survivors 0 unresolved\nCOMPLETE 15959930 nodes 24315259 direct 4251491 pruned 0 survivors 0 unresolved\n0:0 1:0 2:4 3:1122 4:67782 5:1021713 6:7375920 7:7493389 8:0 9:0 \n3262984 sieve pruned 12381367 sieve clipped\n",
+      "first": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f2-8-10",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "cd809ac16f9b7b39a2d424d66c50affe17dafe619bd5ffbeb952dabcc060a339",
+      "output_sha256": "65419957854846cb3ba07b56234a0f28814d470a1e6222d1e78cd73efa16d89b",
+      "output": "job 1 8 1 size 17202737058681669\ncumulative 8446232 nodes 11510441 direct 2605076 pruned 0 survivors 0 unresolved\njob 1 9 1 size 5953523645180313\ncumulative 16860421 nodes 22993328 direct 5190518 pruned 0 survivors 0 unresolved\njob 1 10 1 size 2094146861203316\ncumulative 25255419 nodes 34452197 direct 7762751 pruned 0 survivors 0 unresolved\nCOMPLETE 25255419 nodes 34452197 direct 7762751 pruned 0 survivors 0 unresolved\n0:0 1:0 2:3 3:947 4:65027 5:1162532 6:9929899 7:14097011 8:0 9:0 \n5295895 sieve pruned 19923596 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f2-11-13",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "beced53769d9f2724b2d2ece171c260c2caddb27a2501da37533877d1471d58c",
+      "output_sha256": "364466ac54809208be31a0e12f9e4eb9579688d22331465728728e8c5bd35cb6",
+      "output": "job 1 11 1 size 752868443472711\ncumulative 8381248 nodes 11449003 direct 2563629 pruned 0 survivors 0 unresolved\njob 1 12 1 size 278365892693374\ncumulative 16693679 nodes 22801703 direct 5109652 pruned 0 survivors 0 unresolved\njob 1 13 1 size 106493503332359\ncumulative 24982507 nodes 34124343 direct 7642915 pruned 0 survivors 0 unresolved\nCOMPLETE 24982507 nodes 34124343 direct 7642915 pruned 0 survivors 0 unresolved\n0:0 1:0 2:3 3:946 4:64870 5:1154912 6:9837652 7:13924124 8:0 9:0 \n5238496 sieve pruned 19729345 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f2-17-21",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "890be84d04435b509876d3a5f2f9e76ab2a6cc73ca7d16825aaa47ad10a25ae1",
+      "output_sha256": "8340feb38768448a3655efd12a0edb2648292bec04ca0f05d77c3f136fda36b1",
+      "output": "job 1 17 1 size 3376810322576\ncumulative 8292849 nodes 11346943 direct 2531614 pruned 0 survivors 0 unresolved\njob 1 18 1 size 1553880704439\ncumulative 16583745 nodes 22685508 direct 5063579 pruned 0 survivors 0 unresolved\njob 1 19 1 size 732098866603\ncumulative 24262225 nodes 33290397 direct 7391107 pruned 0 survivors 0 unresolved\njob 1 20 1 size 351102271429\ncumulative 31104100 nodes 42840065 direct 9451108 pruned 0 survivors 0 unresolved\njob 1 21 1 size 170568748424\ncumulative 37143115 nodes 51360736 direct 11256687 pruned 0 survivors 0 unresolved\nCOMPLETE 37143115 nodes 51360736 direct 11256687 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1575 4:105176 5:1823127 6:15032922 7:20180310 8:0 9:0 \n7821233 sieve pruned 29327296 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f2-22-26",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "7587622a6f10b30752f0e0ade1e23330af49593e8cf1d1455f4e3e6e362ba4bc",
+      "output_sha256": "366c229c4aeea74910b2eef60ca555542bb08891283871343197142b3d556080",
+      "output": "job 1 22 1 size 83623578449\ncumulative 5196272 nodes 7407616 direct 1546151 pruned 0 survivors 0 unresolved\njob 1 23 1 size 41258190636\ncumulative 9611735 nodes 13776617 direct 2852221 pruned 0 survivors 0 unresolved\njob 1 24 1 size 20444562456\ncumulative 13283738 nodes 19132257 direct 3935906 pruned 0 survivors 0 unresolved\njob 1 25 1 size 10160770274\ncumulative 16293106 nodes 23556509 direct 4822948 pruned 0 survivors 0 unresolved\njob 1 26 1 size 5059881485\ncumulative 18711905 nodes 27137487 direct 5536454 pruned 0 survivors 0 unresolved\nCOMPLETE 18711905 nodes 27137487 direct 5536454 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1492 4:90015 5:1305619 6:8734979 7:8579795 8:0 9:0 \n4148823 sieve pruned 14651875 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f2-27-34",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "552784afd92ae7a154053c748146c38a03eec2396e610fd618f21928d59781c9",
+      "output_sha256": "d40d2e2d24582a17a27feee32215abd12e7d7595d22c752269acfebdb7b18eda",
+      "output": "job 1 27 1 size 2523106192\ncumulative 1907944 nodes 2842994 direct 564727 pruned 0 survivors 0 unresolved\njob 1 28 1 size 1259274912\ncumulative 3386517 nodes 5054925 direct 1004866 pruned 0 survivors 0 unresolved\njob 1 29 1 size 628878062\ncumulative 4508052 nodes 6736276 direct 1341067 pruned 0 survivors 0 unresolved\njob 1 30 1 size 314185900\ncumulative 5342561 nodes 7983982 direct 1593277 pruned 0 survivors 0 unresolved\njob 1 31 1 size 157008572\ncumulative 5949438 nodes 8887715 direct 1778194 pruned 0 survivors 0 unresolved\njob 1 32 1 size 78476160\ncumulative 6381076 nodes 9523016 direct 1911284 pruned 0 survivors 0 unresolved\njob 1 33 1 size 39228705\ncumulative 6680269 nodes 9958427 direct 2004374 pruned 0 survivors 0 unresolved\njob 1 34 1 size 19611227\ncumulative 6882246 nodes 10246303 direct 2068139 pruned 0 survivors 0 unresolved\nCOMPLETE 6882246 nodes 10246303 direct 2068139 pruned 0 survivors 0 unresolved\n0:0 1:0 2:8 3:2068 4:92205 5:889608 6:3825767 7:2072590 8:0 9:0 \n1653709 sieve pruned 4986903 sieve clipped\n",
+      "first": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f3-8-10",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "9618196756f39dd298b3630c2a0bfa3da262b07b3685f0033de7d91e1cc004d3",
+      "output_sha256": "ff7e133a49ec35e384aa43431ddf92bbac46bad1166bfc17136eb86227c6e589",
+      "output": "job 1 8 1 size 5886053503963978\ncumulative 6906723 nodes 8764846 direct 1999984 pruned 0 survivors 0 unresolved\njob 1 9 1 size 2060411790595148\ncumulative 13792705 nodes 17509551 direct 3986223 pruned 0 survivors 0 unresolved\njob 1 10 1 size 736000908168628\ncumulative 20663957 nodes 26243020 direct 5963487 pruned 0 survivors 0 unresolved\nCOMPLETE 20663957 nodes 26243020 direct 5963487 pruned 0 survivors 0 unresolved\n0:0 1:0 2:3 3:928 4:61152 5:1038915 6:8475173 7:11087786 8:0 9:0 \n5600423 sieve pruned 16967396 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f3-11-12",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "524cd7f6728d1fd6ddc309cd711e40309b403eaf90bca0550f51b4171b9bb8cc",
+      "output_sha256": "eea180f3f2380c20232b7152203235a2abcc142e3b1308897546b0f95b3ff728",
+      "output": "job 1 11 1 size 269932125041332\ncumulative 6861430 nodes 8730335 direct 1970948 pruned 0 survivors 0 unresolved\njob 1 12 1 size 102276619506338\ncumulative 13718248 nodes 17454413 direct 3938347 pruned 0 survivors 0 unresolved\nCOMPLETE 13718248 nodes 17454413 direct 3938347 pruned 0 survivors 0 unresolved\n0:0 1:0 2:2 3:619 4:40835 5:691296 6:5633575 7:7351921 8:0 9:0 \n3719361 sieve pruned 11289087 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f3-17-21",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "970ec4d2b8d3a6a207e99ebb2ebe6cd99b41146627832f82e6826672c3c31b16",
+      "output_sha256": "82dae06c7f60693d1daf7f1fe09595a40b738ef522ae467ad7f9b67220b192eb",
+      "output": "job 1 17 1 size 1422103084876\ncumulative 6859295 nodes 8730987 direct 1965524 pruned 0 survivors 0 unresolved\njob 1 18 1 size 666210056822\ncumulative 13215674 nodes 16897764 direct 3775979 pruned 0 survivors 0 unresolved\njob 1 19 1 size 318157866538\ncumulative 19068401 nodes 24489645 direct 5427245 pruned 0 survivors 0 unresolved\njob 1 20 1 size 154096545979\ncumulative 24227828 nodes 31257699 direct 6872058 pruned 0 survivors 0 unresolved\njob 1 21 1 size 75387477226\ncumulative 28666456 nodes 37134575 direct 8111220 pruned 0 survivors 0 unresolved\nCOMPLETE 28666456 nodes 37134575 direct 8111220 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1525 4:98588 5:1596829 6:12307217 7:14662292 8:0 9:0 \n7856699 sieve pruned 23602953 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f3-22-26",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "105725071c7fa9b6d790d41166e90349223b62ef49e4d53b81a86dc092c3c468",
+      "output_sha256": "a8e66e8ed9c0155bcb7b6100e42e2472af56ab0142ffe2113504c0a18e8bcaaa",
+      "output": "job 1 22 1 size 37140140025\ncumulative 3769351 nodes 5038567 direct 1048085 pruned 0 survivors 0 unresolved\njob 1 23 1 size 18385537150\ncumulative 6905866 nodes 9266432 direct 1918790 pruned 0 survivors 0 unresolved\njob 1 24 1 size 9131257621\ncumulative 9477162 nodes 12762392 direct 2631857 pruned 0 survivors 0 unresolved\njob 1 25 1 size 4545125159\ncumulative 11544919 nodes 15591835 direct 3207911 pruned 0 survivors 0 unresolved\njob 1 26 1 size 2265728029\ncumulative 13176804 nodes 17831232 direct 3663918 pruned 0 survivors 0 unresolved\nCOMPLETE 13176804 nodes 17831232 direct 3663918 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1445 4:82016 5:1078883 6:6553549 7:5460906 8:0 9:0 \n3792332 sieve pruned 10687262 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-f3-27-34",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "803dd9212fabcc2f657e3be265fe0350bd409ef9bc14028ce2ecfed4d3a7091d",
+      "output_sha256": "6f099c70f68d86febc4a370dfa1384beb17ad5699666686b5ee2dafece540ab0",
+      "output": "job 1 27 1 size 1130585831\ncumulative 1265495 nodes 1737626 direct 356466 pruned 0 survivors 0 unresolved\njob 1 28 1 size 564533521\ncumulative 2226936 nodes 3057150 direct 629692 pruned 0 survivors 0 unresolved\njob 1 29 1 size 282013629\ncumulative 2943490 nodes 4036141 direct 835726 pruned 0 survivors 0 unresolved\njob 1 30 1 size 140922437\ncumulative 3465115 nodes 4740823 direct 987774 pruned 0 survivors 0 unresolved\njob 1 31 1 size 70433093\ncumulative 3835873 nodes 5237035 direct 1097735 pruned 0 survivors 0 unresolved\njob 1 32 1 size 35207171\ncumulative 4092631 nodes 5573866 direct 1174861 pruned 0 survivors 0 unresolved\njob 1 33 1 size 17600460\ncumulative 4266248 nodes 5796168 direct 1227769 pruned 0 survivors 0 unresolved\njob 1 34 1 size 8799189\ncumulative 4380030 nodes 5937997 direct 1262553 pruned 0 survivors 0 unresolved\nCOMPLETE 4380030 nodes 5937997 direct 1262553 pruned 0 survivors 0 unresolved\n0:0 1:0 2:8 3:1959 4:79585 5:672045 6:2524120 7:1102313 8:0 9:0 \n1341964 sieve pruned 3228950 sieve clipped\n",
+      "first": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "batch": "cycle-valuation-b3-20-24",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "ea7dd8de628258013c1ca39b237049e0f64008c7e159359c487f29863a804be3",
+      "output_sha256": "2264df965580a47e0486ab7a96404020171b008d46544d07377e7d1875bdb67d",
+      "output": "job 0 20 1 size 95414324767\ncumulative 3375692 nodes 5253551 direct 877884 pruned 0 survivors 0 unresolved\njob 0 21 1 size 46046366620\ncumulative 6347356 nodes 9921277 direct 1643508 pruned 0 survivors 0 unresolved\njob 0 22 1 size 22469584722\ncumulative 8935512 nodes 14023787 direct 2305358 pruned 0 survivors 0 unresolved\njob 0 23 1 size 11050259499\ncumulative 11125500 nodes 17515525 direct 2862667 pruned 0 survivors 0 unresolved\njob 0 24 1 size 5463618795\ncumulative 12940101 nodes 20425191 direct 3323672 pruned 0 survivors 0 unresolved\nCOMPLETE 12940101 nodes 20425191 direct 3323672 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1362 4:77257 5:1040840 6:6537582 7:5283055 8:0 9:0 \n2706446 sieve pruned 10013311 sieve clipped\n",
+      "first": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "batch": "cycle-valuation-b3-25-29",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "61739996f8bc96a252869cf90968da7a889dc998e2f2e17dfd454b551744c691",
+      "output_sha256": "2e8df5146e88ddb94529af9edd3643b1a6ff7e865fe8491d07e45053d9a8f70c",
+      "output": "job 0 25 1 size 2711305746\ncumulative 1479664 nodes 2385295 direct 375242 pruned 0 survivors 0 unresolved\njob 0 26 1 size 1348818323\ncumulative 2661914 nodes 4295901 direct 675376 pruned 0 survivors 0 unresolved\njob 0 27 1 size 672130978\ncumulative 3589499 nodes 5799595 direct 912134 pruned 0 survivors 0 unresolved\njob 0 28 1 size 335306095\ncumulative 4302405 nodes 6955130 direct 1094908 pruned 0 survivors 0 unresolved\njob 0 29 1 size 167399916\ncumulative 4839696 nodes 7821424 direct 1233917 pruned 0 survivors 0 unresolved\nCOMPLETE 4839696 nodes 7821424 direct 1233917 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1260 4:59424 5:605124 6:2782034 7:1391849 8:0 9:0 \n1066310 sieve pruned 3596647 sieve clipped\n",
+      "first": [
+        0,
+        3,
+        3
+      ]
+    },
+    {
+      "batch": "cycle-valuation-b3-30-34",
+      "stage": "second",
+      "checker": "cycle-prefix-valuation-search.cpp",
+      "complete": true,
+      "input_sha256": "88a18d4b0ddff0b418626a2d65679e4c9f5f821b8657dc9cf5343ea275a1294c",
+      "output_sha256": "290203aad0282a6a9885221417d97b84c2f9caec334cb8d86ceed5e24cada29d",
+      "output": "job 0 30 1 size 83615580\ncumulative 395530 nodes 633174 direct 103560 pruned 0 survivors 0 unresolved\njob 0 31 1 size 41779665\ncumulative 679791 nodes 1082023 direct 178746 pruned 0 survivors 0 unresolved\njob 0 32 1 size 20880457\ncumulative 879204 nodes 1390708 direct 232524 pruned 0 survivors 0 unresolved\njob 0 33 1 size 10437104\ncumulative 1014746 nodes 1595927 direct 269505 pruned 0 survivors 0 unresolved\njob 0 34 1 size 5217510\ncumulative 1103991 nodes 1728777 direct 294140 pruned 0 survivors 0 unresolved\nCOMPLETE 1103991 nodes 1728777 direct 294140 pruned 0 survivors 0 unresolved\n0:0 1:0 2:5 3:1089 4:37266 5:243836 6:673220 7:148575 8:0 9:0 \n258416 sieve pruned 732529 sieve clipped\n",
+      "first": [
+        0,
+        3,
+        3
+      ]
+    }
+  ]
+}
