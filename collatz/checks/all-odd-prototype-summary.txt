@@ -1,0 +1,25 @@
+2027-01-02 (Toronto), finite exact prototype compiler for all-odd native runs.
+Row format m J d ell r minimal_native_s max_z j_1 ... j_r (max_z=0 unbounded).
+All records are actual smaller-source comparisons, no numerical floor.
+P=511, both algorithms byte-identical:
+1915 rows, 259 protected, 97 protected ternary units.
+10091 prefix visits, 83694 replayed shortcuts, max prefix 91.
+SHA-256 ba28f5ee61d2840c21f97078ec7c5d1d3b40826f9a47dbc96c03e4e4704f1a97
+P=1023, direct rational compiler identical to <=1023 slice of large index:
+4149 rows, 520 protected. SHA-256
+13b190d71590ed10aad9b2c25d02e54c75fa485fdd7954a62e6795d23fb0f834
+P=8191, integer-residual trajectory-index compiler:
+25085 rows, 4226 protected, 1571 protected ternary units.
+242312 actual positive shortcut prefix visits (4096 odd seed starts to 1);
+1099784 positive replayed steps on two lifts per record.
+Max prefix 165, max d among records 125, max ell 79, max r=4,
+max minimal native s=4, finite-max-z rows 0.
+Minimal native s counts: 0:23199, 1:1854, 2:29, 4:3.
+123 matched prototypes have no s=0 record.
+SHA-256 d7facfaefa7e1b42e8e5cf79eac03d6b7c4dd68da6adf8517cda57378e8db896
+Literal full cases: 2304, forward steps 8220111,
+bounded-depth meetings 6102, deeper protected-source cost checks 972.
+CRT/convergent lift pairs 56, materialized convergent examples 21,
+largest representative 331 bits.
+No Lean verification. General catalogue requires finite verified seed trajectories.
+All-odd native horizons arbitrary; no claim beyond those prefixes.
