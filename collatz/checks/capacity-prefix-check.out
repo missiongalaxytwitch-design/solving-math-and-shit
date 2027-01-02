@@ -1,0 +1,8 @@
+pair (0, 0, 0, 1) bits 13 affine steps 106496 prefix cells 16383 barrier prefixes 894 terminal gap mass 13100
+pair (0, 0, 1, 0) bits 13 affine steps 106496 prefix cells 16383 barrier prefixes 1233 terminal gap mass 16110
+pair (0, 5, 0, 29) bits 12 affine steps 49152 prefix cells 8191 barrier prefixes 1051 terminal gap mass 7380
+pair (2, 15, 0, 0) bits 12 affine steps 49152 prefix cells 8191 barrier prefixes 453 terminal gap mass 9960
+pair (1, -4, 1, 33) bits 12 affine steps 49152 prefix cells 8191 barrier prefixes 949 terminal gap mass 8324
+exact transformed killed Green recurrence cells 12528
+CRT source/affine replay cells 370260
+PASS; finite identities only, no analytic pair-law or Collatz verification
