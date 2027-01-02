@@ -1,0 +1,4 @@
+exact affine first-hit records: 7989
+uniform cut/laminar cells: 2765 weighted factor cells: 343
+direct pair/triple tuples: 72576 local asynchronous merger cells: 330
+all exact checks passed
