@@ -1,0 +1,7 @@
+exact cylinder binary recurrence rows 120
+exact cutoff parity flux comparisons 139
+exact valuation-section comparisons 556
+exact integer-exponent Mellin flux comparisons 4
+finite injected source paths 512 occupation vertices 800
+exact source-defect cutoff flux comparisons 798
+exact total injection/leakage and shift-tail rational bounds: pass
