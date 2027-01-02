@@ -1,0 +1,35 @@
+2027-01-02 Toronto. Complete safe-word prototype criterion (m<=8191).
+57,292 cone records; 2,299 empty-cone prototypes, 846 ternary units.
+4,098 odd positive seeds J<=8195 verified to 1; 242,424 prefix visits,
+max clock 165, max queried discrepancy 9, no positive-g records.
+Full cone record SHA-256:
+e8c4f89eec1fde7846293aaa3779e62b5ebf21b9c78f18847d361dfac62e4801
+Per-m independent enumeration m<=511: 6,631 records, exact match; SHA-256
+bafce09b76776a08d9a05b151bc69bfd20546a9255d26a743f39406a7592ba31
+Cap 9: lower 547 upper 905 incoming 284 edges 692 961 queries 353
+exact-yes 59 exact-no 294 ambiguous 0.
+Cap 11: lower 3054 upper 4492 incoming 1137 edges 3992 5127
+Cap 13: lower 15348 upper 20764 incoming 4551 edges 20934 25207
+Cap 15: lower 71416 upper 91964 incoming 18204 edges 100493 116478
+All queries same exact decisions at each cap.
+Formula and independent literal closure all states match bytewise at cap 9:
+3614dd406f1faba8498e20748122d7571b5b0046bdfd501b38cc14a6dcec154c
+Generate formula sets (from checks):
+python3 - <<'PY'
+r=__import__('safe-prototype-reach')
+I=r.incoming(9)
+L,_=r.close(9,[(0,0)])
+U,_=r.close(9,[(0,0),*I])
+for label,S in (('L',L),('U',U),('I',I)):
+    for d,c in sorted(S): print(label,d,c)
+PY
+Redirect to formula-sets.out; compare with safe-prototype-reach-check.py 9.
+Exact active prototypes 4,313; protected 3,879 (1,534 units);
+32764 constructive records, 347 previously all-odd protected now active.
+Witness SHA-256 b96c86c35a3a49cd779b778601b5285e280dce984561f37aa666fcc2cabe0e77
+Replayed rows 32764, shadow shortcuts 717053, lifted shortcuts 1610046,
+max native odd depth 18, max extra depth 79, max input bits 132, states 59.
+Rows by delta: 0:23199;1:6673;2:1749;3:453;4:351;5:227;6:51;7:32;8:28;9:1.
+Protected literal controls: 25 prototypes, 1900 full cases,
+10878356 forward steps, 3639 deeper meetings, largest M 4519.
+No Lean proof; no assertions for later nonsafe prefixes or unverified seed range.
