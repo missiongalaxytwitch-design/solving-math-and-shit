@@ -1,0 +1,7 @@
+stage 1 q 3 nonnegative innovations, exact means and tower, two interval identities, four head cutoffs: pass
+stage 2 q 9 nonnegative innovations, exact means and tower, two interval identities, four head cutoffs: pass
+stage 3 q 27 nonnegative innovations, exact means and tower, two interval identities, four head cutoffs: pass
+stage 4 q 81 nonnegative innovations, exact means and tower, two interval identities, four head cutoffs: pass
+stage 5 q 243 nonnegative innovations, exact means and tower, two interval identities, four head cutoffs: pass
+transfer recurrence rows (main sequence) 363
+5 synthetic stages, 10 interval identities, 20 exact head decompositions
