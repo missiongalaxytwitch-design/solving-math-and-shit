@@ -1,0 +1,4 @@
+holding congruence rows, exact odd-wait mixture cells: 7008 17000
+even-arrival nonuniform certificate probability interval: 3/4 1
+modulo Poisson corrector cells: 32766
+all exact checks passed
