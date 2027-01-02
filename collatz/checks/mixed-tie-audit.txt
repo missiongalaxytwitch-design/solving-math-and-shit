@@ -1,0 +1,1 @@
+H=22 words=4194303 rows=889179 survivors=52176 prefix_visits=1147872 distinct_nonempty_prefixes=114861 matched_intercept_ties=0

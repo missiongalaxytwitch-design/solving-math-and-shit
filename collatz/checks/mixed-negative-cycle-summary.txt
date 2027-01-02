@@ -1,0 +1,11 @@
+negative cycle phase -1: odd=1, shortcut=1
+negative cycle phase -5: odd=2, shortcut=3
+negative cycle phase -17: odd=7, shortcut=11
+base=52176 visited=114862 improving_matches=51
+L,count,cumulative_nonzero
+0,51996,0
+4,160,160
+7,4,164
+36,10,174
+60,6,180
+chosen phase counts: -5:16 -1:164

@@ -1,0 +1,14 @@
+extension excess=0 minimal_classes=15584 good_lifts=20113810
+extension excess=1 minimal_classes=32795 good_lifts=6843571
+extension excess=2 minimal_classes=26657 good_lifts=1335261
+extension excess=3 minimal_classes=13570 good_lifts=316594
+extension excess=4 minimal_classes=5580 good_lifts=70826
+extension excess=5 minimal_classes=1861 good_lifts=12713
+extension excess=6 minimal_classes=495 good_lifts=2145
+extension excess=7 minimal_classes=103 good_lifts=279
+extension excess=8 minimal_classes=15 good_lifts=23
+extension excess=9 minimal_classes=1 good_lifts=1
+witnesses=302443 decoded=302443 inverse_steps=4342279 ewords=2999301 erows=1611359
+signatures=21293 distinctkeys=1648 largest_signature=178 largest_weight=1389
+fully=0 partial=52176 none=0 covered=1147127622554 survivors=1098878092342
+survivors by v3 (last >=R): 430885744536 434324056541 153702918254 52846023003 17994933835 6064824840 2036873450 681528543 227439967 75832755 25277712 8425944 2808638 936216 312072 104024 52012

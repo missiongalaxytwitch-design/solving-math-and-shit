@@ -1,0 +1,2 @@
+large witness histogram: [(0, 51996), (4, 160), (7, 4), (36, 10), (60, 6)] positive replays: 180 inverse odd steps: 1388
+small independent all-d scans: 117
