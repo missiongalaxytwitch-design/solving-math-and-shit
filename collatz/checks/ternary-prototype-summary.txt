@@ -1,0 +1,24 @@
+prototypes=729 keys=142709 maximum depth=2561 distinct a,v=75699
+finite witness rows=1205
+finite coverage=18217336 selected finite=18217336 all-depth=19977890 finite threshold gaps=0
+new 7 632746
+new 9 319370
+new 11 61522
+new 12 269443
+new 14 117110
+new 16 100173
+new 18 5416
+new 19 6938
+new 21 5097
+new 23 3649
+new 24 65220
+new 26 3581
+new 28 13894
+new 30 452
+new 31 52477
+new 33 52176
+new 35 51274
+new 36 10
+new 60 6
+new disjoint mod3^60 cylinders=12989848551263595959903170316556 denominator=2211801074167680634561826346695376
+nodes=114862 intercept buckets=1727453 intercepts=100281365 key events=18371387 improvements=16064
