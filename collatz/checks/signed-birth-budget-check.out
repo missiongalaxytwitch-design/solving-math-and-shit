@@ -1,0 +1,4 @@
+exact retained digit block decompositions 12000 source residue recovery cells 20000
+exact signed harmonic, odd-mask and clipping cells 140
+finite stopped-minimum threshold cells 13750 nonzero signed births 4405 early corrections 23
+all exact finite checks passed
