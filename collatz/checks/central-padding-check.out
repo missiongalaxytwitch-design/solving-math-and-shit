@@ -1,0 +1,7 @@
+S3 quotient 6 length 48 B [1, 0, 0, 0, 1, 0, 0, 0, 1]
+reflection quotient 2 length 16 B [1, 0, 0, 0, 1, 0, 0, 48, 1]
+reducible central B diagonal [10000, 194481]
+quotient cases 28 cyclic rotation product checks 5648
+literal Collatz arithmetic identities 6250
+prefix-preserving deletions 87327
+All exact controls passed; no claim of an invariant classifier.
