@@ -1,0 +1,8 @@
+5 124 377 377 96
+7 88 261 261 96
+11 183 532 532 96
+27 1 16 16 96
+41 117 342 342 96
+97 93 267 267 96
+leaves, conservation cells, kernel cells, moment flux rows: 606 1795 1795 576
+all exact rational checks passed; no escaping component simulated
