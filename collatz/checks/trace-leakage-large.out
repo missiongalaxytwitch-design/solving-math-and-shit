@@ -1,0 +1,17 @@
+depth 0 q 1 L lower/upper (1e-9) 322637165 322637809 Cesaro lower/upper (1e-9) 322637165 322637809
+depth 1 q 3 L lower/upper (1e-9) 299895104 299895746 Cesaro lower/upper (1e-9) 311266135 311266778
+depth 2 q 9 L lower/upper (1e-9) 315529878 315530520 Cesaro lower/upper (1e-9) 312687382 312688025
+depth 3 q 27 L lower/upper (1e-9) 279842215 279842857 Cesaro lower/upper (1e-9) 304476091 304476733
+depth 4 q 81 L lower/upper (1e-9) 267874283 267874925 Cesaro lower/upper (1e-9) 297155729 297156371
+depth 5 q 243 L lower/upper (1e-9) 271836812 271837454 Cesaro lower/upper (1e-9) 292935910 292936552
+depth 6 q 729 L lower/upper (1e-9) 262170565 262171209 Cesaro lower/upper (1e-9) 288540860 288541503
+depth 7 q 2187 L lower/upper (1e-9) 236888305 236888956 Cesaro lower/upper (1e-9) 282084291 282084935
+depth 8 q 6561 L lower/upper (1e-9) 214140291 214140964 Cesaro lower/upper (1e-9) 274534958 274535605
+depth 9 q 19683 L lower/upper (1e-9) 194333855 194334552 Cesaro lower/upper (1e-9) 266514847 266515499
+depth 10 q 59049 L lower/upper (1e-9) 178820953 178821588 Cesaro lower/upper (1e-9) 258542675 258543326
+depth 11 q 177147 L lower/upper (1e-9) 165965339 165966287 Cesaro lower/upper (1e-9) 250827897 250828572
+depth 12 q 531441 L lower/upper (1e-9) 152466212 152466547 Cesaro lower/upper (1e-9) 243261614 243262263
+depth 13 q 1594323 L lower/upper (1e-9) 143172221 143172387 Cesaro lower/upper (1e-9) 236112371 236112986
+depth 14 q 4782969 L lower/upper (1e-9) 136523283 136523501 Cesaro lower/upper (1e-9) 229473099 229473687
+depth 15 q 14348907 L lower/upper (1e-9) 132077997 132078554 Cesaro lower/upper (1e-9) 223385905 223386491
+depth 16 q 43046721 L lower/upper (1e-9) 126222332 126223968 Cesaro lower/upper (1e-9) 217670401 217671049

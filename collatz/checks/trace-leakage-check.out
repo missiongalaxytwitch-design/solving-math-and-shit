@@ -1,0 +1,15 @@
+exact finite source telescoping and affine checks 12288
+depth 0 q 1 cut 262144 L lower/upper (1e-9) 322637169 322637806 Cesaro lower/upper (1e-9) 322637169 322637806 max cylinder interval width/grid 0
+depth 1 q 3 cut 262146 L lower/upper (1e-9) 299895107 299895743 Cesaro lower/upper (1e-9) 311266138 311266775 max cylinder interval width/grid 2
+depth 2 q 9 cut 262152 L lower/upper (1e-9) 315529881 315530517 Cesaro lower/upper (1e-9) 312687385 312688022 max cylinder interval width/grid 5
+depth 3 q 27 cut 262170 L lower/upper (1e-9) 279842218 279842855 Cesaro lower/upper (1e-9) 304476093 304476730 max cylinder interval width/grid 9
+depth 4 q 81 cut 262278 L lower/upper (1e-9) 267874286 267874922 Cesaro lower/upper (1e-9) 297155732 297156369 max cylinder interval width/grid 14
+depth 5 q 243 cut 262440 L lower/upper (1e-9) 271836814 271837452 Cesaro lower/upper (1e-9) 292935912 292936549 max cylinder interval width/grid 22
+depth 6 q 729 cut 262440 L lower/upper (1e-9) 262170567 262171207 Cesaro lower/upper (1e-9) 288540863 288541500 max cylinder interval width/grid 34
+depth 7 q 2187 cut 262440 L lower/upper (1e-9) 236888307 236888954 Cesaro lower/upper (1e-9) 282084294 282084932 max cylinder interval width/grid 53
+depth 8 q 6561 cut 262440 L lower/upper (1e-9) 214140293 214140961 Cesaro lower/upper (1e-9) 274534960 274535602 max cylinder interval width/grid 81
+depth 9 q 19683 cut 275562 L lower/upper (1e-9) 194333857 194334549 Cesaro lower/upper (1e-9) 266514850 266515497 max cylinder interval width/grid 123
+depth 10 q 59049 cut 354294 L lower/upper (1e-9) 178820957 178821585 Cesaro lower/upper (1e-9) 258542678 258543323 max cylinder interval width/grid 186
+depth 11 q 177147 cut 354294 L lower/upper (1e-9) 165965342 165966284 Cesaro lower/upper (1e-9) 250827900 250828570 max cylinder interval width/grid 280
+depth 12 q 531441 cut 1062882 L lower/upper (1e-9) 152466222 152466537 Cesaro lower/upper (1e-9) 243261617 243262259 max cylinder interval width/grid 421
+certified step increases 2 decreases 10

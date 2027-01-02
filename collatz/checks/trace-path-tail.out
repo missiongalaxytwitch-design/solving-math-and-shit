@@ -1,0 +1,7 @@
+finite path residual-budget controls 15360 terminal exceptions 170788
+finite-path high reciprocal correction above 2^ 20 ceiling (1e-12) 1570272274120
+finite-path high reciprocal correction above 2^ 71 ceiling (1e-12) 184600129440
+finite-path high reciprocal correction above 2^ 80 ceiling (1e-12) 130215978569
+finite-path high reciprocal correction above 2^ 128 ceiling (1e-12) 20303285086
+finite-path high reciprocal correction above 2^ 256 ceiling (1e-12) 181385611
+finite-path high reciprocal correction above 2^ 512 ceiling (1e-12) 18445
