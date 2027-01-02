@@ -1,0 +1,10 @@
+literal suffix-pair affine identities 4096
+zero-padding polynomial cells 20460
+alternating-invariant cells 2048
+terminal-one polynomial cells 2560
+mixed-coefficient separating prefixes 101
+dyadic exponent 8 max fixed imbalance mass 0.1953125
+dyadic exponent 16 max fixed imbalance mass 0.1341094970703125
+dyadic exponent 32 max fixed imbalance mass 0.09434014232829213
+dyadic exponent 64 max fixed imbalance mass 0.0665875126909642
+All exact controls passed.
