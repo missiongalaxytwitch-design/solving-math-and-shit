@@ -1,0 +1,40 @@
+2027-01-02 (Toronto). Exact H22 to H30 native/shallow inverse frontier.
+Baseline directed-inverse-control.out SHA-256:
+dc020382111b33d2370b8f70aaffd49bcd911f67923988d372ace597f682f627
+H22 survivor-set symmetric difference: 0; 52176 each.
+H22 witness stream (unrestricted B0=22; both B0=14 variants match):
+a2e3e0fea958dd158184723e8beb90826e449950a2c4d9ea83453eb4e0e7bc17
+H30 witness stream (both variants, 8038242 rows):
+091b845c01c011c7292632cb528e186652b49c98b0fa25764e4bc040b7d0b701
+Columns: clock live ordinary strict-inverse equal-slope
+base table words=4194303 rows=889179
+22 52176 0 0 0
+23 97978 4828 1523 23
+24 172868 21764 1293 31
+25 322021 0 23585 130
+26 602780 32257 8837 168
+27 1061510 136497 7360 193
+28 1976972 0 145469 579
+29 3699761 197622 55804 757
+30 6915181 0 481906 2435
+calls=337117029 tablehits=27599576 memohits=2258059 branches=105564713 cache entries=3500000 branch queries=234852564 branch skips=81447617
+
+Unrestricted H30 counters:
+calls=1074078083 tablehits=165070607 memohits=18595449 branches=839225519 cache entries=3500000
+
+Independent verifier (clock ordinary strict-inverse equal-slope):
+23 4828 1523 23
+24 21764 1293 31
+25 0 23585 130
+26 32257 8837 168
+27 136497 7360 193
+28 0 145469 579
+29 197622 55804 757
+30 0 481906 2435
+survivors 6915181 symbolic-positive reverse steps 2143881
+absence sample 97 recursion nodes 284708 completed 776
+H30 lifted counts: 13357056 initial, 4014212 ordinary exclusions,
+2408078 strict inverse exclusions, 19585 equal-slope inverse exclusions,
+6915181 surviving classes. Witness-prefix counts 392968 / 725777 / 4316.
+All exclusions are full binary cylinders for sources M>2^71.
+The absence search is sampled; no Lean verification or all-depth proof.
