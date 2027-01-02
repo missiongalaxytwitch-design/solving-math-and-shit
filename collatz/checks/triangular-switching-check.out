@@ -1,0 +1,10 @@
+exact product/path-count and relaxed-upper controls: 15300
+good-window rounded-cut lower controls: 13812
+maximal-mean retained-list lower controls: 15300
+monotone-slope closed-form controls: 10200
+strict toy t=5: n,3n opposite signs 12/32
+strict toy t=8: n,3n opposite signs 114/256
+strict toy t=11: n,3n opposite signs 857/2048
+mixed mean t=64: relaxed=419, top-only=419, actual max-log=411
+mixed mean t=256: relaxed=1581, top-only=1581, actual max-log=1573
+mixed mean t=1024: relaxed=6201, top-only=6201, actual max-log=6193
