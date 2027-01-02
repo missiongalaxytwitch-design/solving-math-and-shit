@@ -1,0 +1,69 @@
+root 1 prefix 1 terminal depths 0 1 TV x1e9 142857142 142857145
+root 1 prefix 1 terminal depths 1 2 TV x1e9 220233946 220233951
+root 1 prefix 1 terminal depths 2 3 TV x1e9 73648505 73648520
+root 1 prefix 2 terminal depths 0 1 TV x1e9 284306653 284306788
+root 1 prefix 2 terminal depths 1 2 TV x1e9 210186658 210187099
+root 1 prefix 2 terminal depths 2 3 TV x1e9 130265703 130267007
+root 1 prefix 3 terminal depths 0 1 TV x1e9 281019512 281026567
+root 1 prefix 3 terminal depths 1 2 TV x1e9 186378489 186399387
+root 1 prefix 3 terminal depths 2 3 TV x1e9 135202162 135264672
+root 1 prefix 4 terminal depths 0 1 TV x1e9 286173647 286390472
+root 1 prefix 4 terminal depths 1 2 TV x1e9 199133093 199781690
+root 1 prefix 4 terminal depths 2 3 TV x1e9 148542440 150654333
+root 5 prefix 1 terminal depths 0 1 TV x1e9 761904761 761904764
+root 5 prefix 1 terminal depths 1 2 TV x1e9 9839877 9839883
+root 5 prefix 1 terminal depths 2 3 TV x1e9 2425019 2425031
+root 5 prefix 2 terminal depths 0 1 TV x1e9 214515870 214516048
+root 5 prefix 2 terminal depths 1 2 TV x1e9 30536661 30537009
+root 5 prefix 2 terminal depths 2 3 TV x1e9 198525580 198526602
+root 5 prefix 3 terminal depths 0 1 TV x1e9 228676640 228682196
+root 5 prefix 3 terminal depths 1 2 TV x1e9 219842825 219859196
+root 5 prefix 3 terminal depths 2 3 TV x1e9 35644565 35721206
+root 5 prefix 4 terminal depths 0 1 TV x1e9 284242382 284412239
+root 5 prefix 4 terminal depths 1 2 TV x1e9 334490610 335285839
+root 5 prefix 4 terminal depths 2 3 TV x1e9 44972543 47870883
+root 7 prefix 1 terminal depths 0 1 TV x1e9 761904761 761904766
+root 7 prefix 1 terminal depths 1 2 TV x1e9 220233946 220233963
+root 7 prefix 1 terminal depths 2 3 TV x1e9 44749702 44749741
+root 7 prefix 2 terminal depths 0 1 TV x1e9 284306643 284307183
+root 7 prefix 2 terminal depths 1 2 TV x1e9 53873127 53874393
+root 7 prefix 2 terminal depths 2 3 TV x1e9 204058615 204062384
+root 7 prefix 3 terminal depths 0 1 TV x1e9 240674569 240694858
+root 7 prefix 3 terminal depths 1 2 TV x1e9 228349435 228409830
+root 7 prefix 3 terminal depths 2 3 TV x1e9 70936825 71211440
+root 7 prefix 4 terminal depths 0 1 TV x1e9 296754608 297381269
+root 7 prefix 4 terminal depths 1 2 TV x1e9 334417122 337266565
+root 7 prefix 4 terminal depths 2 3 TV x1e9 237244852 247056311
+root 17 prefix 1 terminal depths 0 1 TV x1e9 207792207 207792209
+root 17 prefix 1 terminal depths 1 2 TV x1e9 11150361 11150363
+root 17 prefix 1 terminal depths 2 3 TV x1e9 629181 629187
+root 17 prefix 2 terminal depths 0 1 TV x1e9 145207868 145207909
+root 17 prefix 2 terminal depths 1 2 TV x1e9 333349508 333349690
+root 17 prefix 2 terminal depths 2 3 TV x1e9 30708760 30709424
+root 17 prefix 3 terminal depths 0 1 TV x1e9 519836885 519839790
+root 17 prefix 3 terminal depths 1 2 TV x1e9 217112385 217123008
+root 17 prefix 3 terminal depths 2 3 TV x1e9 229897339 229933591
+root 17 prefix 4 terminal depths 0 1 TV x1e9 283571268 283681484
+root 17 prefix 4 terminal depths 1 2 TV x1e9 303417338 303793485
+root 17 prefix 4 terminal depths 2 3 TV x1e9 192571269 193715910
+root 97 prefix 1 terminal depths 0 1 TV x1e9 761904761 761904766
+root 97 prefix 1 terminal depths 1 2 TV x1e9 9839877 9839889
+root 97 prefix 1 terminal depths 2 3 TV x1e9 288002594 288002637
+root 97 prefix 2 terminal depths 0 1 TV x1e9 214515864 214516220
+root 97 prefix 2 terminal depths 1 2 TV x1e9 338822820 338824206
+root 97 prefix 2 terminal depths 2 3 TV x1e9 62449064 62453927
+root 97 prefix 3 terminal depths 0 1 TV x1e9 508917726 508939943
+root 97 prefix 3 terminal depths 1 2 TV x1e9 207479925 207557853
+root 97 prefix 3 terminal depths 2 3 TV x1e9 88305067 88557215
+root 97 prefix 4 terminal depths 0 1 TV x1e9 276593337 277401928
+root 97 prefix 4 terminal depths 1 2 TV x1e9 212058046 214674374
+root 97 prefix 4 terminal depths 2 3 TV x1e9 198794700 206395051
+prefix normalization / finite TV controls 60 literal words 4926
+delay stage 1 base index 8 length decimal digits 2 expected visits >=  25/4
+delay stage 2 base index 16 length decimal digits 2 expected visits >=  79/9
+delay stage 3 base index 32 length decimal digits 3 expected visits >=  99/2
+delay stage 4 base index 64 length decimal digits 5 expected visits >=  79101/25
+delay stage 5 base index 128 length decimal digits 9 expected visits >=  393728239/18
+delay stage 6 base index 256 length decimal digits 17 expected visits >=  78037923239095119/49
+delay stage 7 base index 512 length decimal digits 33 expected visits >=  766414987994133434053271062092169/64
+rare-delay deterministic/coupling controls 896
