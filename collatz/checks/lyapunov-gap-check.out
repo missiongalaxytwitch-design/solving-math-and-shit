@@ -1,0 +1,5 @@
+affine identities: 12282
+bounded shift identities: 65536
+tied-spectrum nonzero score controls: 8191
+cone boundary finite readout controls: 511
+All finite exact controls passed; no asymptotic theorem tested.
