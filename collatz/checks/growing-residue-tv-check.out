@@ -1,0 +1,6 @@
+rational centered convolution and TV contraction cells 60
+complete block physical output residue TV, d= 8 b=1..5: 107/384 1607/2304 1549/1728 5005/5184 15373/15552
+complete block physical output residue TV, d= 12 b=1..5: 677/3072 20815/36864 90265/110592 103459/110592 243463/248832
+complete block physical output residue TV, d= 16 b=1..5: 36661/196608 30703/65536 1243279/1769472 4656257/5308416 1904863/1990656
+exact prefix CRT and tilted-head transport cells 3536 early head dates 110
+all exact finite checks passed
