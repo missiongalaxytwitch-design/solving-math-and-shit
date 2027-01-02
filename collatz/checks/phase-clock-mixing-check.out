@@ -1,0 +1,12 @@
+prefix collision controls 36 intercepts replayed 98262
+exact ternary projection rows 36 words 923 real affine replays 1257
+clock-retaining prefix/suffix convolutions 125
+binomial-shift and phase-strip variation controls 300
+certified Dirichlet pair 8 8 5
+certified Dirichlet pair 16 19 12
+certified Dirichlet pair 32 19 12
+certified Dirichlet pair 64 84 53
+certified Dirichlet pair 128 84 53
+certified Dirichlet pair 256 84 53
+certified Dirichlet pair 512 485 306
+certified Dirichlet pair 1024 1054 665
