@@ -1,0 +1,28 @@
+carry transition cells 88 literal word products 17472
+multiplier 3 length 4 normalized carry covariance 7/16
+multiplier 3 length 8 normalized carry covariance 199/512
+multiplier 3 length 12 normalized carry covariance 1517/4096
+multiplier 5 length 4 normalized carry covariance 1/2
+multiplier 5 length 8 normalized carry covariance 23/64
+multiplier 5 length 12 normalized carry covariance 157/512
+multiplier 9 length 4 normalized carry covariance 3/4
+multiplier 9 length 8 normalized carry covariance 13/32
+multiplier 9 length 12 normalized carry covariance 79/256
+multiplier 27 length 4 normalized carry covariance 7/16
+multiplier 27 length 8 normalized carry covariance 119/512
+multiplier 27 length 12 normalized carry covariance 701/4096
+exact scattered score kernel checks 126 symbolic boundary reductions 54
+nonlinear score linearization checks 1023
+octave 8 imbalance/ordered pair example disagreements 111 94 of 256
+octave 12 imbalance/ordered pair example disagreements 1695 1642 of 4096
+octave 16 imbalance/ordered pair example disagreements 26435 26738 of 65536
+matched-order carry-chaos correlation length 8 199/512 65/256 923/3584
+matched-order carry-chaos correlation length 12 1517/4096 14639/67584 3873/20480
+matched-order carry-chaos correlation length 16 94663/262144 381079/1966080 1355091/9175040
+exact carry-chaos DP length 8 0.388671875 0.253906250 0.257533482
+exact carry-chaos DP length 12 0.370361328 0.216604522 0.189111328
+exact carry-chaos DP length 16 0.361110687 0.193826803 0.147693198
+exact carry-chaos DP length 64 0.340277778 0.133671370 0.060058099
+exact carry-chaos DP length 256 0.335069444 0.116861837 0.042388144
+exact carry-chaos DP length 1024 0.333767361 0.112555608 0.038348133
+All exact controls passed.
