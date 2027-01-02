@@ -1,0 +1,10 @@
+exact killed inverse source records 6372
+exact two-clock recurrence and explicit Green coefficients 1470
+exact binary prefix and marked inverse row comparisons 525
+cycle-return corrections [(1, 2, 1, '3/4'), (2, 2, 1, '3/8')]
+synthetic signed forcing p 20 l1 error upper x1e6 64934
+synthetic signed forcing p 50 l1 error upper x1e6 39272
+synthetic signed forcing p 100 l1 error upper x1e6 27455
+synthetic signed forcing p 250 l1 error upper x1e6 17258
+synthetic signed forcing p 500 l1 error upper x1e6 12179
+exact negative-binomial convolution coefficients 276
