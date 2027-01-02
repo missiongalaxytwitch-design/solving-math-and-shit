@@ -1,0 +1,25 @@
+D5 table (s,r,C6,10 F^4(A),10 shift_9(A))
+0 1 2407 13062109 13916672
+0 2 2023 15028189 16079360
+1 1 2087 17649629 18962944
+1 2 2471 14208989 15178240
+2 1 2599 19451869 20945408
+2 2 2215 12570589 13376000
+3 1 2471 12734429 13556224
+3 2 2855 10768349 11393536
+4 1 3367 11096029 11753984
+4 2 2695 13062109 13916672
+5 1 3719 13717469 14637568
+5 2 2375 11751389 12474880
+initial caps: [2, 4, 6, 8, 11] four-step caps: [13, 15, 17, 20] max ratio: 10768349/11393536
+all rows through depth 7: {'full row comparisons': 3279, 'candidate comparisons': 48010}
+100 large odd endpoints through depth 20 agree
+family 5 duration 11 record True
+family 9 duration 20 record True
+family 13 duration 29 record True
+family 17 duration 38 record True
+family 25 duration 56 record True
+family 41 duration 92 record True
+family 65 duration 146 record True
+family 101 duration 227 record True
+family 129 duration 290 record True
