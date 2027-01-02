@@ -1,0 +1,7 @@
+4 272 612 33
+5 283 639 33
+7 195 435 33
+11 395 879 33
+41 255 573 33
+nodes, local moment checks, cutoff checks: 1400 3138 165
+cycle projection, weighted loss, tree moment totals and cut bounds passed
