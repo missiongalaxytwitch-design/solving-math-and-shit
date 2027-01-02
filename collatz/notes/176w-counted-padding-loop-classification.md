@@ -1,0 +1,197 @@
+# Exact classification of recurrent counted-padding contexts
+
+2027-01-02. A negative result on the padding-group route after
+[176t](176t-central-padding-obstruction.md),
+[176u](176u-class-two-digit-obstruction.md) and
+[176v](176v-abelian-orbit-padding.md). The attempted extension
+was to find independent, universally color-preserving suffix
+loops in one residue context, to generate two independent group
+directions in a nilpotent digit group. This section classifies
+every such loop of the counted-affine kind below, with no bound
+on length. They all repeat a single word. Thus this approach
+cannot supply those independent directions. It is not a general
+obstruction to every possible color-preserving word identity.
+
+## 1. Certificate definition
+
+Let T be the positive-integer shortcut extended by T(0)=0 for
+low-word calculations. Fix a context width s>=1 and
+0<=r<2^s. For n>0 with n congruent to r modulo 2^s, write
+\[
+ j_r=J_s(r),\quad D_r=2^s T^s(r)-3^{j_r}r,\quad
+ T^s(n)=2^{-s}(3^{j_r}n+D_r),\quad q_r=D_r/3^{j_r}.
+\]
+Here J_s is the number of odd departures in the first s
+shortcuts. This affine formula follows by induction using the
+unread low-bit parity lift.
+
+For a binary word W of length l>=1 (leading zeros permitted)
+and value w, define its context successor
+\(r'=(2^l r+w)\bmod 2^s\).
+Call W a counted-padding edge from r to r' if for every positive
+n in the starting context,
+\[
+                      T^{s+l}(2^l n+w)=T^s(n).          \tag{1}
+\]
+This exact equality implies the two integers have the same
+component and label. A certificate at any smaller depth t<=s
+with time difference l is included by applying s-t further
+shortcuts to both sides. At fixed depth the property is
+equivalent to equality of the two affine expressions in the
+unread quotient variable; it is not a test at a single integer
+unless the slopes (odd counts) also agree. Our finite controls
+compare both endpoint and count, using r=0 only algebraically.
+
+Edges compose: if successive words W1,W2 have lengths l1,l2
+and matching contexts, apply T^l1 to the second certificate
+and then the first. This proves (1) for their concatenation
+at total length l1+l2. Hence every directed cycle is itself
+a single counted-padding loop at its starting context. There
+is no restriction to simple cycles or the length of a word.
+
+## 2. All loops at a single context
+
+Along an edge, comparing the affine slopes in (1) shows that
+the odd count in the s+l steps of the appended integer equals
+j_r. Its first s steps have count j_r'. Thus
+\[
+                              j_{r'}\le j_r.            \tag{2}
+\]
+In particular on every cycle these counts are constant.
+Whenever j_r'=j_r, all l steps after date s of the appended
+integer are even, and (1) is equivalent to
+\[
+     T^s(2^l n+w)=2^l T^s(n)
+     \quad\Longleftrightarrow\quad w=2^l q_r-q_{r'}.     \tag{3}
+\]
+Conversely for a given word with the stated context successor
+and equal j counts, the affine equation (3) gives the equality
+before the l extra steps, which must then all be even. So (3)
+is both necessary and sufficient in this case.
+
+For a loop r'=r, (3) specializes to
+\[
+                            w=(2^l-1)q_r.               \tag{4}
+\]
+Since 0<=w<2^l, the upper bound actually implies q_r<=1:
+an integer w is at most 2^l-1. No context has q_r=1:
+j=0 implies D=0, and when j>0 the last odd-step term in the
+integer numerator D is a power of 2, the earlier ones have
+a factor 3, so 3 does not divide D. Thus if j>0 its reduced
+denominator is exactly 3^j, and q=1 is impossible. A context
+admits a loop precisely when q_r<1 (q_r is nonnegative).
+
+To prove sufficiency, first r=0 has j=q=0 and any nonempty
+all-zero word is a loop. For a nonzero context with 0<q<1,
+the order of 2 modulo 3^j is
+\[
+                           p_j=2\cdot 3^{j-1}.
+\]
+The order follows from 2²=1+3 and the valuation increase by
+one on cubing a number congruent to 1 mod 3. Integer w in (4)
+exists precisely when p_j divides l. Its context is automatic:
+in the ring of residues modulo 2^s the odd denominator is a
+unit, and q_r is congruent to -r by the definition of D_r.
+So w is congruent to \((1-2^l)r\); the appended residue is r.
+Equation (3) proves the certificate.
+
+There is exactly one word at any allowed length. All are
+repetitions of the p_j-bit representation (zero-padded if
+necessary) of \((2^{p_j}-1)q_r\). Moreover every such word
+has equal numbers of zeros and ones. Put h=p_j/2. The order
+calculation gives \(2^h=-1\pmod{3^j}\) (the only element of
+order two in the unit group). For 0<q<1 with denominator 3^j,
+the fractional part of \(2^h q\) is \(1-q\). Consequently the
+second h-bit half of its repeating binary expansion is the
+bitwise complement of the first. Explicitly, if the first
+half is integer u=floor(2^h q), the second is
+floor(2^h(1-q))=2^h-1-u since 2^h q is nonintegral.
+The period contains h ones and h zeros.
+
+Thus the monoid of all counted-padding loops at a nonzero
+recurrent context is cyclic, generated by this prescribed
+primitive word. At context zero it is generated by 0.
+No two loops at one context can generate independent digit
+count vectors, or noncommuting products, for ANY digit
+matrix pair. In particular, trying to infer finite-index
+in a rank-two nilpotent group from two such loop words is
+impossible: their images in the free rank-two abelianization
+are proportional. For a specific digit group whose
+abelianization is smaller, we only assert cyclicity.
+
+## 3. Exactly 2s contexts admit loops
+
+The rational correction q also admits a simple parity-word
+formula. For chronological parity bits p_i in {0,1}, i=0,...,s-1,
+let j_i count the preceding odd steps, define at time i
+\[
+ Q_i=\sum_{k<i,\ p_k=1} 2^k/3^{j_{k+1}},\quad
+ R_i=2^i/3^{j_i},\qquad G_i=(1-Q_i)/R_i.
+\]
+The affine numerator formula shows Q_s=q_r. Starting at G_0=1,
+the two parity updates are precisely
+\[
+            G_{i+1}=G_i/2\ (p_i=0),\qquad
+            G_{i+1}=(3G_i-1)/2\ (p_i=1).
+\]
+The initial run of ones leaves G=1. Once a zero occurs, G=1/2.
+If the next bit is zero it brings G to 1/4; if immediately
+odd it also brings G to 1/4. Thereafter any odd bit takes G
+negative, whereas zeros preserve positivity. Nonpositive G
+cannot later become positive (both update maps preserve the
+nonpositive half-line). Therefore Q_s<1 exactly for the
+following chronological strings, with j their number of ones:
+\[
+ 1^j0^{s-j}\quad(0\le j\le s),\qquad
+ 1^{j-1}01\,0^{s-j-1}\quad(1\le j<s).
+\]
+These strings are disjoint. The first form has rational
+correction \(q_A=1-2^j/3^j\) (zero when j=0); the second has
+\(q_B=1-2^{j-1}/3^j\), from summing the geometric prefixes and
+the final odd term after the one even step.
+
+The length-s parity map is a bijection on residues modulo 2^s:
+changing the next unread input bit toggles the next parity,
+since all current numerator slopes are odd. Thus exactly 2s
+of the 2^s contexts are recurrent, not just at most 2s. There
+is one with j=0, one with j=s, two for each 1<=j<s.
+
+For 1<=j<s, the two contexts form a strongly connected component.
+Indeed \(q_A=2 q_B-1\), so from B to A append 1 using (3).
+From A to B append the p_j-1-bit expansion of
+\(2^{p_j-1}q_A-q_B\), which is a nonnegative integer less than
+2^(p_j-1) since \(2^{p_j}q_B-q_B\) is integral and
+\(q_A=2q_B-1\). The context equation follows from
+\(q_r\equiv-r\bmod 2^s\) for both contexts; the equal counts
+allow (3). Distinct j cannot belong to the same SCC by (2).
+All other vertices have no loop by Section 2, hence are
+acyclic singleton SCCs. This classifies the recurrent part of
+the entire directed graph, without enumerating all edges.
+
+## 4. Checks and limitations
+
+Read 163/165/174q/176s–v. Initial exhaustive inverse-word
+searches through low contexts s=1..8 (append lengths up to 16
+for mixed-depth search) found no two independent loop count
+vectors. The classification explains the failure mathematically
+instead of extrapolating from the search. The companion check
+is a smaller fully reproducible direct control:
+python3 collatz/checks/counted-padding-loop-check.py.
+
+32766 literal contexts through width 14 check the complete
+parity shape, bijection, and exact 2s count; 3060 literal
+same-context candidate certificates through s=6,l=8 compare
+the actual endpoint AND count with (4), with 101 loops.
+18 complement certificates (both rational phases for j<=9)
+and 18 literal two-context edges pass. The tests are separate
+from the arbitrary-width/length proof.
+
+This excludes the proposed finite-context, fixed-depth affine
+loop route to two independent positive generators, not
+arithmetic identities using changing contexts of unbounded
+width, non-counted coincidences on actual integers, or more
+general rewrites of digits. It gives no new nonconstant
+invariant label, no construction of a correct classifier,
+no independence certificate or Lean proof, and no resolution
+of the classical conjecture. General class-three groups
+remain a concrete open task.

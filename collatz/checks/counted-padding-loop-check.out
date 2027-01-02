@@ -1,0 +1,4 @@
+literal parity contexts 32766 recurrent contexts 210
+same-context literal candidate certificates 3060 loops 101
+period complement certificates 18 two-context phase edges 18
+All exact controls passed.
