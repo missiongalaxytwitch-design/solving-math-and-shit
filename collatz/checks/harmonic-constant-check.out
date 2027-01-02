@@ -1,0 +1,17 @@
+depth 0 gamma minus Euler/2 x1e6 346451 346696
+depth 1 gamma minus Euler/2 x1e6 167681 167926
+  direct increment and delta-minus-leakage x1e6 -179014 -178525 -178797 -178794
+depth 2 gamma minus Euler/2 x1e6 11636 11881
+  direct increment and delta-minus-leakage x1e6 -156290 -155801 -156055 -156052
+depth 3 gamma minus Euler/2 x1e6 -160068 -159822
+  direct increment and delta-minus-leakage x1e6 -171948 -171459 -171690 -171686
+depth 4 gamma minus Euler/2 x1e6 -296073 -295828
+  direct increment and delta-minus-leakage x1e6 -136250 -135761 -136002 -135999
+depth 5 gamma minus Euler/2 x1e6 -420117 -419872
+  direct increment and delta-minus-leakage x1e6 -124288 -123799 -124034 -124031
+depth 6 gamma minus Euler/2 x1e6 -548119 -547873
+  direct increment and delta-minus-leakage x1e6 -128246 -127757 -127997 -127993
+synthetic level 12 selected 12 mass cumulative <1/100 True
+synthetic level 18 selected 18 mass cumulative <1/100 True
+synthetic level 25 selected 25 mass cumulative <1/100 True
+conditional projection controls 1000
