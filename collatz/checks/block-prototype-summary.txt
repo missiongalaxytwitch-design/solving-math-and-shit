@@ -1,0 +1,45 @@
+2027-01-02 Toronto. Expanded monoid G=1,12,1122,1111213,1112113.
+Primitive block universal cone and shallow rigidity: selected blocks only.
+For 1 and 12 use the exact elementary reversed safe-block cone proof.
+For 1122 / 1111213 / 1112113:
+High-input D=8/5/5; cutoff K14 finite nodes/tails 17191/7601,
+11389/5998,10930/5745. Independent normalized-offset closed-sum audit
+matches all; K18 42304/15696,35704/16830,34875/16371.
+Shallow high incoming D=2/3/3; nodes/tails 6/4,24/16,24/15;
+independent per-depth integer cost cap nodes/words 29/5,494/62,458/41.
+Reproduce direct certificate and alternate cutoff:
+python3 - <<'PY'
+import importlib
+c=importlib.import_module('block-cone-certify')
+for W in ((1,1,2,2),(1,1,1,1,2,1,3),(1,1,1,2,1,1,3)):
+ print(W,c.cert(W,14),c.cert(W,18),c.shallow(W))
+PY
+Full P8191: 70638 cone rows; 1286 cone-protected; 358 cone-protected units.
+4098 verified seed starts through 8195, 242424 prefix visits, clock max165.
+All candidates negative g; max delta9. SHA-256
+f28d69e702d4a907159b2c92774d69003dfe158e8ad3e8f95b0664a8b0dd6e9f
+Independent per-m enumeration through P511 matches 8077 rows; SHA-256
+b7649d639371f0a1fba281bae50fc51b0d7b93785b2dec8bb325c8b88119ce63
+D9 literal/formal lower=1580 upper=1744 incoming=392; edges 3744/3934;
+355 queries: 185 exact yes, 170 exact no, 0 ambiguous.
+Complete lower/upper/incoming state streams byte-identical; SHA-256
+15d208f770f712887512811496d30e2cf35a285294100b35455e5ca9f02c9ba5
+185 literal matched-word witness SHA-256
+5a42a215b238e6edab03a39bdfa12f4c4a7eb631c4c40cc1c354367d709181f8
+34957 retained/replayed rows, 4569 active, 3623 protected (1449 units);
+780487 shadow and 2332568 lifted shortcuts, max native odd depth97,
+max extra depth79, max input bits201. Rows by delta:
+0:23199;1:6673;2:1749;3:857;4:1179;5:810;6:324;7:106;8:53;9:7.
+Independent endpoint forward controls: 14 protected prototypes, 210 full
+cases, 11477421 steps, 700 deeper meetings, max M17391, no violations.
+Variants: all 355 queries decided.
+safe L/U/I 547/905/284 yes/no 59/296 active4313
+plus1122 946/1206/379 yes/no85/270 active4339
+plus1111213 659/994/315 yes/no75/280 active4334
+plus1112113 671/1010/314 yes/no76/279 active4340
+plus1122_and_1111213 1048/1294/392 yes/no105/250 active4363
+all 1580/1744/392 yes/no185/170 active4569
+Union of individual extensions 4363, combined only 206; separate additions
+26,21,27 respectively. Different active words can overlap in prototypes.
+No Lean or universal-convergence assertion; proof applies only to specified
+block language and verified finite prototype range (m=0,1 elementary).
